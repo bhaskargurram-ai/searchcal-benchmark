@@ -1,0 +1,31 @@
+# Changelog
+
+## v1.0.0-ipm (19 December 2026)
+
+First release of this repository, accompanying the manuscript submitted to
+*Information Processing & Management*. It starts a clean history; earlier development took
+place in a separate repository whose history is not carried over.
+
+Changes against the last development state:
+
+- **Literature screening.** Screener roles are stated as executed: Screener 1 is an automation
+  tool (Qwen2.5-32B-Instruct-AWQ) and Screener 2 is the author, the only human screener. The
+  human records are `survey/data/screen/human_screener_2.csv`. There is no separate human export
+  for a Screener 1 pass, so the pass is recorded as single-human and unverified
+  (`survey/protocol/PROTOCOL.md`). The automation tool's raw output is quarantined in
+  `archive/llm_screening_raw/` with a provenance note and is never relabelled as human screening.
+- **Third screener removed** (PROTOCOL.md, A10): its columns, the 2-of-3 consensus rule, the
+  majority and single-screener tiers, the 1,087-record update search and the LLM full-text check
+  whose input it chose. The full-text check output is kept in `archive/llm_fulltext_check/`.
+- **Counts recomputed** by `survey/tools/screening_summary.py` from the remaining records:
+  4,973 identified; 1,837 duplicates; 3,136 screened (1,329 by the human); 2,460 excluded,
+  1,785 of them by the automation tool without human review; 676 retained; 519 new candidates
+  pending full-text assessment; 179 coded papers. Human vs automation-tool agreement on the blind
+  sample: binary kappa 0.43 (95% CI 0.33-0.52), three-class 0.34 (0.26-0.42), n = 607.
+  No inter-human agreement exists.
+- `revision_scripts/phase1_audit.py`, `make_figures_v4.py`, `verify_claims.py` and `reproduce.sh`
+  follow the new screening records; the flow diagram is drawn by `screening_summary.py`.
+- Manuscript (`manuscript/SEARCHCAL_manuscript_IPM.docx` and `survey/paper/`): Section 4,
+  Limitations, data availability and AI declaration updated; new repository URL; a withdrawn
+  preprint (arXiv 2603.07379) no longer cited; DOI added for Natural Questions.
+- `CITATION.cff`, `.zenodo.json` and `DATA_LICENSE.md` updated; OverSearchQA-derived files named.

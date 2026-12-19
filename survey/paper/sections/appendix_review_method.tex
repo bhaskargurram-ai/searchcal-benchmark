@@ -1,0 +1,108 @@
+\section{Review Method}
+\label{app:review}
+
+This appendix reports the review in the order of the PRISMA 2020 statement~\citep{page2021prisma} and lists every point where we deviate from it. The review is \emph{reported following PRISMA 2020 with deviations}; it is not fully PRISMA-compliant. The main deviations are that there was one human screener (the author, who is also the protocol author) and one automation tool, that 1,785 records were excluded by the automation tool without human review, that the new candidate records were not assessed in full text, that no risk-of-bias appraisal was done, and that the protocol was not registered before the search. The protocol is \texttt{survey/protocol/PROTOCOL.md}, the queries are in \texttt{survey/protocol/queries.json}, and all amendments are logged in the protocol with date and rationale. A9 corrects A1, which had wrongly described the human screener as a language model; A10 withdraws a third screener whose labels were never released, together with an update search and a language-model full-text check that depended on it.
+
+\paragraph{Review sets.} Two sets of records appear in this paper and should not be confused. (i) The \emph{coded corpus} of \NumIncluded{} papers, collected by the author before the search and coded with the full taxonomy schema; all taxonomy statistics in \S\ref{sec:taxonomy}--\S\ref{sec:benchmarks} refer to this set. (ii) \emph{Pending candidates}: \NumPending{} records outside the corpus that passed the title-and-abstract stage but whose full text has not been assessed; they are not counted as included and are released in \texttt{survey/data/screen/derived/screening\_status.csv}.
+
+\begin{table}[!b]
+\centering\scriptsize
+\caption{PRISMA reconciliation. Every count is recomputed from the released screening records by \texttt{survey/tools/screening\_summary.py} and checked by \texttt{revision\_scripts/phase1\_audit.py}. Automation tool: Qwen2.5-32B-Instruct-AWQ (Screener 1). Human: the author (Screener 2).}
+\label{tab:reconcile}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.72\linewidth}r@{}}
+\toprule
+Stage & $n$ \\
+\midrule
+Identified (arXiv 1,558; Semantic Scholar 2,647; ACL 335; OpenAlex 251; corpus 179; snowball 3) & 4,973 \\
+Duplicates removed (automatic 1,797; found in audit 40) & 1,837 \\
+Screened on title and abstract & 3,136 \\
+\quad by the human and the automation tool / the tool only / the human only & 1,225 / 1,807 / 104 \\
+\quad Blind sample labelled by both, after duplicate removal & 607 \\
+Excluded & 2,460 \\
+\quad by the human (with the tool 558; human only 79) & 637 \\
+\quad by the automation tool without human review & 1,785 \\
+\quad outside the date window & 38 \\
+Retained by at least one screener & 676 \\
+\quad retained by the human & 358 \\
+\quad retained by the automation tool, excluded by the human & 318 \\
+\quad coded-corpus papers & 157 \\
+\quad new candidates, full text not assessed & 519 \\
+\midrule
+Coded-corpus papers excluded by both screeners on the abstract and kept (A4) & 22 \\
+\textbf{Coded corpus} used for all taxonomy statistics & \textbf{179} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Corpus.} The coded corpus contains 179 papers whose first arXiv version appeared between 6 October 2022 and 23 November 2026; it was frozen on 30 November 2026. Papers were collected by the author from the literature on adaptive retrieval, search agents, tool use and abstention, before the search below was run.
+
+\paragraph{Eligibility.} A paper was included if it proposes, analyses or benchmarks how a language model decides whether, when, how often or until when to call a retriever, a web search engine or a tool (criterion I1), and if it treats at least one of necessity, cost, budget, stopping or abstention in connection with that call (I2). We excluded work on retrieval quality under an always-retrieve regime (E1), tool selection without a ``no tool'' option (E2), reasoning-length efficiency without external calls (E3), work not about language models (E4), and other work outside scope (E5). Surveys were kept as background (group T7) and are not counted in the method statistics. The window is 1 January 2022 through 30 November 2026.
+
+\paragraph{Information sources and search (PRISMA-S).} Six query blocks were run against arXiv (30 November 2026; 1,558 records) and Semantic Scholar (December 2026; 2,647 records), followed by one round of citation snowballing from anchor papers (3 records). The same blocks were matched against the titles and abstracts of the 2022--2026 volumes of the ACL Anthology (335 records) and run on OpenAlex, where we kept the 50 most relevant non-preprint computer-science works per block (251 records). The 179 corpus papers were added as a further source. In total \NumIdentified{} records were identified. DBLP and OpenReview are named in the protocol but were not searched; no reference lists of included papers beyond the single snowballing round were checked; no authors were contacted. The full query strings are in \texttt{survey/protocol/queries.json}.
+
+\paragraph{Deduplication and date filter.} Of the \NumIdentified{} records, 1,837 were removed as duplicates (1,797 by the automatic step and 40 pairs found in an audit, amendment A3), which leaves \NumScreened{} records for screening (Figure~\ref{fig:flow}); 38 of them are dated outside the window and are excluded whatever the screeners said.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/search_flow.pdf}
+  \caption{PRISMA 2020 flow diagram (reported with deviations). Screener 1 is an automation tool (Qwen2.5-32B-Instruct-AWQ); Screener 2 is the author, the only human screener. Records seen only by the automation tool and excluded by it were not reviewed by a human. The \NumPending{} new candidates were not assessed in full text; all taxonomy statistics use the 179 coded papers.}
+  \label{fig:flow}
+\end{figure}
+
+\paragraph{Title and abstract screening.} Two screeners applied the written criteria to the title and abstract of a record and returned a label (\emph{include}, \emph{maybe} or \emph{exclude}) with an exclusion code. Screener 1 is an automation tool: Qwen2.5-32B-Instruct (AWQ quantisation, temperature 0, fixed prompt \texttt{screen-v1.0}); it labelled all 3,072 records from arXiv, Semantic Scholar, snowballing and the corpus. Its raw output is released separately from the human records (\texttt{archive/llm\_screening\_raw/}) and is used only to report which records it excluded and how far it agrees with the human screener. Screener 2 is the author: this screener labelled a random 20\% sample (615 records, seed 13) without sight of the tool's output, every record the tool had not excluded, every corpus paper, 100 sampled tool exclusions and the 104 records from the ACL Anthology and OpenAlex, 1,329 records in all (\texttt{survey/data/screen/human\_screener\_2.csv}). There is no second human screening pass. A record is retained if either screener labels it \emph{include} or \emph{maybe} (protocol section 7). The 1,785 records that only the tool saw and excluded are therefore excluded by an automation tool without human review. Of the 98 tool exclusions that the author checked outside the blind sample and the corpus, the author retained 11 (11\%), so the tool-only exclusions very likely contain eligible records.
+
+\paragraph{Agreement.} On the blind sample (607 records after duplicate removal) the author and the automation tool agreed on 84.8\% of records, with binary $\kappa = 0.43$ (95\% bootstrap CI 0.33--0.52) and $\kappa = 0.34$ (0.26--0.42) on three labels, below the protocol's target of 0.6. This is agreement between one human and an automation tool; no inter-human agreement can be reported. The tool retained 19.1\% of the sample and the author 11.9\%; the two agree on what to exclude far more than on what to retain. We found two causes. First, the tool answered \emph{maybe} when a record had no abstract. Second, some criteria cannot be settled on an abstract: the tool and the author retained 130 and 132 of the 179 corpus papers and at least one retained 157; both excluded 22 (among them RL search agents such as Search-R1, ZeroSearch and StepSearch, reference designs for iterative retrieval, and abstention papers). In these the model decides at every step whether to issue another call, but the abstract describes a training method and does not say so. As the protocol requires when $\kappa < 0.6$, amendment A4 states these cases in the criteria; the records have not been re-screened under A4.
+
+\paragraph{Full-text stage.} The 157 retained corpus papers were already read in full and coded. The \NumPending{} retained records outside the corpus have not been assessed in full text (amendment A5) and are not included.
+
+\paragraph{Metadata verification.} For every corpus paper we retrieved the title, author list, first-version date and abstract from the arXiv API and stored them in \texttt{survey/corpus/arxiv\_metadata.json}. The bibliography is generated from this file (\texttt{survey/tools/build\_bib.py}); five references that are not on arXiv were checked against their publisher pages. All claims about individual papers in \S\ref{sec:a1}--\S\ref{sec:benchmarks} were checked against these abstracts.
+
+\paragraph{Coding and synthesis.} Each corpus paper was assigned to one of seven groups (T1--T7, Figure~\ref{fig:growth}). For the 119 method papers the group gives the decision granularity (Axis A), and the learning paradigm (Axis C) was coded by hand from the title and abstract (\texttt{survey/corpus/axis\_C\_manual.txt}). Counts of datasets and cost metrics in \S\ref{sec:benchmarks} were obtained by keyword matching on titles and abstracts (\texttt{survey/tools/abstract\_stats.py}) and are lower bounds. Synthesis is narrative, organised by Axis A; no meta-analysis was done because reported numbers are not comparable across retrievers and corpora, which is why we run the unified study. One author did all coding; there was no second coder. The protocol allowed a language model to pre-fill extraction fields for the author to verify, but the pre-filled values were not kept alongside the verified codes in the released files, so the number of cells the author changed cannot be computed from them and is not reported; the Axis C codes in \texttt{axis\_C\_manual.txt} are marked in the file as coded by hand.
+
+\paragraph{Risk of bias and reporting bias.} We did not appraise the risk of bias of included studies, and no certainty-of-evidence rating was done. For a survey of methods and benchmarks, we instead record whether each method reports a never-retrieve and an always-retrieve baseline, multiple seeds, out-of-distribution evaluation and a failure-mode analysis (protocol items Q1--Q10) for the coded corpus. Reporting bias is likely: methods with negative results are rarely published, the search favours arXiv, and the corpus and the extended set over-represent 2026.
+
+\paragraph{Deviations and limitations of the method.} (1) One human (the author) screened 1,329 of the \NumScreened{} records; the human pass is single-human and unverified, with no second human screener and no inter-human agreement figure, and outside the blind sample the author saw the automation tool's label. (2) 1,785 records were excluded by an automation tool without human review; in the author's check of 98 such exclusions, 11 were retained. (3) Agreement between the author and the tool ($\kappa = 0.43$) is below target, and the records have not been re-screened under the amended criteria (A4). (4) The \NumPending{} new candidates were not assessed in full text, so the review covers the coded corpus only. (5) No second coder and no quality appraisal. (6) DBLP and OpenReview were not searched, and the OpenAlex search was limited to 50 works per block. (7) The protocol was written before screening but was not registered in a public registry, and it was amended after data were seen (A1--A10). (8) The distribution of the corpus over groups and years reflects our selection as well as the literature.
+
+\paragraph{PRISMA 2020 checklist.} Table~\ref{tab:prisma} gives the status of each item. \emph{Reported} means the item is covered in the location shown; \emph{Partly} means it is covered with the deviation named; \emph{Not done} means we did not do the step.
+
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}r p{3.6cm} p{1.9cm} p{7.2cm}@{}}
+\caption{PRISMA 2020 checklist for this review.}\label{tab:prisma}\\
+\toprule
+\# & Item & Status & Location / note\\
+\midrule
+\endfirsthead
+\toprule
+\# & Item & Status & Location / note\\
+\midrule
+\endhead
+1 & Title & Partly & Title says formalizing and benchmarking, not systematic review\\
+2 & Abstract & Partly & Structured abstract per PRISMA 2020 for abstracts not provided\\
+3 & Rationale & Reported & \S\ref{sec:intro}\\
+4 & Objectives & Reported & \S\ref{sec:intro}; Appendix~\ref{app:review}, eligibility\\
+5 & Eligibility criteria & Reported & Eligibility paragraph; A4 amendment\\
+6 & Information sources & Partly & Five sources searched with dates, plus snowballing; DBLP and OpenReview not searched\\
+7 & Search strategy & Reported & \texttt{queries.json}; PRISMA-S paragraph\\
+8 & Selection process & Partly & One human screener and one automation tool; 1,785 records excluded by the tool without human review\\
+9 & Data collection process & Partly & One coder; language-model pre-fill checked by the author\\
+10 & Data items & Reported & Axes A--D; protocol items Q1--Q10\\
+11 & Risk of bias assessment & Not done & See risk-of-bias paragraph\\
+12 & Effect measures & Not applicable & Narrative synthesis\\
+13 & Synthesis methods & Reported & Coding and synthesis paragraph\\
+14 & Reporting bias assessment & Partly & Discussed, not tested\\
+15 & Certainty assessment & Not done & Not applicable to a benchmark and method synthesis\\
+16 & Study selection & Partly & Figure~\ref{fig:flow}; Table~\ref{tab:reconcile}; full-text stage not done for new candidates\\
+17 & Study characteristics & Reported & Coded corpus\\
+18 & Risk of bias in studies & Not done & --\\
+19 & Results of individual studies & Partly & \S\ref{sec:a1}--\S\ref{sec:a4} for the coded corpus\\
+20 & Results of syntheses & Reported & \S\ref{sec:taxonomy}--\S\ref{sec:study}\\
+21 & Reporting biases & Partly & Limitations paragraph\\
+22 & Certainty of evidence & Not done & --\\
+23 & Discussion & Reported & \S\ref{sec:open}; Limitations\\
+24 & Registration and protocol & Partly & Protocol in repository with amendments; not registered\\
+25 & Support & Reported & Statements and Declarations: no funding\\
+26 & Competing interests & Reported & Statements and Declarations: none declared\\
+27 & Availability of data & Reported & Repository; screening records in \texttt{survey/data/screen/}\\
+\bottomrule
+\end{longtable}}
