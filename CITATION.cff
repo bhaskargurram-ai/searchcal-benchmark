@@ -7,7 +7,7 @@ authors:
     given-names: Bhaskar
     orcid: "https://orcid.org/0009-0005-2947-102X"
     affiliation: "Independent Researcher, United States"
-version: "1.0.0-ipm"
+version: "1.0.1-ipm"
 date-released: "2026-12-20"
 repository-code: "https://github.com/bhaskargurram-ai/searchcal-benchmark"
 license: MIT

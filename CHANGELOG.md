@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.1-ipm (20 December 2026)
+
+Archival re-release of v1.0.0-ipm for Zenodo DOI minting: the content is unchanged.
+`.zenodo.json` uses Zenodo's licence id (`mit`); version fields set to 1.0.1-ipm.
+
 ## v1.0.0-ipm, final (20 December 2026)
 
 - Manuscript replaced by revision 4 (`manuscript/SEARCHCAL_manuscript_IPM_v4.docx`); cover letter and highlights

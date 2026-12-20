@@ -1,7 +1,7 @@
 {
   "title": "SEARCHCAL: code, per-question outputs, audit labels and screening records for 'Know When to Search: Formalizing and Benchmarking Search Calibration in Language Models'",
   "upload_type": "software",
-  "version": "1.0.0-ipm",
+  "version": "1.0.1-ipm",
   "description": "Code, analysis scripts, per-question model outputs, audit labels (LLM judge and two blind human annotators) and literature-screening records for the SEARCHCAL benchmark and literature map. Run ./reproduce.sh to regenerate the numbers and tables of the manuscript on CPU. Screening: one human screener (the author) and one automation tool (Qwen2.5-32B-Instruct-AWQ), whose output is kept separately in archive/. Code is MIT-licensed; data files are CC BY 4.0 except records derived from OverSearchQA (CC BY-NC-ND 4.0), see DATA_LICENSE.md.",
   "creators": [
     {
@@ -10,7 +10,7 @@
       "orcid": "0009-0005-2947-102X"
     }
   ],
-  "license": "MIT",
+  "license": "mit",
   "access_right": "open",
   "keywords": [
     "retrieval-augmented generation",
