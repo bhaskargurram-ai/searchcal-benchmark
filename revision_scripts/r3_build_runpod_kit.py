@@ -39,9 +39,8 @@ os.makedirs(DATA, exist_ok=True)
 
 def wjl(path, rows):
     import gzip
-    with gzip.open(path, "wt") as f:
-        for r in rows:
-            f.write(json.dumps(r) + "\n")
+    with open(path, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as g:   # mtime 0: byte-stable rebuilds
+        g.write("".join(json.dumps(r) + "\n" for r in rows).encode())
 
 
 def qset(root):
