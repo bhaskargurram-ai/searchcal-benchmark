@@ -1,0 +1,83 @@
+{
+ "reader_rates": {
+  "p_fp": 0.27450980392156865,
+  "n_fp": 51,
+  "p_fn": 0.1875,
+  "n_fn": 16
+ },
+ "summary": [
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "scenario": "pooled audit rate (FP 0.152), a0 and a1",
+   "signals": 11,
+   "mean_change": -0.0076,
+   "max_abs_change": 0.0106,
+   "best_observed": 0.6434,
+   "best_corrected": 0.6328
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "scenario": "reader answers, human consensus (FP 0.275, FN 0.188), a0 and a1",
+   "signals": 11,
+   "mean_change": 0.0146,
+   "max_abs_change": 0.0482,
+   "best_observed": 0.6434,
+   "best_corrected": 0.6076
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "scenario": "reader rates, a0 only",
+   "signals": 11,
+   "mean_change": -0.0199,
+   "max_abs_change": 0.0271,
+   "best_observed": 0.6434,
+   "best_corrected": 0.6163
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "scenario": "reader rates, a1 only",
+   "signals": 11,
+   "mean_change": 0.0326,
+   "max_abs_change": 0.0703,
+   "best_observed": 0.6434,
+   "best_corrected": 0.6284
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "scenario": "pooled audit rate (FP 0.152), a0 and a1",
+   "signals": 11,
+   "mean_change": -0.0028,
+   "max_abs_change": 0.0044,
+   "best_observed": 0.6885,
+   "best_corrected": 0.684
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "scenario": "reader answers, human consensus (FP 0.275, FN 0.188), a0 and a1",
+   "signals": 11,
+   "mean_change": -0.0051,
+   "max_abs_change": 0.0597,
+   "best_observed": 0.6885,
+   "best_corrected": 0.6288
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "scenario": "reader rates, a0 only",
+   "signals": 11,
+   "mean_change": -0.0113,
+   "max_abs_change": 0.0159,
+   "best_observed": 0.6885,
+   "best_corrected": 0.6726
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "scenario": "reader rates, a1 only",
+   "signals": 11,
+   "mean_change": 0.0064,
+   "max_abs_change": 0.0479,
+   "best_observed": 0.6885,
+   "best_corrected": 0.6425
+  }
+ ],
+ "draws": 500
+}

@@ -68,6 +68,22 @@ and PDF figures in `revision_outputs/figures/`, `revision_outputs/cpu_revision_s
 | `ipm_human_audit_check.py` | M1 | Recomputes every count and kappa in `tables/human_audit_validation_summary.csv` from the two annotated sheets and the public judge labels |
 | `ipm_build_summary.py`, `ipm_make_bundle.py` | all | Summary JSON, manifest, ZIP bundle |
 
+## IP&M Round 2: CPU-only analyses
+
+`bash revision_scripts/r2_cpu_round2.sh` (about 5 minutes on 2 cores; no GPU, no model call) writes `revision_outputs/tables/r2_*`,
+`revision_outputs/figures/r2_refreshed/` (Figures 2, 3, 6 and 8 in the Okabe-Ito palette, 300-dpi PNG and PDF),
+`revision_outputs/r2_cpu_summary.json` and `revision_outputs/R2_MANIFEST.md`, and builds `searchcal_cpu_round2_bundle.zip` (not tracked).
+
+| Script | Comment | What it computes |
+|---|---|---|
+| `r2_m3_qpp_rules.py` | M3 | Retrieval-side features in the logs (no retrieval scores are saved; a passage-ID proxy is used), retrieve-iff-multi-hop rule, PopQA popularity gate |
+| `r2_m4_per_dataset.py` | M4 | Per-dataset accuracy, calls and difference from always-retrieve for each gate, main and fresh, cover and whole-word |
+| `r2_m2_noise.py` | M2 | AUROC against g+ after correcting the audited cover-match errors in a0 and a1 |
+| `r2_m11_degradation.py` | M11 | Per-question call changes when the retriever is swapped or degraded |
+| `r2_m13_tests_compute.py` | M13, minor, Q8 | McNemar and paired-bootstrap p next to t-tests (Tables 8, 9); logged tokens; FLARE and DRAGIN-lite settings |
+| `r2_m1_wb_vs_cover.py` | M1 | Tables 6, 9 and 11 under whole-word vs cover match |
+| `r2_figures.py`, `r2_build.py` | presentation | Refreshed figures; summary, manifest, ZIP |
+
 ## Correctness audit: LLM judge and two blind human annotators
 
 The 440 audited rows (S1: 180 harmful flips; S2: 200 string-match disagreements; S3: 60 gold-removed answers) were

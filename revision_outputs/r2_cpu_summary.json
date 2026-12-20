@@ -1,0 +1,235 @@
+{
+ "round": "IP&M Round 2, CPU only (no GPU inference, no model calls)",
+ "findings": {
+  "M3_retrieval_side": {
+   "score_based_qpp_available": false,
+   "why": "single-step runs save only the top-5 passage IDs, no retrieval scores; the corpus is not in the repository",
+   "passage_id_proxy_auroc_F_vs_H_within_U": [
+    0.587,
+    0.616
+   ],
+   "passage_id_proxy_d_vs_always_pts": [
+    -5.33,
+    0.0
+   ],
+   "multi_hop_rule_d_vs_always_pts": [
+    -13.23,
+    -7.8
+   ],
+   "multi_hop_rule_d_vs_random_same_overall_rate_pts": [
+    -5.1,
+    -1.9
+   ],
+   "popqa_popularity_gate_calls": [
+    0.784,
+    0.998
+   ],
+   "popqa_popularity_gate_d_vs_always_pts": [
+    -1.2,
+    0.0
+   ],
+   "popqa_popularity_auroc_necessity": [
+    0.353,
+    0.749
+   ]
+  },
+  "M4_per_dataset": {
+   "cells_where_a_gate_beats_always_ci": [
+    {
+     "split": "fresh",
+     "reader": "Qwen2.5-7B-Instruct",
+     "dataset": "musique",
+     "gates_beating_always_ci": 1,
+     "best_d_vs_always_pts": 1.4
+    },
+    {
+     "split": "main",
+     "reader": "Llama-3.1-8B-Instruct",
+     "dataset": "2wiki",
+     "gates_beating_always_ci": 4,
+     "best_d_vs_always_pts": 7.000000000000001
+    },
+    {
+     "split": "main",
+     "reader": "Llama-3.1-8B-Instruct",
+     "dataset": "triviaqa",
+     "gates_beating_always_ci": 1,
+     "best_d_vs_always_pts": 3.2
+    },
+    {
+     "split": "main",
+     "reader": "Qwen2.5-7B-Instruct",
+     "dataset": "2wiki",
+     "gates_beating_always_ci": 1,
+     "best_d_vs_always_pts": 3.0
+    }
+   ],
+   "triviaqa_best_d_vs_always_pts": [
+    {
+     "split": "fresh",
+     "reader": "Llama-3.1-8B-Instruct",
+     "best_d_vs_always_pts": -1.0,
+     "gates_beating_always_ci": 0
+    },
+    {
+     "split": "fresh",
+     "reader": "Qwen2.5-7B-Instruct",
+     "best_d_vs_always_pts": 0.0,
+     "gates_beating_always_ci": 0
+    },
+    {
+     "split": "main",
+     "reader": "Llama-3.1-8B-Instruct",
+     "best_d_vs_always_pts": 3.2,
+     "gates_beating_always_ci": 1
+    },
+    {
+     "split": "main",
+     "reader": "Qwen2.5-7B-Instruct",
+     "best_d_vs_always_pts": 1.0,
+     "gates_beating_always_ci": 0
+    }
+   ]
+  },
+  "M2_noise": {
+   "mean_change_in_auroc_by_scenario": [
+    {
+     "reader": "Llama-3.1-8B-Instruct",
+     "scenario": "pooled audit rate (FP 0.152), a0 and a1",
+     "mean_change": -0.0076,
+     "max_abs_change": 0.0106
+    },
+    {
+     "reader": "Llama-3.1-8B-Instruct",
+     "scenario": "reader answers, human consensus (FP 0.275, FN 0.188), a0 and a1",
+     "mean_change": 0.0146,
+     "max_abs_change": 0.0482
+    },
+    {
+     "reader": "Llama-3.1-8B-Instruct",
+     "scenario": "reader rates, a0 only",
+     "mean_change": -0.0199,
+     "max_abs_change": 0.0271
+    },
+    {
+     "reader": "Llama-3.1-8B-Instruct",
+     "scenario": "reader rates, a1 only",
+     "mean_change": 0.0326,
+     "max_abs_change": 0.0703
+    },
+    {
+     "reader": "Qwen2.5-7B-Instruct",
+     "scenario": "pooled audit rate (FP 0.152), a0 and a1",
+     "mean_change": -0.0028,
+     "max_abs_change": 0.0044
+    },
+    {
+     "reader": "Qwen2.5-7B-Instruct",
+     "scenario": "reader answers, human consensus (FP 0.275, FN 0.188), a0 and a1",
+     "mean_change": -0.0051,
+     "max_abs_change": 0.0597
+    },
+    {
+     "reader": "Qwen2.5-7B-Instruct",
+     "scenario": "reader rates, a0 only",
+     "mean_change": -0.0113,
+     "max_abs_change": 0.0159
+    },
+    {
+     "reader": "Qwen2.5-7B-Instruct",
+     "scenario": "reader rates, a1 only",
+     "mean_change": 0.0064,
+     "max_abs_change": 0.0479
+    }
+   ],
+   "learned_gain_gates_change_reader_rates": [
+    -0.06,
+    -0.028
+   ],
+   "reader_audit_rates": {
+    "p_fp": 0.27450980392156865,
+    "n_fp": 51,
+    "p_fn": 0.1875,
+    "n_fn": 16
+   }
+  },
+  "M11_degradation": {
+   "agents_and_prompted_agent_d_calls_bm25_or_degraded": [
+    0.172,
+    0.268
+   ],
+   "ircot_d_calls_degraded": -0.216,
+   "share_questions_calls_changed": [
+    0.258,
+    0.641
+   ],
+   "spearman_accdrop_vs_dcalls": [
+    -0.097,
+    0.182
+   ]
+  },
+  "M13_tests": {
+   "contrasts": 64,
+   "same_conclusion_all_three_tests": 62,
+   "disagreements": [
+    {
+     "table": "Table 9",
+     "reader": "Qwen2.5-7B-Instruct",
+     "gate": "learned:g:lr:D",
+     "contrast": "vs always-retrieve",
+     "p_t": 0.0476,
+     "p_boot": 0.05,
+     "p_mcnemar": 0.0551
+    },
+    {
+     "table": "Table 8",
+     "reader": "Llama-3.1-8B-Instruct",
+     "gate": "learned:g:lr:Q",
+     "contrast": "vs random at same rate",
+     "p_t": 0.006,
+     "p_boot": 0.0052,
+     "p_mcnemar": 0.0617
+    }
+   ]
+  },
+  "compute_logged": {
+   "records": 240584,
+   "tokens": 670735249,
+   "retrieval_calls": 407251,
+   "records_with_timestamp": 0,
+   "gpu_hours": null
+  },
+  "M1_wb_vs_cover": {
+   "table6_kendall_tau_wb": [
+    {
+     "block": "Qwen2.5-7B-Instruct",
+     "kendall_tau_vs_cover": 0.9782608695652174,
+     "max_rank_change": 1
+    },
+    {
+     "block": "Llama-3.1-8B-Instruct",
+     "kendall_tau_vs_cover": 0.9573821950269712,
+     "max_rank_change": 3
+    }
+   ],
+   "table6_accuracy_change_range_pts": [
+    -1.6666666666666663,
+    -0.5333333333333301
+   ],
+   "table6_rows_changing_rank": 7,
+   "table9_conclusions_changing": 0,
+   "table11_change_range": [
+    0.004385964912280715,
+    0.09767874826698358
+   ],
+   "table11_cover_point_outside_wb_ci": 1
+  }
+ },
+ "notes": [
+  "Score-based QPP (top-1 score, margin, NQC) cannot be computed from the saved runs; a passage-ID proxy is reported as exploratory.",
+  "The degraded retriever replaces each top-k slot with probability 0.5 by an E5 passage from ranks 20-50 (topical distractors), not a random passage.",
+  "DRAGIN-lite's code uses the maximum token entropy without the position weight that its docstring mentions.",
+  "No run record holds a timestamp; GPU-hours were not recorded and are not reported.",
+  "K/A/U labels stay cover-match labels in every metric view."
+ ]
+}

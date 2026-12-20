@@ -1,0 +1,25 @@
+{
+ "table6_kendall_tau_wb": [
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "kendall_tau_vs_cover": 0.9782608695652174,
+   "max_rank_change": 1
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "kendall_tau_vs_cover": 0.9573821950269712,
+   "max_rank_change": 3
+  }
+ ],
+ "table6_accuracy_change_range_pts": [
+  -1.6666666666666663,
+  -0.5333333333333301
+ ],
+ "table6_rows_changing_rank": 7,
+ "table9_conclusions_changing": 0,
+ "table11_change_range": [
+  0.004385964912280715,
+  0.09767874826698358
+ ],
+ "table11_cover_point_outside_wb_ci": 1
+}

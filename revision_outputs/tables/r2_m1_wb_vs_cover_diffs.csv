@@ -1,0 +1,77 @@
+table,block,item,quantity,cover,wb,change,rank_cover,rank_wb,rank_change,ci_excludes_0_cover,ci_excludes_0_wb,conclusion_changes
+Table 6,Llama-3.1-8B-Instruct,Closed book,accuracy,0.2926666666666667,0.2846666666666667,-0.008000000000000007,17.0,17.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Always retrieve (1 call),accuracy,0.3879999999999999,0.3796666666666666,-0.008333333333333304,5.0,5.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,IRCoT,accuracy,0.3963333333333332,0.3876666666666667,-0.00866666666666649,4.0,4.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,FLARE,accuracy,0.3236666666666667,0.3153333333333333,-0.008333333333333415,16.0,15.0,1.0,,,True
+Table 6,Llama-3.1-8B-Instruct,FLARE (0.3),accuracy,0.3243333333333333,0.3153333333333333,-0.009000000000000008,15.0,15.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,DRAGIN-lite,accuracy,0.3623333333333333,0.354,-0.008333333333333304,12.0,12.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,DRAGIN-lite (1.5),accuracy,0.3583333333333333,0.3503333333333333,-0.008000000000000007,14.0,14.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Prompted agent,accuracy,0.3866666666666667,0.3783333333333334,-0.008333333333333304,6.0,6.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Adaptive-RAG router,accuracy,0.409,0.4003333333333334,-0.0086666666666666,2.0,2.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,"Random gate (exact, rate of mean-logprob gate)",accuracy,0.3602953333333332,0.3520133333333333,-0.0082819999999999,13.0,13.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Verbal-confidence gate,accuracy,0.3756666666666666,0.368,-0.0076666666666665995,9.0,9.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Mean-logprob gate,accuracy,0.3863333333333332,0.3779999999999999,-0.008333333333333304,7.0,7.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Self-consistency gate,accuracy,0.3773333333333333,0.3696666666666666,-0.0076666666666667105,8.0,8.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Probe gate,accuracy,0.3686666666666666,0.3606666666666666,-0.008000000000000007,11.0,11.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,"Learned gate, gain, GBT, D (pre-specified)",accuracy,0.3723333333333332,0.363,-0.009333333333333194,10.0,10.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,"Learned gate, necessity, LR, D",accuracy,0.3979999999999999,0.3889999999999999,-0.009000000000000008,3.0,3.0,0.0,,,False
+Table 6,Llama-3.1-8B-Instruct,Oracle gate [privileged ceiling],accuracy,0.4516666666666666,0.4393333333333333,-0.012333333333333307,1.0,1.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Closed book,accuracy,0.22,0.2143333333333333,-0.005666666666666709,17.0,17.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Always retrieve (1 call),accuracy,0.3713333333333334,0.363,-0.008333333333333415,4.0,3.0,1.0,,,True
+Table 6,Qwen2.5-7B-Instruct,IRCoT,accuracy,0.3616666666666666,0.351,-0.010666666666666602,9.0,10.0,-1.0,,,True
+Table 6,Qwen2.5-7B-Instruct,FLARE,accuracy,0.3296666666666667,0.3233333333333333,-0.006333333333333413,14.0,14.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,FLARE (0.3),accuracy,0.282,0.2746666666666666,-0.007333333333333358,15.0,15.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,DRAGIN-lite,accuracy,0.3493333333333333,0.3423333333333334,-0.006999999999999895,12.0,12.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,DRAGIN-lite (1.5),accuracy,0.2736666666666666,0.2646666666666666,-0.009000000000000008,16.0,16.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Prompted agent,accuracy,0.3793333333333333,0.372,-0.007333333333333303,2.0,2.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Adaptive-RAG router,accuracy,0.3726666666666666,0.362,-0.010666666666666602,3.0,4.0,-1.0,,,True
+Table 6,Qwen2.5-7B-Instruct,"Random gate (exact, rate of mean-logprob gate)",accuracy,0.3411473333333333,0.3345686666666667,-0.006578666666666622,13.0,13.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Verbal-confidence gate,accuracy,0.363,0.3566666666666667,-0.006333333333333302,7.0,7.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Mean-logprob gate,accuracy,0.3583333333333332,0.3516666666666666,-0.006666666666666599,10.0,9.0,1.0,,,True
+Table 6,Qwen2.5-7B-Instruct,Self-consistency gate,accuracy,0.3640000000000001,0.3576666666666667,-0.006333333333333413,6.0,6.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Probe gate,accuracy,0.3616666666666667,0.3556666666666667,-0.006000000000000005,8.0,8.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,"Learned gate, gain, GBT, D (pre-specified)",accuracy,0.3563333333333333,0.3486666666666666,-0.007666666666666655,11.0,11.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,"Learned gate, necessity, LR, D",accuracy,0.3666666666666666,0.3600000000000001,-0.0066666666666664876,5.0,5.0,0.0,,,False
+Table 6,Qwen2.5-7B-Instruct,Oracle gate [privileged ceiling],accuracy,0.4153333333333333,0.4063333333333334,-0.008999999999999897,1.0,1.0,0.0,,,False
+Table 6,Released agent (own checkpoint and labels),HiPRAG,accuracy,0.5376666666666666,0.524,-0.013666666666666605,1.0,1.0,0.0,,,False
+Table 6,Released agent (own checkpoint and labels),ASearcher,accuracy,0.451,0.443,-0.008000000000000007,2.0,2.0,0.0,,,False
+Table 6,Released agent (own checkpoint and labels),ReSearch,accuracy,0.4453333333333333,0.4376666666666667,-0.0076666666666665995,3.0,3.0,0.0,,,False
+Table 6,Released agent (own checkpoint and labels),R1-Searcher,accuracy,0.437,0.4273333333333333,-0.009666666666666712,4.0,5.0,-1.0,,,True
+Table 6,Released agent (own checkpoint and labels),Search-R1,accuracy,0.4356666666666666,0.4283333333333333,-0.007333333333333303,5.0,4.0,1.0,,,True
+Table 6,Released agent (own checkpoint and labels),StepSearch,accuracy,0.408,0.3986666666666667,-0.009333333333333249,6.0,6.0,0.0,,,False
+Table 6,Released agent (own checkpoint and labels),ZeroSearch,accuracy,0.3733333333333333,0.368,-0.005333333333333301,7.0,7.0,0.0,,,False
+Table 6,Released agent (own checkpoint and labels),Self-RAG,accuracy,0.363,0.3463333333333333,-0.016666666666666663,8.0,8.0,0.0,,,False
+Table 9,Llama-3.1-8B-Instruct,"Gain, GBT (pre-specified)",acc,0.3853333333333333,0.3776666666666666,-0.0076666666666667105,,,,,,False
+Table 9,Llama-3.1-8B-Instruct,"Gain, GBT (pre-specified)",d_vs_always_pts,-3.733333333333334,-3.8000000000000007,-0.06666666666666687,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Gain, GBT (pre-specified)",d_vs_random_pts,2.3506,2.2739333333333334,-0.07666666666666666,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Gain, LR",acc,0.373,0.3653333333333333,-0.0076666666666667105,,,,,,False
+Table 9,Llama-3.1-8B-Instruct,"Gain, LR",d_vs_always_pts,-4.966666666666667,-5.033333333333334,-0.06666666666666732,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Gain, LR",d_vs_random_pts,1.9328666666666667,1.8322666666666672,-0.10059999999999958,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Necessity, GBT",acc,0.41,0.4020000000000001,-0.007999999999999896,,,,,,False
+Table 9,Llama-3.1-8B-Instruct,"Necessity, GBT",d_vs_always_pts,-1.2666666666666666,-1.3666666666666667,-0.10000000000000009,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Necessity, GBT",d_vs_random_pts,3.1135333333333337,3.0314000000000005,-0.08213333333333317,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Necessity, LR",acc,0.4059999999999999,0.3979999999999999,-0.008000000000000007,,,,,,False
+Table 9,Llama-3.1-8B-Instruct,"Necessity, LR",d_vs_always_pts,-1.6666666666666667,-1.7666666666666668,-0.10000000000000009,,,,True,True,False
+Table 9,Llama-3.1-8B-Instruct,"Necessity, LR",d_vs_random_pts,3.187933333333332,3.100466666666667,-0.08746666666666503,,,,True,True,False
+Table 9,Qwen2.5-7B-Instruct,"Gain, GBT (pre-specified)",acc,0.3543333333333334,0.3473333333333332,-0.007000000000000173,,,,,,False
+Table 9,Qwen2.5-7B-Instruct,"Gain, GBT (pre-specified)",d_vs_always_pts,-5.000000000000001,-5.166666666666667,-0.16666666666666607,,,,True,True,False
+Table 9,Qwen2.5-7B-Instruct,"Gain, GBT (pre-specified)",d_vs_random_pts,3.539599999999999,3.431933333333333,-0.10766666666666636,,,,True,True,False
+Table 9,Qwen2.5-7B-Instruct,"Gain, LR",acc,0.3939999999999999,0.3879999999999999,-0.006000000000000005,,,,,,False
+Table 9,Qwen2.5-7B-Instruct,"Gain, LR",d_vs_always_pts,-1.0333333333333332,-1.1,-0.06666666666666687,,,,True,True,False
+Table 9,Qwen2.5-7B-Instruct,"Gain, LR",d_vs_random_pts,3.546133333333333,3.514066666666666,-0.03206666666666713,,,,True,True,False
+Table 9,Qwen2.5-7B-Instruct,"Necessity, GBT",acc,0.3993333333333332,0.3943333333333332,-0.0050000000000000044,,,,,,False
+Table 9,Qwen2.5-7B-Instruct,"Necessity, GBT",d_vs_always_pts,-0.4999999999999998,-0.4666666666666667,0.033333333333333104,,,,False,False,False
+Table 9,Qwen2.5-7B-Instruct,"Necessity, GBT",d_vs_random_pts,3.484066666666666,3.5448,0.06073333333333375,,,,True,True,False
+Table 9,Qwen2.5-7B-Instruct,"Necessity, LR",acc,0.4056666666666666,0.3996666666666666,-0.006000000000000005,,,,,,False
+Table 9,Qwen2.5-7B-Instruct,"Necessity, LR",d_vs_always_pts,0.1333333333333333,0.0666666666666666,-0.06666666666666671,,,,False,False,False
+Table 9,Qwen2.5-7B-Instruct,"Necessity, LR",d_vs_random_pts,3.2579333333333342,3.2129333333333334,-0.04500000000000082,,,,True,True,False
+Table 11,HR(theta),Llama-3.1-8B-Instruct,HR(theta),0.2572604216384351,0.3549391699054187,0.09767874826698358,,,,,,True
+Table 11,HR(theta),Qwen2.5-7B-Instruct,HR(theta),0.2362871656413105,0.278039547787736,0.04175238214642549,,,,,,False
+Table 11,RH(pi),ASearcher,RH(pi),0.1609081811855465,0.2078867386904198,0.046978557504873286,,,,,,False
+Table 11,RH(pi),HiPRAG,RH(pi),0.1068465033195515,0.1440099160099864,0.03716341269043488,,,,,,False
+Table 11,RH(pi),R1-Searcher,RH(pi),0.1252067290326855,0.1452425072079985,0.02003577817531299,,,,,,False
+Table 11,RH(pi),ReSearch,RH(pi),0.1558367202286978,0.2000153304157494,0.044178610187051603,,,,,,False
+Table 11,RH(pi),Search-R1,RH(pi),0.1469853498848481,0.1992677104534156,0.0522823605685675,,,,,,False
+Table 11,RH(pi),Self-RAG,RH(pi),0.1238275613275613,0.2068903318903318,0.08306277056277049,,,,,,False
+Table 11,RH(pi),StepSearch,RH(pi),0.1936205157045125,0.2445332773059683,0.0509127616014558,,,,,,False
+Table 11,RH(pi),ZeroSearch,RH(pi),0.2222681207918692,0.2266540857041499,0.004385964912280715,,,,,,False
