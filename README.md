@@ -84,6 +84,23 @@ and PDF figures in `revision_outputs/figures/`, `revision_outputs/cpu_revision_s
 | `r2_m1_wb_vs_cover.py` | M1 | Tables 6, 9 and 11 under whole-word vs cover match |
 | `r2_figures.py`, `r2_build.py` | presentation | Refreshed figures; summary, manifest, ZIP |
 
+## IP&M Round 3: CPU controls and the RunPod GPU kit
+
+Part A (CPU, no model call; outputs `revision_outputs/tables/r3_*`, `revision_outputs/r3_cpu_summary.json`):
+
+| Script | Comment | What it computes |
+|---|---|---|
+| `r3_m2_within_dataset_auroc.py` | M2 / Q1 | Pooled vs macro within-dataset AUROC for positive gain, 7 raw signals and 4 learned gates, main and fresh |
+| `r3_m3_learned_vs_datasetid.py` | M3 / Q2 | Learned gates minus dataset-ID-only gates on fresh questions, paired bootstrap CI and McNemar, natural and matched call rates |
+| `r3_m7_threshold_stability.py` | M7 / Q4 | 200 bootstrap refits per reader of the four frozen gates: spread of threshold, CV and fresh call rates |
+| `r3_m1_m11_availability.py` | M1 / Q6, M11 | Whole-word-primary Tables 6, 9, 11; which inputs are archived (no label sample texts, no E3 passage texts) |
+| `r3_summary.py` | all | `r3_cpu_summary.json` |
+
+Part B: `runpod_gpu_kit/` holds four GPU jobs (QPP retrieval scores and E3 gold-in-top-k; disjoint 8+8 closed-book
+samples with texts; agent direct-answer and BM25 controls; per-question latency) with `run_all_gpu.sh`,
+`package_outputs.sh` and a CPU dry run (`SC_MOCK=1`). `python revision_scripts/r3_build_runpod_kit.py .` fills its
+`data/`, copies `src/wts` in and writes `searchcal_runpod_gpu_kit.zip` (not tracked). See `runpod_gpu_kit/RUNPOD_README.md`.
+
 ## Correctness audit: LLM judge and two blind human annotators
 
 The 440 audited rows (S1: 180 harmful flips; S2: 200 string-match disagreements; S3: 60 gold-removed answers) were

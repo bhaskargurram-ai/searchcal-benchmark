@@ -1,0 +1,813 @@
+{
+ "round": "IP&M Round 3 (v7), Part A: CPU only, no GPU inference and no model calls",
+ "M2_within_dataset_gain_auroc": [
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Verbal confidence",
+   "pooled": 0.549,
+   "macro_within": 0.564,
+   "macro_ci": [
+    0.534,
+    0.593
+   ],
+   "pooled_minus_macro": -0.015
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Need-search prompt",
+   "pooled": 0.491,
+   "macro_within": 0.566,
+   "macro_ci": [
+    0.538,
+    0.596
+   ],
+   "pooled_minus_macro": -0.076
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Mean log-probability",
+   "pooled": 0.605,
+   "macro_within": 0.58,
+   "macro_ci": [
+    0.548,
+    0.611
+   ],
+   "pooled_minus_macro": 0.025
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Minimum token probability",
+   "pooled": 0.611,
+   "macro_within": 0.586,
+   "macro_ci": [
+    0.554,
+    0.617
+   ],
+   "pooled_minus_macro": 0.026
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Entropy",
+   "pooled": 0.591,
+   "macro_within": 0.565,
+   "macro_ci": [
+    0.536,
+    0.594
+   ],
+   "pooled_minus_macro": 0.026
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Self-consistency (8 samples)",
+   "pooled": 0.603,
+   "macro_within": 0.591,
+   "macro_ci": [
+    0.56,
+    0.622
+   ],
+   "pooled_minus_macro": 0.012
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Linear probe",
+   "pooled": 0.503,
+   "macro_within": 0.51,
+   "macro_ci": [
+    0.48,
+    0.54
+   ],
+   "pooled_minus_macro": -0.007
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned gain GBT (pre-specified)",
+   "pooled": 0.688,
+   "macro_within": 0.628,
+   "macro_ci": [
+    0.599,
+    0.654
+   ],
+   "pooled_minus_macro": 0.06
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned gain LR",
+   "pooled": 0.659,
+   "macro_within": 0.581,
+   "macro_ci": [
+    0.549,
+    0.611
+   ],
+   "pooled_minus_macro": 0.078
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned necessity GBT",
+   "pooled": 0.587,
+   "macro_within": 0.591,
+   "macro_ci": [
+    0.562,
+    0.62
+   ],
+   "pooled_minus_macro": -0.004
+  },
+  {
+   "split": "main",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned necessity LR",
+   "pooled": 0.572,
+   "macro_within": 0.575,
+   "macro_ci": [
+    0.547,
+    0.603
+   ],
+   "pooled_minus_macro": -0.004
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Verbal confidence",
+   "pooled": 0.55,
+   "macro_within": 0.552,
+   "macro_ci": [
+    0.525,
+    0.577
+   ],
+   "pooled_minus_macro": -0.002
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Need-search prompt",
+   "pooled": 0.493,
+   "macro_within": 0.552,
+   "macro_ci": [
+    0.526,
+    0.58
+   ],
+   "pooled_minus_macro": -0.059
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Mean log-probability",
+   "pooled": 0.616,
+   "macro_within": 0.587,
+   "macro_ci": [
+    0.561,
+    0.612
+   ],
+   "pooled_minus_macro": 0.03
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Minimum token probability",
+   "pooled": 0.618,
+   "macro_within": 0.597,
+   "macro_ci": [
+    0.571,
+    0.621
+   ],
+   "pooled_minus_macro": 0.022
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Entropy",
+   "pooled": 0.609,
+   "macro_within": 0.578,
+   "macro_ci": [
+    0.552,
+    0.602
+   ],
+   "pooled_minus_macro": 0.031
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Self-consistency (8 samples)",
+   "pooled": 0.616,
+   "macro_within": 0.591,
+   "macro_ci": [
+    0.566,
+    0.615
+   ],
+   "pooled_minus_macro": 0.024
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Linear probe",
+   "pooled": 0.512,
+   "macro_within": 0.518,
+   "macro_ci": [
+    0.493,
+    0.544
+   ],
+   "pooled_minus_macro": -0.006
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned gain GBT (pre-specified)",
+   "pooled": 0.678,
+   "macro_within": 0.618,
+   "macro_ci": [
+    0.591,
+    0.645
+   ],
+   "pooled_minus_macro": 0.059
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned gain LR",
+   "pooled": 0.673,
+   "macro_within": 0.607,
+   "macro_ci": [
+    0.581,
+    0.631
+   ],
+   "pooled_minus_macro": 0.066
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned necessity GBT",
+   "pooled": 0.598,
+   "macro_within": 0.588,
+   "macro_ci": [
+    0.562,
+    0.612
+   ],
+   "pooled_minus_macro": 0.01
+  },
+  {
+   "split": "fresh",
+   "reader": "Qwen2.5-7B-Instruct",
+   "signal": "Learned necessity LR",
+   "pooled": 0.588,
+   "macro_within": 0.586,
+   "macro_ci": [
+    0.558,
+    0.611
+   ],
+   "pooled_minus_macro": 0.002
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Verbal confidence",
+   "pooled": 0.534,
+   "macro_within": 0.56,
+   "macro_ci": [
+    0.531,
+    0.589
+   ],
+   "pooled_minus_macro": -0.025
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Need-search prompt",
+   "pooled": 0.502,
+   "macro_within": 0.539,
+   "macro_ci": [
+    0.51,
+    0.568
+   ],
+   "pooled_minus_macro": -0.037
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Mean log-probability",
+   "pooled": 0.573,
+   "macro_within": 0.574,
+   "macro_ci": [
+    0.547,
+    0.604
+   ],
+   "pooled_minus_macro": -0.001
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Minimum token probability",
+   "pooled": 0.577,
+   "macro_within": 0.577,
+   "macro_ci": [
+    0.548,
+    0.606
+   ],
+   "pooled_minus_macro": -0.0
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Entropy",
+   "pooled": 0.558,
+   "macro_within": 0.565,
+   "macro_ci": [
+    0.538,
+    0.595
+   ],
+   "pooled_minus_macro": -0.007
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Self-consistency (8 samples)",
+   "pooled": 0.546,
+   "macro_within": 0.551,
+   "macro_ci": [
+    0.525,
+    0.579
+   ],
+   "pooled_minus_macro": -0.005
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Linear probe",
+   "pooled": 0.499,
+   "macro_within": 0.523,
+   "macro_ci": [
+    0.496,
+    0.551
+   ],
+   "pooled_minus_macro": -0.023
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned gain GBT (pre-specified)",
+   "pooled": 0.614,
+   "macro_within": 0.578,
+   "macro_ci": [
+    0.549,
+    0.606
+   ],
+   "pooled_minus_macro": 0.037
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned gain LR",
+   "pooled": 0.643,
+   "macro_within": 0.597,
+   "macro_ci": [
+    0.57,
+    0.625
+   ],
+   "pooled_minus_macro": 0.046
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned necessity GBT",
+   "pooled": 0.55,
+   "macro_within": 0.573,
+   "macro_ci": [
+    0.546,
+    0.601
+   ],
+   "pooled_minus_macro": -0.023
+  },
+  {
+   "split": "main",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned necessity LR",
+   "pooled": 0.566,
+   "macro_within": 0.577,
+   "macro_ci": [
+    0.55,
+    0.605
+   ],
+   "pooled_minus_macro": -0.011
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Verbal confidence",
+   "pooled": 0.549,
+   "macro_within": 0.556,
+   "macro_ci": [
+    0.53,
+    0.582
+   ],
+   "pooled_minus_macro": -0.007
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Need-search prompt",
+   "pooled": 0.503,
+   "macro_within": 0.534,
+   "macro_ci": [
+    0.509,
+    0.565
+   ],
+   "pooled_minus_macro": -0.031
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Mean log-probability",
+   "pooled": 0.564,
+   "macro_within": 0.56,
+   "macro_ci": [
+    0.536,
+    0.586
+   ],
+   "pooled_minus_macro": 0.004
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Minimum token probability",
+   "pooled": 0.558,
+   "macro_within": 0.557,
+   "macro_ci": [
+    0.534,
+    0.582
+   ],
+   "pooled_minus_macro": 0.001
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Entropy",
+   "pooled": 0.558,
+   "macro_within": 0.555,
+   "macro_ci": [
+    0.53,
+    0.579
+   ],
+   "pooled_minus_macro": 0.004
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Self-consistency (8 samples)",
+   "pooled": 0.537,
+   "macro_within": 0.543,
+   "macro_ci": [
+    0.519,
+    0.565
+   ],
+   "pooled_minus_macro": -0.006
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Linear probe",
+   "pooled": 0.487,
+   "macro_within": 0.494,
+   "macro_ci": [
+    0.469,
+    0.519
+   ],
+   "pooled_minus_macro": -0.007
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned gain GBT (pre-specified)",
+   "pooled": 0.605,
+   "macro_within": 0.596,
+   "macro_ci": [
+    0.569,
+    0.623
+   ],
+   "pooled_minus_macro": 0.01
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned gain LR",
+   "pooled": 0.619,
+   "macro_within": 0.601,
+   "macro_ci": [
+    0.573,
+    0.625
+   ],
+   "pooled_minus_macro": 0.018
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned necessity GBT",
+   "pooled": 0.524,
+   "macro_within": 0.534,
+   "macro_ci": [
+    0.511,
+    0.558
+   ],
+   "pooled_minus_macro": -0.01
+  },
+  {
+   "split": "fresh",
+   "reader": "Llama-3.1-8B-Instruct",
+   "signal": "Learned necessity LR",
+   "pooled": 0.538,
+   "macro_within": 0.548,
+   "macro_ci": [
+    0.523,
+    0.571
+   ],
+   "pooled_minus_macro": -0.009
+  }
+ ],
+ "M3_pre_specified_gate_vs_dataset_id": [
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "vs": "Dataset-ID-only gate (gain)",
+   "comparison": "natural rates",
+   "calls_learned": 0.378,
+   "calls_dataset_id": 0.667,
+   "d_pts": -4.27,
+   "ci": [
+    -5.3,
+    -3.2
+   ],
+   "p_mcnemar": 0.0
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "vs": "Dataset-ID-only gate (gain)",
+   "comparison": "learned at dataset-ID rate",
+   "calls_learned": 0.667,
+   "calls_dataset_id": 0.667,
+   "d_pts": -0.7,
+   "ci": [
+    -1.63,
+    0.2
+   ],
+   "p_mcnemar": 0.1643
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "vs": "Dataset-ID-only gate (necessity)",
+   "comparison": "natural rates",
+   "calls_learned": 0.378,
+   "calls_dataset_id": 0.667,
+   "d_pts": -1.6,
+   "ci": [
+    -2.77,
+    -0.43
+   ],
+   "p_mcnemar": 0.0109
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "vs": "Dataset-ID-only gate (necessity)",
+   "comparison": "learned at dataset-ID rate",
+   "calls_learned": 0.667,
+   "calls_dataset_id": 0.667,
+   "d_pts": 1.97,
+   "ci": [
+    0.9,
+    3.0
+   ],
+   "p_mcnemar": 0.0005
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "vs": "Dataset-ID-only gate (gain)",
+   "comparison": "natural rates",
+   "calls_learned": 0.442,
+   "calls_dataset_id": 0.333,
+   "d_pts": 2.03,
+   "ci": [
+    1.0,
+    3.1
+   ],
+   "p_mcnemar": 0.0003
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "vs": "Dataset-ID-only gate (gain)",
+   "comparison": "learned at dataset-ID rate",
+   "calls_learned": 0.333,
+   "calls_dataset_id": 0.333,
+   "d_pts": 0.5,
+   "ci": [
+    -0.47,
+    1.5
+   ],
+   "p_mcnemar": 0.3549
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "vs": "Dataset-ID-only gate (necessity)",
+   "comparison": "natural rates",
+   "calls_learned": 0.442,
+   "calls_dataset_id": 0.833,
+   "d_pts": -2.33,
+   "ci": [
+    -3.57,
+    -1.07
+   ],
+   "p_mcnemar": 0.0003
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "vs": "Dataset-ID-only gate (necessity)",
+   "comparison": "learned at dataset-ID rate",
+   "calls_learned": 0.833,
+   "calls_dataset_id": 0.833,
+   "d_pts": 0.67,
+   "ci": [
+    -0.27,
+    1.6
+   ],
+   "p_mcnemar": 0.1833
+  }
+ ],
+ "M7_threshold_stability": [
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "gate": "Gain, GBT (pre-specified)",
+   "calls_fresh_full": 0.442,
+   "calls_fresh_q025_q975": [
+    0.242,
+    0.437
+   ],
+   "calls_fresh_sd": 0.051,
+   "calls_cv_q025_q975": [
+    0.25,
+    0.4
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -7.57,
+    -3.9
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "gate": "Gain, LR",
+   "calls_fresh_full": 0.353,
+   "calls_fresh_q025_q975": [
+    0.317,
+    0.649
+   ],
+   "calls_fresh_sd": 0.088,
+   "calls_cv_q025_q975": [
+    0.324,
+    0.65
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -5.47,
+    -1.4
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "gate": "Necessity, GBT",
+   "calls_fresh_full": 0.672,
+   "calls_fresh_q025_q975": [
+    0.567,
+    0.8
+   ],
+   "calls_fresh_sd": 0.058,
+   "calls_cv_q025_q975": [
+    0.599,
+    0.8
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -2.9,
+    -0.17
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "gate": "Necessity, LR",
+   "calls_fresh_full": 0.631,
+   "calls_fresh_q025_q975": [
+    0.569,
+    0.712
+   ],
+   "calls_fresh_sd": 0.035,
+   "calls_cv_q025_q975": [
+    0.575,
+    0.7
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -3.1,
+    -0.57
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "gate": "Gain, GBT (pre-specified)",
+   "calls_fresh_full": 0.378,
+   "calls_fresh_q025_q975": [
+    0.323,
+    0.546
+   ],
+   "calls_fresh_sd": 0.06,
+   "calls_cv_q025_q975": [
+    0.325,
+    0.525
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -6.54,
+    -2.77
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "gate": "Gain, LR",
+   "calls_fresh_full": 0.61,
+   "calls_fresh_q025_q975": [
+    0.472,
+    0.737
+   ],
+   "calls_fresh_sd": 0.067,
+   "calls_cv_q025_q975": [
+    0.475,
+    0.75
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -3.2,
+    -0.2
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "gate": "Necessity, GBT",
+   "calls_fresh_full": 0.769,
+   "calls_fresh_q025_q975": [
+    0.71,
+    0.831
+   ],
+   "calls_fresh_sd": 0.035,
+   "calls_cv_q025_q975": [
+    0.725,
+    0.825
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -0.97,
+    0.03
+   ],
+   "refits": 200
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "gate": "Necessity, LR",
+   "calls_fresh_full": 0.819,
+   "calls_fresh_q025_q975": [
+    0.623,
+    0.842
+   ],
+   "calls_fresh_sd": 0.061,
+   "calls_cv_q025_q975": [
+    0.625,
+    0.85
+   ],
+   "d_vs_always_q025_q975_pts": [
+    -1.8,
+    0.23
+   ],
+   "refits": 200
+  }
+ ],
+ "M1_wb_primary": {
+  "label_sample_texts_archived": false,
+  "label_fields": [
+   "cb_greedy",
+   "cb_greedy_correct",
+   "consistency",
+   "id",
+   "label",
+   "n",
+   "n_correct"
+  ],
+  "note": "whole-word scoring of every answer; K/A/U from the archived 8-sample cover counts until RunPod job 02"
+ },
+ "M11_gold_in_topk": {
+  "passage_text_saved": false,
+  "doc_ids_saved": 410420,
+  "transcripts_with_injected_passages_max_share": 0.006,
+  "computed_by": "runpod_gpu_kit/01_qpp_retrieval_scores.py (part B)"
+ },
+ "runpod_kit": "searchcal_runpod_gpu_kit.zip (built by revision_scripts/r3_build_runpod_kit.py; not tracked)"
+}

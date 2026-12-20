@@ -1,0 +1,15 @@
+# GPU kit for the SEARCHCAL Round 3 runs (CUDA 12.x pod image with Python 3.10-3.12)
+vllm>=0.6.3
+torch
+transformers
+sentence-transformers
+faiss-cpu
+pyserini>=0.24
+numpy
+pandas
+pyyaml
+tqdm
+scikit-learn
+huggingface_hub
+requests
+bm25s

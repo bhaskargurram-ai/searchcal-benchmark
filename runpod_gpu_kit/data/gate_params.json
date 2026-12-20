@@ -1,0 +1,10 @@
+{
+ "qwen2.5-7b-it": {
+  "mean_logprob_tau": 0.02090144016969129,
+  "rule": "retrieve if -mean_logprob > tau; tau maximises acc - 0.1 calls on all 3,000 main questions (41-quantile grid)"
+ },
+ "llama3.1-8b-it": {
+  "mean_logprob_tau": 0.24508575446943723,
+  "rule": "retrieve if -mean_logprob > tau; tau maximises acc - 0.1 calls on all 3,000 main questions (41-quantile grid)"
+ }
+}

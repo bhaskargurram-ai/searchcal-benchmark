@@ -14,3 +14,13 @@ revision_outputs/**/*.pkl
 revision_outputs/audit_key_private.csv
 searchcal_cpu_revision_bundle.zip
 searchcal_cpu_round2_bundle.zip
+searchcal_runpod_gpu_kit.zip
+runpod_gpu_kit/wts/
+runpod_gpu_kit/outputs*/
+runpod_gpu_kit/work*/
+runpod_gpu_kit/logs/
+runpod_gpu_kit/timing_log*.json
+runpod_gpu_kit/runpod_manifest*.json
+runpod_gpu_kit/runpod_gpu_outputs*.zip
+runpod_gpu_kit/kit_manifest.json
+runpod_gpu_kit/__pycache__/

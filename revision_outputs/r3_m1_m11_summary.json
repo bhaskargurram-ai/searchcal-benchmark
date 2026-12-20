@@ -1,0 +1,16 @@
+{
+ "label_sample_texts_archived": false,
+ "label_fields": [
+  "cb_greedy",
+  "cb_greedy_correct",
+  "consistency",
+  "id",
+  "label",
+  "n",
+  "n_correct"
+ ],
+ "label_records": 30000,
+ "e3_passage_text_saved": false,
+ "e3_transcripts_with_injected_passages_max_share": 0.006,
+ "e3_doc_ids_saved": 410420
+}
