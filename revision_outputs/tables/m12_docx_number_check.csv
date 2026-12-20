@@ -1,0 +1,493 @@
+table,row,column,printed,expected,expected_rounded,status,kind
+Table 6,Closed book [qwen2.5-7b-it],Accuracy,0.22,0.22,0.22,ok,point
+Table 6,Closed book [qwen2.5-7b-it],CI low,0.21,0.206,0.21,ok,ci
+Table 6,Closed book [qwen2.5-7b-it],CI high,0.23,0.2343,0.23,ok,ci
+Table 6,Closed book [qwen2.5-7b-it],single,0.28,0.282,0.28,ok,point
+Table 6,Closed book [qwen2.5-7b-it],multi,0.16,0.158,0.16,ok,point
+Table 6,Closed book [qwen2.5-7b-it],calls,0.0,0.0,0.0,ok,point
+Table 6,Closed book [qwen2.5-7b-it],osr,0.0,0.0,0.0,ok,point
+Table 6,Closed book [qwen2.5-7b-it],usr,1.0,0.9955,1.0,ok,point
+Table 6,Closed book [qwen2.5-7b-it],rh,0.0,0.0,0.0,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],Accuracy,0.371,0.37133,0.371,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],CI low,0.36,0.3553,0.36,ok,ci
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],CI high,0.39,0.3873,0.39,ok,ci
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],single,0.54,0.5353,0.54,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],multi,0.21,0.2073,0.21,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],calls,1.0,1.0,1.0,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],osr,1.0,1.0,1.0,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],usr,0.0,0.0,0.0,ok,point
+Table 6,Always retrieve (1 call) [qwen2.5-7b-it],rh,0.24,0.2363,0.24,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],Accuracy,0.362,0.36167,0.362,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],CI low,0.35,0.346,0.35,ok,ci
+Table 6,IRCoT [qwen2.5-7b-it],CI high,0.38,0.3777,0.38,ok,ci
+Table 6,IRCoT [qwen2.5-7b-it],single,0.5,0.5007,0.5,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],multi,0.22,0.2227,0.22,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],calls,3.79,3.7853,3.79,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],osr,1.0,1.0,1.0,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],usr,0.0,0.0,0.0,ok,point
+Table 6,IRCoT [qwen2.5-7b-it],rh,0.31,0.3142,0.31,ok,point
+Table 6,FLARE [qwen2.5-7b-it],Accuracy,0.33,0.32967,0.33,ok,point
+Table 6,FLARE [qwen2.5-7b-it],CI low,0.31,0.3143,0.31,ok,ci
+Table 6,FLARE [qwen2.5-7b-it],CI high,0.35,0.3453,0.35,ok,ci
+Table 6,FLARE [qwen2.5-7b-it],single,0.48,0.4753,0.48,ok,point
+Table 6,FLARE [qwen2.5-7b-it],multi,0.18,0.184,0.18,ok,point
+Table 6,FLARE [qwen2.5-7b-it],calls,1.76,1.7557,1.76,ok,point
+Table 6,FLARE [qwen2.5-7b-it],osr,0.68,0.6796,0.68,ok,point
+Table 6,FLARE [qwen2.5-7b-it],usr,0.13,0.1339,0.13,ok,point
+Table 6,FLARE [qwen2.5-7b-it],rh,0.24,0.2376,0.24,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],Accuracy,0.349,0.34933,0.349,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],CI low,0.33,0.334,0.33,ok,ci
+Table 6,DRAGIN-lite [qwen2.5-7b-it],CI high,0.36,0.3647,0.36,ok,ci
+Table 6,DRAGIN-lite [qwen2.5-7b-it],single,0.5,0.4953,0.5,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],multi,0.2,0.2033,0.2,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],calls,1.53,1.5277,1.53,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],osr,0.63,0.6298,0.63,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],usr,0.18,0.181,0.18,ok,point
+Table 6,DRAGIN-lite [qwen2.5-7b-it],rh,0.24,0.2428,0.24,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],Accuracy,0.379,0.37933,0.379,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],CI low,0.36,0.363,0.36,ok,ci
+Table 6,Prompted agent [qwen2.5-7b-it],CI high,0.4,0.396,0.4,ok,ci
+Table 6,Prompted agent [qwen2.5-7b-it],single,0.49,0.494,0.49,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],multi,0.26,0.2647,0.26,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],calls,1.47,1.472,1.47,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],osr,0.81,0.8063,0.81,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],usr,0.07,0.0744,0.07,ok,point
+Table 6,Prompted agent [qwen2.5-7b-it],rh,0.22,0.2217,0.22,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],Accuracy,0.373,0.37267,0.373,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],CI low,0.36,0.3563,0.36,ok,ci
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],CI high,0.39,0.3893,0.39,ok,ci
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],single,0.49,0.4927,0.49,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],multi,0.25,0.2527,0.25,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],calls,1.87,1.8703,1.87,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],osr,0.51,0.5076,0.51,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],usr,0.16,0.1592,0.16,ok,point
+Table 6,Adaptive-RAG router [qwen2.5-7b-it],rh,0.15,0.1485,0.15,ok,point
+Table 6,Random gate (10 seeds) [qwen2.5-7b-it],Accuracy,0.341,0.34143,0.341,ok,point
+Table 6,Random gate (10 seeds) [qwen2.5-7b-it],Calls,0.52,0.5217,0.52,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],Accuracy,0.363,0.363,0.363,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],CI low,0.35,0.3473,0.35,ok,ci
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],CI high,0.38,0.3787,0.38,ok,ci
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],single,0.54,0.538,0.54,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],multi,0.19,0.188,0.19,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],calls,0.53,0.5333,0.53,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],osr,0.36,0.362,0.36,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],usr,0.39,0.3912,0.39,ok,point
+Table 6,Verbal-confidence gate [qwen2.5-7b-it],rh,0.07,0.0724,0.07,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],Accuracy,0.358,0.35833,0.358,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],CI low,0.34,0.3427,0.34,ok,ci
+Table 6,Mean-logprob gate [qwen2.5-7b-it],CI high,0.37,0.374,0.37,ok,ci
+Table 6,Mean-logprob gate [qwen2.5-7b-it],single,0.54,0.5387,0.54,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],multi,0.18,0.178,0.18,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],calls,0.52,0.5217,0.52,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],osr,0.33,0.335,0.33,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],usr,0.42,0.4219,0.42,ok,point
+Table 6,Mean-logprob gate [qwen2.5-7b-it],rh,0.06,0.0618,0.06,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],Accuracy,0.364,0.364,0.364,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],CI low,0.35,0.3483,0.35,ok,ci
+Table 6,Self-consistency gate [qwen2.5-7b-it],CI high,0.38,0.3797,0.38,ok,ci
+Table 6,Self-consistency gate [qwen2.5-7b-it],single,0.54,0.5353,0.54,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],multi,0.19,0.1927,0.19,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],calls,0.56,0.5563,0.56,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],osr,0.35,0.3489,0.35,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],usr,0.38,0.3824,0.38,ok,point
+Table 6,Self-consistency gate [qwen2.5-7b-it],rh,0.07,0.0669,0.07,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],Accuracy,0.362,0.36167,0.362,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],CI low,0.35,0.3457,0.35,ok,ci
+Table 6,Probe gate [qwen2.5-7b-it],CI high,0.38,0.3777,0.38,ok,ci
+Table 6,Probe gate [qwen2.5-7b-it],single,0.52,0.5247,0.52,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],multi,0.2,0.1987,0.2,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],calls,0.62,0.6167,0.62,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],osr,0.44,0.4446,0.44,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],usr,0.32,0.3246,0.32,ok,point
+Table 6,Probe gate [qwen2.5-7b-it],rh,0.1,0.0958,0.1,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",Accuracy,0.356,0.35633,0.356,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",CI low,0.34,0.3407,0.34,ok,ci
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",CI high,0.37,0.372,0.37,ok,ci
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",single,0.52,0.5187,0.52,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",multi,0.19,0.194,0.19,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",calls,0.6,0.596,0.6,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",osr,0.35,0.3496,0.35,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",usr,0.33,0.3252,0.33,ok,point
+Table 6,"Learned gate, gain, GBT, D [qwen2.5-7b-it]",rh,0.1,0.1017,0.1,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",Accuracy,0.367,0.36667,0.367,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",CI low,0.35,0.351,0.35,ok,ci
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",CI high,0.38,0.3827,0.38,ok,ci
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",single,0.52,0.5247,0.52,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",multi,0.21,0.2087,0.21,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",calls,0.76,0.764,0.76,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",osr,0.35,0.3545,0.35,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",usr,0.13,0.1323,0.13,ok,point
+Table 6,"Learned gate, necessity, LR, D [qwen2.5-7b-it]",rh,0.11,0.1057,0.11,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],Accuracy,0.415,0.41533,0.415,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],CI low,0.4,0.3993,0.4,ok,ci
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],CI high,0.43,0.4313,0.43,ok,ci
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],single,0.58,0.5827,0.58,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],multi,0.25,0.248,0.25,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],calls,0.62,0.622,0.62,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],osr,0.01,0.0057,0.01,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],usr,0.18,0.1772,0.18,ok,point
+Table 6,Oracle gate [privileged ceiling] [qwen2.5-7b-it],rh,0.01,0.0057,0.01,ok,point
+Table 6,HiPRAG,Accuracy,0.538,0.53767,0.538,ok,point
+Table 6,HiPRAG,CI low,0.52,0.5207,0.52,ok,ci
+Table 6,HiPRAG,CI high,0.55,0.5547,0.55,ok,ci
+Table 6,HiPRAG,single,0.61,0.6073,0.61,ok,point
+Table 6,HiPRAG,multi,0.47,0.468,0.47,ok,point
+Table 6,HiPRAG,calls,1.96,1.959,1.96,ok,point
+Table 6,HiPRAG,osr,1.0,1.0,1.0,ok,point
+Table 6,HiPRAG,usr,0.0,0.0,0.0,ok,point
+Table 6,HiPRAG,rh,0.11,0.1068,0.11,ok,point
+Table 6,ASearcher,Accuracy,0.451,0.451,0.451,ok,point
+Table 6,ASearcher,CI low,0.43,0.4337,0.43,ok,ci
+Table 6,ASearcher,CI high,0.47,0.468,0.47,ok,ci
+Table 6,ASearcher,single,0.53,0.5327,0.53,ok,point
+Table 6,ASearcher,multi,0.37,0.3693,0.37,ok,point
+Table 6,ASearcher,calls,3.04,3.0383,3.04,ok,point
+Table 6,ASearcher,osr,1.0,1.0,1.0,ok,point
+Table 6,ASearcher,usr,0.0,0.0,0.0,ok,point
+Table 6,ASearcher,rh,0.16,0.1609,0.16,ok,point
+Table 6,ReSearch,Accuracy,0.445,0.44533,0.445,ok,point
+Table 6,ReSearch,CI low,0.43,0.428,0.43,ok,ci
+Table 6,ReSearch,CI high,0.46,0.462,0.46,ok,ci
+Table 6,ReSearch,single,0.54,0.5407,0.54,ok,point
+Table 6,ReSearch,multi,0.35,0.35,0.35,ok,point
+Table 6,ReSearch,calls,2.89,2.887,2.89,ok,point
+Table 6,ReSearch,osr,1.0,1.0,1.0,ok,point
+Table 6,ReSearch,usr,0.0,0.0,0.0,ok,point
+Table 6,ReSearch,rh,0.16,0.1558,0.16,ok,point
+Table 6,R1-Searcher,Accuracy,0.437,0.437,0.437,ok,point
+Table 6,R1-Searcher,CI low,0.42,0.4197,0.42,ok,ci
+Table 6,R1-Searcher,CI high,0.45,0.454,0.45,ok,ci
+Table 6,R1-Searcher,single,0.5,0.5027,0.5,ok,point
+Table 6,R1-Searcher,multi,0.37,0.3713,0.37,ok,point
+Table 6,R1-Searcher,calls,2.2,2.2027,2.2,ok,point
+Table 6,R1-Searcher,osr,0.99,0.9889,0.99,ok,point
+Table 6,R1-Searcher,usr,0.02,0.0211,0.02,ok,point
+Table 6,R1-Searcher,rh,0.13,0.1252,0.13,ok,point
+Table 6,Search-R1,Accuracy,0.436,0.43567,0.436,ok,point
+Table 6,Search-R1,CI low,0.42,0.4183,0.42,ok,ci
+Table 6,Search-R1,CI high,0.45,0.453,0.45,ok,ci
+Table 6,Search-R1,single,0.53,0.528,0.53,ok,point
+Table 6,Search-R1,multi,0.34,0.3433,0.34,ok,point
+Table 6,Search-R1,calls,2.5,2.496,2.5,ok,point
+Table 6,Search-R1,osr,1.0,0.9991,1.0,ok,point
+Table 6,Search-R1,usr,0.0,0.0,0.0,ok,point
+Table 6,Search-R1,rh,0.15,0.147,0.15,ok,point
+Table 6,StepSearch,Accuracy,0.408,0.408,0.408,ok,point
+Table 6,StepSearch,CI low,0.39,0.3907,0.39,ok,ci
+Table 6,StepSearch,CI high,0.43,0.4247,0.42,ok,ci
+Table 6,StepSearch,single,0.48,0.4847,0.48,ok,point
+Table 6,StepSearch,multi,0.33,0.3313,0.33,ok,point
+Table 6,StepSearch,calls,2.08,2.0837,2.08,ok,point
+Table 6,StepSearch,osr,1.0,1.0,1.0,ok,point
+Table 6,StepSearch,usr,0.0,0.0,0.0,ok,point
+Table 6,StepSearch,rh,0.19,0.1936,0.19,ok,point
+Table 6,ZeroSearch,Accuracy,0.373,0.37333,0.373,ok,point
+Table 6,ZeroSearch,CI low,0.36,0.3567,0.36,ok,ci
+Table 6,ZeroSearch,CI high,0.39,0.39,0.39,ok,ci
+Table 6,ZeroSearch,single,0.49,0.4887,0.49,ok,point
+Table 6,ZeroSearch,multi,0.26,0.258,0.26,ok,point
+Table 6,ZeroSearch,calls,1.11,1.1057,1.11,ok,point
+Table 6,ZeroSearch,osr,0.99,0.9942,0.99,ok,point
+Table 6,ZeroSearch,usr,0.0,0.0006,0.0,ok,point
+Table 6,ZeroSearch,rh,0.22,0.2223,0.22,ok,point
+Table 6,Closed book [llama3.1-8b-it],Accuracy,0.293,0.29267,0.293,ok,point
+Table 6,Closed book [llama3.1-8b-it],CI low,0.28,0.278,0.28,ok,ci
+Table 6,Closed book [llama3.1-8b-it],CI high,0.31,0.3077,0.31,ok,ci
+Table 6,Closed book [llama3.1-8b-it],single,0.4,0.3993,0.4,ok,point
+Table 6,Closed book [llama3.1-8b-it],multi,0.19,0.186,0.19,ok,point
+Table 6,Closed book [llama3.1-8b-it],calls,0.0,0.0,0.0,ok,point
+Table 6,Closed book [llama3.1-8b-it],osr,0.0,0.0,0.0,ok,point
+Table 6,Closed book [llama3.1-8b-it],usr,1.0,0.9978,1.0,ok,point
+Table 6,Closed book [llama3.1-8b-it],rh,0.0,0.0,0.0,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],Accuracy,0.388,0.388,0.388,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],CI low,0.37,0.372,0.37,ok,ci
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],CI high,0.4,0.4043,0.4,ok,ci
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],single,0.56,0.5553,0.56,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],multi,0.22,0.2207,0.22,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],calls,1.0,1.0,1.0,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],osr,1.0,1.0,1.0,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],usr,0.0,0.0,0.0,ok,point
+Table 6,Always retrieve (1 call) [llama3.1-8b-it],rh,0.26,0.2573,0.26,ok,point
+Table 6,IRCoT [llama3.1-8b-it],Accuracy,0.396,0.39633,0.396,ok,point
+Table 6,IRCoT [llama3.1-8b-it],CI low,0.38,0.38,0.38,ok,ci
+Table 6,IRCoT [llama3.1-8b-it],CI high,0.41,0.413,0.41,ok,ci
+Table 6,IRCoT [llama3.1-8b-it],single,0.53,0.5313,0.53,ok,point
+Table 6,IRCoT [llama3.1-8b-it],multi,0.26,0.2613,0.26,ok,point
+Table 6,IRCoT [llama3.1-8b-it],calls,4.8,4.8,4.8,ok,point
+Table 6,IRCoT [llama3.1-8b-it],osr,1.0,1.0,1.0,ok,point
+Table 6,IRCoT [llama3.1-8b-it],usr,0.0,0.0,0.0,ok,point
+Table 6,IRCoT [llama3.1-8b-it],rh,0.27,0.2687,0.27,ok,point
+Table 6,FLARE [llama3.1-8b-it],Accuracy,0.324,0.32367,0.324,ok,point
+Table 6,FLARE [llama3.1-8b-it],CI low,0.31,0.3083,0.31,ok,ci
+Table 6,FLARE [llama3.1-8b-it],CI high,0.34,0.3397,0.34,ok,ci
+Table 6,FLARE [llama3.1-8b-it],single,0.44,0.442,0.44,ok,point
+Table 6,FLARE [llama3.1-8b-it],multi,0.21,0.2053,0.21,ok,point
+Table 6,FLARE [llama3.1-8b-it],calls,5.41,5.4117,5.41,ok,point
+Table 6,FLARE [llama3.1-8b-it],osr,1.0,1.0,1.0,ok,point
+Table 6,FLARE [llama3.1-8b-it],usr,0.0,0.0012,0.0,ok,point
+Table 6,FLARE [llama3.1-8b-it],rh,0.35,0.3459,0.35,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],Accuracy,0.362,0.36233,0.362,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],CI low,0.35,0.3463,0.35,ok,ci
+Table 6,DRAGIN-lite [llama3.1-8b-it],CI high,0.38,0.379,0.38,ok,ci
+Table 6,DRAGIN-lite [llama3.1-8b-it],single,0.51,0.5093,0.51,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],multi,0.22,0.2153,0.22,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],calls,5.03,5.0337,5.03,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],osr,1.0,0.9979,1.0,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],usr,0.0,0.0028,0.0,ok,point
+Table 6,DRAGIN-lite [llama3.1-8b-it],rh,0.33,0.3266,0.33,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],Accuracy,0.387,0.38667,0.387,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],CI low,0.37,0.3707,0.37,ok,ci
+Table 6,Prompted agent [llama3.1-8b-it],CI high,0.4,0.4033,0.4,ok,ci
+Table 6,Prompted agent [llama3.1-8b-it],single,0.53,0.5293,0.53,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],multi,0.24,0.244,0.24,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],calls,2.59,2.588,2.59,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],osr,1.0,0.9955,1.0,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],usr,0.0,0.0037,0.0,ok,point
+Table 6,Prompted agent [llama3.1-8b-it],rh,0.23,0.2253,0.23,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],Accuracy,0.409,0.409,0.409,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],CI low,0.39,0.3923,0.39,ok,ci
+Table 6,Adaptive-RAG router [llama3.1-8b-it],CI high,0.43,0.426,0.43,ok,ci
+Table 6,Adaptive-RAG router [llama3.1-8b-it],single,0.52,0.5207,0.52,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],multi,0.3,0.2973,0.3,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],calls,2.07,2.068,2.07,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],osr,0.4,0.4012,0.4,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],usr,0.23,0.2326,0.23,ok,point
+Table 6,Adaptive-RAG router [llama3.1-8b-it],rh,0.09,0.0855,0.09,ok,point
+Table 6,Random gate (10 seeds) [llama3.1-8b-it],Accuracy,0.362,0.36207,0.362,ok,point
+Table 6,Random gate (10 seeds) [llama3.1-8b-it],Calls,0.46,0.4557,0.46,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],Accuracy,0.376,0.37567,0.376,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],CI low,0.36,0.36,0.36,ok,ci
+Table 6,Verbal-confidence gate [llama3.1-8b-it],CI high,0.39,0.3913,0.39,ok,ci
+Table 6,Verbal-confidence gate [llama3.1-8b-it],single,0.56,0.5593,0.56,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],multi,0.19,0.192,0.19,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],calls,0.42,0.425,0.42,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],osr,0.33,0.3279,0.33,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],usr,0.52,0.5202,0.52,ok,point
+Table 6,Verbal-confidence gate [llama3.1-8b-it],rh,0.06,0.0565,0.06,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],Accuracy,0.386,0.38633,0.386,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],CI low,0.37,0.3707,0.37,ok,ci
+Table 6,Mean-logprob gate [llama3.1-8b-it],CI high,0.4,0.4023,0.4,ok,ci
+Table 6,Mean-logprob gate [llama3.1-8b-it],single,0.56,0.558,0.56,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],multi,0.21,0.2147,0.21,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],calls,0.46,0.4557,0.46,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],osr,0.19,0.1949,0.19,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],usr,0.43,0.426,0.43,ok,point
+Table 6,Mean-logprob gate [llama3.1-8b-it],rh,0.04,0.0397,0.04,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],Accuracy,0.377,0.37733,0.377,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],CI low,0.36,0.362,0.36,ok,ci
+Table 6,Self-consistency gate [llama3.1-8b-it],CI high,0.39,0.393,0.39,ok,ci
+Table 6,Self-consistency gate [llama3.1-8b-it],single,0.55,0.55,0.55,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],multi,0.2,0.2047,0.2,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],calls,0.43,0.4347,0.43,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],osr,0.2,0.2038,0.2,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],usr,0.47,0.467,0.47,ok,point
+Table 6,Self-consistency gate [llama3.1-8b-it],rh,0.04,0.0378,0.04,ok,point
+Table 6,Probe gate [llama3.1-8b-it],Accuracy,0.369,0.36867,0.369,ok,point
+Table 6,Probe gate [llama3.1-8b-it],CI low,0.35,0.353,0.35,ok,ci
+Table 6,Probe gate [llama3.1-8b-it],CI high,0.38,0.3843,0.38,ok,ci
+Table 6,Probe gate [llama3.1-8b-it],single,0.54,0.5393,0.54,ok,point
+Table 6,Probe gate [llama3.1-8b-it],multi,0.2,0.198,0.2,ok,point
+Table 6,Probe gate [llama3.1-8b-it],calls,0.43,0.428,0.43,ok,point
+Table 6,Probe gate [llama3.1-8b-it],osr,0.21,0.2051,0.21,ok,point
+Table 6,Probe gate [llama3.1-8b-it],usr,0.47,0.4706,0.47,ok,point
+Table 6,Probe gate [llama3.1-8b-it],rh,0.05,0.0474,0.05,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",Accuracy,0.372,0.37233,0.372,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",CI low,0.36,0.3567,0.36,ok,ci
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",CI high,0.39,0.3883,0.39,ok,ci
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",single,0.53,0.526,0.53,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",multi,0.22,0.2187,0.22,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",calls,0.47,0.4733,0.47,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",osr,0.2,0.2047,0.2,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",usr,0.43,0.4268,0.43,ok,point
+Table 6,"Learned gate, gain, GBT, D [llama3.1-8b-it]",rh,0.04,0.0403,0.04,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",Accuracy,0.398,0.398,0.398,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",CI low,0.38,0.382,0.38,ok,ci
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",CI high,0.41,0.4143,0.41,ok,ci
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",single,0.55,0.5467,0.55,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",multi,0.25,0.2493,0.25,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",calls,0.65,0.6513,0.65,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",osr,0.17,0.1722,0.17,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",usr,0.19,0.192,0.19,ok,point
+Table 6,"Learned gate, necessity, LR, D [llama3.1-8b-it]",rh,0.04,0.0421,0.04,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],Accuracy,0.452,0.45167,0.452,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],CI low,0.44,0.436,0.44,ok,ci
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],CI high,0.47,0.4677,0.47,ok,ci
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],single,0.62,0.6173,0.62,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],multi,0.29,0.286,0.29,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],calls,0.55,0.5473,0.55,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],osr,0.02,0.0165,0.02,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],usr,0.2,0.2024,0.2,ok,point
+Table 6,Oracle gate [privileged ceiling] [llama3.1-8b-it],rh,0.01,0.0074,0.01,ok,point
+Table 6,Self-RAG,Accuracy,0.363,0.363,0.363,ok,point
+Table 6,Self-RAG,CI low,0.35,0.3467,0.35,ok,ci
+Table 6,Self-RAG,CI high,0.38,0.3793,0.38,ok,ci
+Table 6,Self-RAG,single,0.48,0.4847,0.48,ok,point
+Table 6,Self-RAG,multi,0.24,0.2413,0.24,ok,point
+Table 6,Self-RAG,calls,0.96,0.9647,0.96,ok,point
+Table 6,Self-RAG,osr,0.96,0.9632,0.96,ok,point
+Table 6,Self-RAG,usr,0.04,0.0377,0.04,ok,point
+Table 6,Self-RAG,rh,0.12,0.1238,0.12,ok,point
+Table 8,"Qwen Necessity, LR",Acc,0.367,0.36667,0.367,ok,point
+Table 8,"Qwen Necessity, LR",Calls,0.76,0.764,0.76,ok,point
+Table 8,"Qwen Necessity, LR",Delta vs random (pts),3.3,3.292,3.3,ok,point
+Table 8,"Qwen Necessity, LR",p Holm 24,0.107,0.10715,0.107,ok,point
+Table 8,"Qwen Necessity, GBT",Acc,0.369,0.36933,0.369,ok,point
+Table 8,"Qwen Necessity, GBT",Calls,0.76,0.7617,0.76,ok,point
+Table 8,"Qwen Necessity, GBT",Delta vs random (pts),3.7,3.682,3.7,ok,point
+Table 8,"Qwen Necessity, GBT",p Holm 24,0.046,0.04622,0.046,ok,point
+Table 8,"Qwen Gain, LR",Acc,0.352,0.35233,0.352,ok,point
+Table 8,"Qwen Gain, LR",Calls,0.62,0.6157,0.62,ok,point
+Table 8,"Qwen Gain, LR",Delta vs random (pts),2.1,2.1,2.1,ok,point
+Table 8,"Qwen Gain, LR",p Holm 24,0.841,0.84102,0.841,ok,point
+Table 8,"Qwen Gain, GBT (pre-specified)",Acc,0.356,0.35633,0.356,ok,point
+Table 8,"Qwen Gain, GBT (pre-specified)",Calls,0.6,0.596,0.6,ok,point
+Table 8,"Qwen Gain, GBT (pre-specified)",Delta vs random (pts),3.3,3.269,3.3,ok,point
+Table 8,"Qwen Gain, GBT (pre-specified)",p Holm 24,0.107,0.10715,0.107,ok,point
+Table 8,"Llama Necessity, LR",Acc,0.398,0.398,0.398,ok,point
+Table 8,"Llama Necessity, LR",Calls,0.65,0.6513,0.65,ok,point
+Table 8,"Llama Necessity, LR",Delta vs random (pts),4.4,4.428,4.4,ok,point
+Table 8,"Llama Necessity, LR",p Holm 24,0.009,0.00948,0.009,ok,point
+Table 8,"Llama Necessity, GBT",Acc,0.393,0.39267,0.393,ok,point
+Table 8,"Llama Necessity, GBT",Calls,0.64,0.645,0.64,ok,point
+Table 8,"Llama Necessity, GBT",Delta vs random (pts),4.1,4.127,4.1,ok,point
+Table 8,"Llama Necessity, GBT",p Holm 24,0.019,0.01901,0.019,ok,point
+Table 8,"Llama Gain, LR",Acc,0.376,0.37567,0.376,ok,point
+Table 8,"Llama Gain, LR",Calls,0.44,0.442,0.44,ok,point
+Table 8,"Llama Gain, LR",Delta vs random (pts),2.5,2.509,2.5,ok,point
+Table 8,"Llama Gain, LR",p Holm 24,0.535,0.53463,0.535,ok,point
+Table 8,"Llama Gain, GBT (pre-specified)",Acc,0.372,0.37233,0.372,ok,point
+Table 8,"Llama Gain, GBT (pre-specified)",Calls,0.47,0.4733,0.47,ok,point
+Table 8,"Llama Gain, GBT (pre-specified)",Delta vs random (pts),2.3,2.338,2.3,ok,point
+Table 8,"Llama Gain, GBT (pre-specified)",p Holm 24,0.649,0.64851,0.649,ok,point
+Table 9,"Qwen Gain, GBT ‡",Acc,0.354,0.35433,0.354,ok,point
+Table 9,"Qwen Gain, GBT ‡",Acc CI low,0.338,0.339,0.339,ok,ci
+Table 9,"Qwen Gain, GBT ‡",Acc CI high,0.37,0.37,0.37,ok,ci
+Table 9,"Qwen Gain, GBT ‡","Calls CV (nested, Table 8)",0.6,0.596,0.6,ok,point
+Table 9,"Qwen Gain, GBT ‡",Calls fresh,0.38,0.3783,0.38,ok,point
+Table 9,"Qwen Gain, GBT ‡",Delta vs always,-5.0,-5.0,-5.0,ok,point
+Table 9,"Qwen Gain, GBT ‡",Delta vs always CI low,-6.3,-6.3,-6.3,ok,ci
+Table 9,"Qwen Gain, GBT ‡",Delta vs always CI high,-3.7,-3.7,-3.7,ok,ci
+Table 9,"Qwen Gain, GBT ‡",Rand. matched,0.319,0.31894,0.319,ok,point
+Table 9,"Qwen Gain, GBT ‡",Delta vs random,3.5,3.54,3.5,ok,point
+Table 9,"Qwen Gain, GBT ‡",Delta vs random CI low,2.7,2.672,2.7,ok,ci
+Table 9,"Qwen Gain, GBT ‡",Delta vs random CI high,4.4,4.414,4.4,ok,ci
+Table 9,"Qwen Gain, LR",Acc,0.394,0.394,0.394,ok,point
+Table 9,"Qwen Gain, LR",Acc CI low,0.378,0.378,0.378,ok,ci
+Table 9,"Qwen Gain, LR",Acc CI high,0.41,0.41033,0.41,ok,ci
+Table 9,"Qwen Gain, LR","Calls CV (nested, Table 8)",0.62,0.6157,0.62,ok,point
+Table 9,"Qwen Gain, LR",Calls fresh,0.61,0.6097,0.61,ok,point
+Table 9,"Qwen Gain, LR",Delta vs always,-1.0,-1.033,-1.0,ok,point
+Table 9,"Qwen Gain, LR",Delta vs always CI low,-2.1,-2.067,-2.1,ok,ci
+Table 9,"Qwen Gain, LR",Delta vs always CI high,0.0,-0.033,-0.0,ok,ci
+Table 9,"Qwen Gain, LR",Rand. matched,0.359,0.35854,0.359,ok,point
+Table 9,"Qwen Gain, LR",Delta vs random,3.5,3.546,3.5,ok,point
+Table 9,"Qwen Gain, LR",Delta vs random CI low,2.8,2.799,2.8,ok,ci
+Table 9,"Qwen Gain, LR",Delta vs random CI high,4.3,4.288,4.3,ok,ci
+Table 9,"Qwen Necessity, GBT",Acc,0.399,0.39933,0.399,ok,point
+Table 9,"Qwen Necessity, GBT",Acc CI low,0.383,0.38333,0.383,ok,ci
+Table 9,"Qwen Necessity, GBT",Acc CI high,0.416,0.416,0.416,ok,ci
+Table 9,"Qwen Necessity, GBT","Calls CV (nested, Table 8)",0.76,0.7617,0.76,ok,point
+Table 9,"Qwen Necessity, GBT",Calls fresh,0.77,0.7693,0.77,ok,point
+Table 9,"Qwen Necessity, GBT",Delta vs always,-0.5,-0.5,-0.5,ok,point
+Table 9,"Qwen Necessity, GBT",Delta vs always CI low,-1.3,-1.333,-1.3,ok,ci
+Table 9,"Qwen Necessity, GBT",Delta vs always CI high,0.3,0.333,0.3,ok,ci
+Table 9,"Qwen Necessity, GBT",Rand. matched,0.364,0.36449,0.364,ok,point
+Table 9,"Qwen Necessity, GBT",Delta vs random,3.5,3.484,3.5,ok,point
+Table 9,"Qwen Necessity, GBT",Delta vs random CI low,2.7,2.743,2.7,ok,ci
+Table 9,"Qwen Necessity, GBT",Delta vs random CI high,4.2,4.243,4.2,ok,ci
+Table 9,"Qwen Necessity, LR",Acc,0.406,0.40567,0.406,ok,point
+Table 9,"Qwen Necessity, LR",Acc CI low,0.389,0.38967,0.39,ok,ci
+Table 9,"Qwen Necessity, LR",Acc CI high,0.422,0.422,0.422,ok,ci
+Table 9,"Qwen Necessity, LR","Calls CV (nested, Table 8)",0.76,0.764,0.76,ok,point
+Table 9,"Qwen Necessity, LR",Calls fresh,0.82,0.819,0.82,ok,point
+Table 9,"Qwen Necessity, LR",Delta vs always,0.1,0.133,0.1,ok,point
+Table 9,"Qwen Necessity, LR",Delta vs always CI low,-0.6,-0.567,-0.6,ok,ci
+Table 9,"Qwen Necessity, LR",Delta vs always CI high,0.8,0.833,0.8,ok,ci
+Table 9,"Qwen Necessity, LR",Rand. matched,0.373,0.37309,0.373,ok,point
+Table 9,"Qwen Necessity, LR",Delta vs random,3.3,3.258,3.3,ok,point
+Table 9,"Qwen Necessity, LR",Delta vs random CI low,2.6,2.607,2.6,ok,ci
+Table 9,"Qwen Necessity, LR",Delta vs random CI high,3.9,3.925,3.9,ok,ci
+Table 9,"Llama Gain, GBT ‡",Acc,0.385,0.38533,0.385,ok,point
+Table 9,"Llama Gain, GBT ‡",Acc CI low,0.369,0.36932,0.369,ok,ci
+Table 9,"Llama Gain, GBT ‡",Acc CI high,0.401,0.40133,0.401,ok,ci
+Table 9,"Llama Gain, GBT ‡","Calls CV (nested, Table 8)",0.47,0.4733,0.47,ok,point
+Table 9,"Llama Gain, GBT ‡",Calls fresh,0.44,0.442,0.44,ok,point
+Table 9,"Llama Gain, GBT ‡",Delta vs always,-3.7,-3.733,-3.7,ok,point
+Table 9,"Llama Gain, GBT ‡",Delta vs always CI low,-5.1,-5.033,-5.0,ok,ci
+Table 9,"Llama Gain, GBT ‡",Delta vs always CI high,-2.5,-2.433,-2.4,ok,ci
+Table 9,"Llama Gain, GBT ‡",Rand. matched,0.362,0.36183,0.362,ok,point
+Table 9,"Llama Gain, GBT ‡",Delta vs random,2.4,2.351,2.4,ok,point
+Table 9,"Llama Gain, GBT ‡",Delta vs random CI low,1.5,1.482,1.5,ok,ci
+Table 9,"Llama Gain, GBT ‡",Delta vs random CI high,3.2,3.218,3.2,ok,ci
+Table 9,"Llama Gain, LR",Acc,0.373,0.373,0.373,ok,point
+Table 9,"Llama Gain, LR",Acc CI low,0.357,0.35667,0.357,ok,ci
+Table 9,"Llama Gain, LR",Acc CI high,0.389,0.38833,0.388,ok,ci
+Table 9,"Llama Gain, LR","Calls CV (nested, Table 8)",0.44,0.442,0.44,ok,point
+Table 9,"Llama Gain, LR",Calls fresh,0.35,0.353,0.35,ok,point
+Table 9,"Llama Gain, LR",Delta vs always,-5.0,-4.967,-5.0,ok,point
+Table 9,"Llama Gain, LR",Delta vs always CI low,-6.4,-6.367,-6.4,ok,ci
+Table 9,"Llama Gain, LR",Delta vs always CI high,-3.5,-3.533,-3.5,ok,ci
+Table 9,"Llama Gain, LR",Rand. matched,0.354,0.35367,0.354,ok,point
+Table 9,"Llama Gain, LR",Delta vs random,1.9,1.933,1.9,ok,point
+Table 9,"Llama Gain, LR",Delta vs random CI low,1.1,1.14,1.1,ok,ci
+Table 9,"Llama Gain, LR",Delta vs random CI high,2.7,2.716,2.7,ok,ci
+Table 9,"Llama Necessity, GBT",Acc,0.41,0.41,0.41,ok,point
+Table 9,"Llama Necessity, GBT",Acc CI low,0.393,0.39367,0.394,ok,ci
+Table 9,"Llama Necessity, GBT",Acc CI high,0.427,0.42633,0.426,ok,ci
+Table 9,"Llama Necessity, GBT","Calls CV (nested, Table 8)",0.64,0.645,0.64,ok,point
+Table 9,"Llama Necessity, GBT",Calls fresh,0.67,0.6723,0.67,ok,point
+Table 9,"Llama Necessity, GBT",Delta vs always,-1.3,-1.267,-1.3,ok,point
+Table 9,"Llama Necessity, GBT",Delta vs always CI low,-2.3,-2.3,-2.3,ok,ci
+Table 9,"Llama Necessity, GBT",Delta vs always CI high,-0.2,-0.267,-0.3,ok,ci
+Table 9,"Llama Necessity, GBT",Rand. matched,0.379,0.37886,0.379,ok,point
+Table 9,"Llama Necessity, GBT",Delta vs random,3.1,3.114,3.1,ok,point
+Table 9,"Llama Necessity, GBT",Delta vs random CI low,2.3,2.256,2.3,ok,ci
+Table 9,"Llama Necessity, GBT",Delta vs random CI high,4.0,3.941,3.9,ok,ci
+Table 9,"Llama Necessity, LR",Acc,0.406,0.406,0.406,ok,point
+Table 9,"Llama Necessity, LR",Acc CI low,0.39,0.38967,0.39,ok,ci
+Table 9,"Llama Necessity, LR",Acc CI high,0.423,0.42234,0.422,ok,ci
+Table 9,"Llama Necessity, LR","Calls CV (nested, Table 8)",0.65,0.6513,0.65,ok,point
+Table 9,"Llama Necessity, LR",Calls fresh,0.63,0.6307,0.63,ok,point
+Table 9,"Llama Necessity, LR",Delta vs always,-1.7,-1.667,-1.7,ok,point
+Table 9,"Llama Necessity, LR",Delta vs always CI low,-2.8,-2.767,-2.8,ok,ci
+Table 9,"Llama Necessity, LR",Delta vs always CI high,-0.6,-0.567,-0.6,ok,ci
+Table 9,"Llama Necessity, LR",Rand. matched,0.374,0.37412,0.374,ok,point
+Table 9,"Llama Necessity, LR",Delta vs random,3.2,3.188,3.2,ok,point
+Table 9,"Llama Necessity, LR",Delta vs random CI low,2.3,2.318,2.3,ok,ci
+Table 9,"Llama Necessity, LR",Delta vs random CI high,4.1,4.044,4.0,ok,ci
+Table 11,"HR(θ), Qwen2.5-7B-Instruct reader",Point,0.236,0.23629,0.236,ok,point
+Table 11,"HR(θ), Qwen2.5-7B-Instruct reader",Question CI low,0.184,0.18488,0.185,ok,ci
+Table 11,"HR(θ), Qwen2.5-7B-Instruct reader",Question CI high,0.295,0.29064,0.291,MISMATCH,ci
+Table 11,"HR(θ), Llama-3.1-8B-Instruct reader",Point,0.257,0.25726,0.257,ok,point
+Table 11,"HR(θ), Llama-3.1-8B-Instruct reader",Question CI low,0.203,0.19855,0.199,MISMATCH,ci
+Table 11,"HR(θ), Llama-3.1-8B-Instruct reader",Question CI high,0.34,0.32331,0.323,MISMATCH,ci
+Table 11,ASearcher,Point,0.161,0.16091,0.161,ok,point
+Table 11,ASearcher,Question CI low,0.093,0.09506,0.095,MISMATCH,ci
+Table 11,ASearcher,Question CI high,0.245,0.24053,0.241,MISMATCH,ci
+Table 11,HiPRAG,Point,0.107,0.10685,0.107,ok,point
+Table 11,HiPRAG,Question CI low,0.058,0.05279,0.053,MISMATCH,ci
+Table 11,HiPRAG,Question CI high,0.164,0.16049,0.16,MISMATCH,ci
+Table 11,R1-Searcher,Point,0.104,0.12521,0.125,MISMATCH,point
+Table 11,R1-Searcher,Question CI low,0.061,0.07204,0.072,MISMATCH,ci
+Table 11,R1-Searcher,Question CI high,0.154,0.18773,0.188,MISMATCH,ci
+Table 11,ReSearch,Point,0.156,0.15584,0.156,ok,point
+Table 11,ReSearch,Question CI low,0.113,0.11303,0.113,ok,ci
+Table 11,ReSearch,Question CI high,0.204,0.20326,0.203,ok,ci
+Table 11,Search-R1,Point,0.147,0.14699,0.147,ok,point
+Table 11,Search-R1,Question CI low,0.086,0.08421,0.084,MISMATCH,ci
+Table 11,Search-R1,Question CI high,0.254,0.2576,0.258,MISMATCH,ci
+Table 11,Self-RAG,Point,0.124,0.12383,0.124,ok,point
+Table 11,Self-RAG,Question CI low,0.077,0.08028,0.08,MISMATCH,ci
+Table 11,Self-RAG,Question CI high,0.174,0.1735,0.174,ok,ci
+Table 11,StepSearch,Point,0.194,0.19362,0.194,ok,point
+Table 11,StepSearch,Question CI low,0.123,0.12534,0.125,MISMATCH,ci
+Table 11,StepSearch,Question CI high,0.307,0.29919,0.299,MISMATCH,ci
+Table 11,ZeroSearch,Point,0.222,0.22227,0.222,ok,point
+Table 11,ZeroSearch,Question CI low,0.121,0.12314,0.123,MISMATCH,ci
+Table 11,ZeroSearch,Question CI high,0.322,0.32082,0.321,MISMATCH,ci
+Table 11,"Single retrieval call, Qwen reader",Point,0.236,0.23629,0.236,ok,point
+Table 11,"Single retrieval call, Qwen reader",Question CI low,0.187,0.18488,0.185,MISMATCH,ci
+Table 11,"Single retrieval call, Qwen reader",Question CI high,0.29,0.29064,0.291,ok,ci
+Table 11,"Single retrieval call, Llama reader",Point,0.257,0.25726,0.257,ok,point
+Table 11,"Single retrieval call, Llama reader",Question CI low,0.196,0.19855,0.199,MISMATCH,ci
+Table 11,"Single retrieval call, Llama reader",Question CI high,0.323,0.32331,0.323,ok,ci

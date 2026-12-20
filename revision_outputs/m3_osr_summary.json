@@ -1,0 +1,108 @@
+{
+ "osr_comparison": [
+  {
+   "agent": "HiPRAG",
+   "redundant_q_contains": 0.289,
+   "redundant_calls_share_contains": 0.2854,
+   "osr_question": 1.0,
+   "calls_on_K_share": 0.1706,
+   "redundant_q": 0.0007,
+   "redundant_calls_share": 0.0006,
+   "redundant_q_on_K": 0.0016,
+   "p_K": 0.1807,
+   "calls_mean": 1.959,
+   "note": "HiPRAG reports a step-level over-search rate of 2.3% for its own 7B model on its own benchmarks (abstract of arXiv 2510.07794); not computable from these files"
+  },
+  {
+   "agent": "ASearcher",
+   "redundant_q_contains": 0.234,
+   "redundant_calls_share_contains": 0.1923,
+   "osr_question": 1.0,
+   "calls_on_K_share": 0.0667,
+   "redundant_q": 0.198,
+   "redundant_calls_share": 0.1623,
+   "redundant_q_on_K": 0.57,
+   "p_K": 0.0863,
+   "calls_mean": 3.0383,
+   "note": ""
+  },
+  {
+   "agent": "ReSearch",
+   "redundant_q_contains": 0.2373,
+   "redundant_calls_share_contains": 0.2287,
+   "osr_question": 1.0,
+   "calls_on_K_share": 0.1754,
+   "redundant_q": 0.219,
+   "redundant_calls_share": 0.2118,
+   "redundant_q_on_K": 0.6887,
+   "p_K": 0.1837,
+   "calls_mean": 2.887,
+   "note": ""
+  },
+  {
+   "agent": "R1-Searcher",
+   "redundant_q_contains": 0.1579,
+   "redundant_calls_share_contains": 0.1443,
+   "osr_question": 0.9889,
+   "calls_on_K_share": 0.0497,
+   "redundant_q": 0.1431,
+   "redundant_calls_share": 0.1323,
+   "redundant_q_on_K": 0.6201,
+   "p_K": 0.056,
+   "calls_mean": 2.2027,
+   "note": ""
+  },
+  {
+   "agent": "Search-R1",
+   "redundant_q_contains": 0.2371,
+   "redundant_calls_share_contains": 0.2212,
+   "osr_question": 0.9991,
+   "calls_on_K_share": 0.1224,
+   "redundant_q": 0.2121,
+   "redundant_calls_share": 0.1995,
+   "redundant_q_on_K": 0.6963,
+   "p_K": 0.137,
+   "calls_mean": 2.496,
+   "note": ""
+  },
+  {
+   "agent": "StepSearch",
+   "redundant_q_contains": 0.2267,
+   "redundant_calls_share_contains": 0.2241,
+   "osr_question": 1.0,
+   "calls_on_K_share": 0.1186,
+   "redundant_q": 0.187,
+   "redundant_calls_share": 0.1858,
+   "redundant_q_on_K": 0.6212,
+   "p_K": 0.122,
+   "calls_mean": 2.0837,
+   "note": ""
+  },
+  {
+   "agent": "ZeroSearch",
+   "redundant_q_contains": 0.2403,
+   "redundant_calls_share_contains": 0.231,
+   "osr_question": 0.9942,
+   "calls_on_K_share": 0.0913,
+   "redundant_q": 0.2086,
+   "redundant_calls_share": 0.1996,
+   "redundant_q_on_K": 0.4805,
+   "p_K": 0.0947,
+   "calls_mean": 1.1057,
+   "note": ""
+  },
+  {
+   "agent": "Self-RAG",
+   "redundant_q_contains": 0.2715,
+   "redundant_calls_share_contains": 0.2715,
+   "osr_question": 0.9632,
+   "calls_on_K_share": 0.0734,
+   "redundant_q": 0.0788,
+   "redundant_calls_share": 0.0788,
+   "redundant_q_on_K": 0.2748,
+   "p_K": 0.073,
+   "calls_mean": 0.9647,
+   "note": ""
+  }
+ ]
+}

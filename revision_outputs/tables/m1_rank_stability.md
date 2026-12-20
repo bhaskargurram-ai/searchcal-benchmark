@@ -1,0 +1,8 @@
+| block                 | metric   |   n_methods |   kendall_tau_vs_cover |   p_value |   max_rank_change | method_with_max_change   | top_method_cover                 | top_method_metric                |
+|:----------------------|:---------|------------:|-----------------------:|----------:|------------------:|:-------------------------|:---------------------------------|:---------------------------------|
+| Qwen2.5-7B-Instruct   | wb       |          24 |                 0.9783 |    0.0000 |                 1 | Always retrieve (1 call) | HiPRAG                           | HiPRAG                           |
+| Qwen2.5-7B-Instruct   | em       |          24 |                 0.6812 |    0.0000 |                23 | HiPRAG                   | HiPRAG                           | Search-R1                        |
+| Qwen2.5-7B-Instruct   | f1       |          24 |                 0.6522 |    0.0000 |                23 | HiPRAG                   | HiPRAG                           | ReSearch                         |
+| Llama-3.1-8B-Instruct | wb       |          18 |                 0.9574 |    0.0000 |                 3 | Self-RAG                 | Oracle gate [privileged ceiling] | Oracle gate [privileged ceiling] |
+| Llama-3.1-8B-Instruct | em       |          18 |                 0.7908 |    0.0000 |                 6 | Self-RAG                 | Oracle gate [privileged ceiling] | Oracle gate [privileged ceiling] |
+| Llama-3.1-8B-Instruct | f1       |          18 |                 0.7647 |    0.0000 |                 6 | Self-RAG                 | Oracle gate [privileged ceiling] | Oracle gate [privileged ceiling] |

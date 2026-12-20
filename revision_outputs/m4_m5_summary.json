@@ -1,0 +1,1786 @@
+{
+ "utility_grid_best_non_oracle": [
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.5377
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.524
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.5181
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.5044
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.4397
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.428
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.426
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.4109
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.0,
+   "method": "Adaptive-RAG router",
+   "utility": 0.409
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.4084
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.0,
+   "method": "Adaptive-RAG router",
+   "utility": 0.4003
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.3915
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.3913
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.3825
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.0,
+   "method": "Prompted agent",
+   "utility": 0.3793
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.0,
+   "method": "Prompted agent",
+   "utility": 0.372
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.3654
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.0,
+   "method": "Prompted agent",
+   "utility": 0.3646
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.0,
+   "method": "Prompted agent",
+   "utility": 0.3573
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.3564
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.3418
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.0,
+   "method": "Mean-logprob gate",
+   "utility": 0.3408
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.0,
+   "method": "Verbal-confidence gate",
+   "utility": 0.3363
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.0,
+   "method": "Mean-logprob gate",
+   "utility": 0.3324
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.33
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.0,
+   "method": "Verbal-confidence gate",
+   "utility": 0.33
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.0,
+   "method": "HiPRAG",
+   "utility": 0.3281
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.3183
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.313
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.0,
+   "method": "Verbal-confidence gate",
+   "utility": 0.3097
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.0,
+   "method": "Verbal-confidence gate",
+   "utility": 0.3033
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.2987
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.2978
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.0,
+   "method": "Mean-logprob gate",
+   "utility": 0.2952
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.0,
+   "method": "Mean-logprob gate",
+   "utility": 0.2869
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.2782
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.25,
+   "method": "Adaptive-RAG router",
+   "utility": 0.2775
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.25,
+   "method": "Adaptive-RAG router",
+   "utility": 0.2667
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.25,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.2627
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.0,
+   "method": "Verbal-confidence gate",
+   "utility": 0.2563
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.25,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.2515
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.0,
+   "method": "Verbal-confidence gate",
+   "utility": 0.25
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.25,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.2366
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.2321
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.25,
+   "method": "Adaptive-RAG router",
+   "utility": 0.2272
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.25,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.2254
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.2204
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.25,
+   "method": "Prompted agent",
+   "utility": 0.2173
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.215
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.25,
+   "method": "Prompted agent",
+   "utility": 0.2118
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.25,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.204
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.25,
+   "method": "Prompted agent",
+   "utility": 0.2026
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.1999
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.25,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.1929
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.25,
+   "method": "Self-consistency gate",
+   "utility": 0.1794
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.25,
+   "method": "Self-consistency gate",
+   "utility": 0.1714
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.0,
+   "method": "Self-RAG",
+   "utility": 0.1701
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.0,
+   "method": "Self-RAG",
+   "utility": 0.1534
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.25,
+   "method": "Verbal-confidence gate",
+   "utility": 0.1521
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.25,
+   "method": "Mean-logprob gate",
+   "utility": 0.1518
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.5,
+   "method": "Adaptive-RAG router",
+   "utility": 0.146
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.25,
+   "method": "Verbal-confidence gate",
+   "utility": 0.1443
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.25,
+   "method": "Mean-logprob gate",
+   "utility": 0.1414
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.1338
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.5,
+   "method": "Adaptive-RAG router",
+   "utility": 0.133
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.1224
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.1205
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.1078
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": 0.1019
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": 0.099
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.25,
+   "method": "Verbal-confidence gate",
+   "utility": 0.0988
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.0944
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.25,
+   "method": "Verbal-confidence gate",
+   "utility": 0.091
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 0.5,
+   "method": "IRCoT",
+   "utility": 0.0818
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": 0.0794
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.0752
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": 0.0717
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 0.5,
+   "method": "Adaptive-RAG router",
+   "utility": 0.0665
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 0.5,
+   "method": "Adaptive-RAG router",
+   "utility": 0.0631
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.0619
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": 0.0521
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 0.5,
+   "method": "Prompted agent",
+   "utility": 0.0479
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.0362
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 0.5,
+   "method": "Self-consistency gate",
+   "utility": 0.0225
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.25,
+   "method": "HiPRAG",
+   "utility": 0.0191
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 0.5,
+   "method": "Self-consistency gate",
+   "utility": 0.013
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": 0.0101
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": 0.0011
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.5,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.0033
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 0.5,
+   "method": "Self-consistency gate",
+   "utility": -0.0053
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 0.5,
+   "method": "Verbal-confidence gate",
+   "utility": -0.0147
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": -0.0263
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.5,
+   "method": "Verbal-confidence gate",
+   "utility": -0.0588
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.5,
+   "method": "Verbal-confidence gate",
+   "utility": -0.068
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": -0.0735
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 0.5,
+   "method": "HiPRAG",
+   "utility": -0.094
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": -0.0969
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 1.0,
+   "method": "Adaptive-RAG router",
+   "utility": -0.117
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.1238
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": -0.1242
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 1.0,
+   "method": "Adaptive-RAG router",
+   "utility": -0.1343
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.1415
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.1499
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.1676
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.1825
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 1.0,
+   "method": "IRCoT",
+   "utility": -0.198
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.2001
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 1.0,
+   "method": "IRCoT",
+   "utility": -0.218
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 1.0,
+   "method": "Adaptive-RAG router",
+   "utility": -0.2277
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.2476
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 1.0,
+   "method": "Adaptive-RAG router",
+   "utility": -0.2477
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.2653
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.2882
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": -0.2928
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 1.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.3012
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 1.0,
+   "method": "Self-consistency gate",
+   "utility": -0.319
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 1.0,
+   "method": "HiPRAG",
+   "utility": -0.3201
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 1.0,
+   "method": "Self-consistency gate",
+   "utility": -0.3316
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.3397
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.3593
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 1.0,
+   "method": "Verbal-confidence gate",
+   "utility": -0.374
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.3807
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 1.0,
+   "method": "Verbal-confidence gate",
+   "utility": -0.386
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.4003
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.4376
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.4786
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.5356
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.5766
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.6327
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.6392
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.659
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.6652
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.6655
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.6916
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.6978
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.7241
+  },
+  {
+   "block": "Released agent",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.7315
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.0,
+   "mu": 2.0,
+   "method": "IRCoT",
+   "utility": -0.7577
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.7629
+  },
+  {
+   "block": "Released agent",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 2.0,
+   "method": "HiPRAG",
+   "utility": -0.7725
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.0,
+   "mu": 2.0,
+   "method": "IRCoT",
+   "utility": -0.787
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.7893
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.01,
+   "mu": 2.0,
+   "method": "IRCoT",
+   "utility": -0.7955
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.01,
+   "mu": 2.0,
+   "method": "IRCoT",
+   "utility": -0.8249
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.05,
+   "mu": 2.0,
+   "method": "Adaptive-RAG router",
+   "utility": -0.8842
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.05,
+   "mu": 2.0,
+   "method": "Adaptive-RAG router",
+   "utility": -0.9135
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.1,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.9431
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.1,
+   "mu": 2.0,
+   "method": "Learned gate, necessity, LR, D",
+   "utility": -0.9624
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "cover",
+   "lambda": 0.2,
+   "mu": 2.0,
+   "method": "Self-consistency gate",
+   "utility": -1.0019
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "metric": "wb",
+   "lambda": 0.2,
+   "mu": 2.0,
+   "method": "Self-consistency gate",
+   "utility": -1.0209
+  }
+ ],
+ "token_cost": [
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Closed book",
+   "calls": 0.0,
+   "tokens_mean": 64.14,
+   "tokens_per_correct_cover": 520.0,
+   "tokens_per_correct_wb": 597.38,
+   "acc_cover": 0.22
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Always retrieve (1 call)",
+   "calls": 1.0,
+   "tokens_mean": 874.65,
+   "tokens_per_correct_cover": 3801.89,
+   "tokens_per_correct_wb": 4182.28,
+   "acc_cover": 0.37
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "IRCoT",
+   "calls": 3.79,
+   "tokens_mean": 3990.31,
+   "tokens_per_correct_cover": 15422.48,
+   "tokens_per_correct_wb": 16794.39,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "FLARE",
+   "calls": 1.76,
+   "tokens_mean": 2431.05,
+   "tokens_per_correct_cover": 11707.41,
+   "tokens_per_correct_wb": 12250.94,
+   "acc_cover": 0.33
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "FLARE (0.3)",
+   "calls": 0.55,
+   "tokens_mean": 1209.15,
+   "tokens_per_correct_cover": 6944.26,
+   "tokens_per_correct_wb": 7799.2,
+   "acc_cover": 0.28
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "DRAGIN-lite",
+   "calls": 1.53,
+   "tokens_mean": 2246.7,
+   "tokens_per_correct_cover": 10953.92,
+   "tokens_per_correct_wb": 11629.19,
+   "acc_cover": 0.35
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "DRAGIN-lite (1.5)",
+   "calls": 0.3,
+   "tokens_mean": 887.91,
+   "tokens_per_correct_cover": 4738.42,
+   "tokens_per_correct_wb": 5309.75,
+   "acc_cover": 0.27
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Prompted agent",
+   "calls": 1.47,
+   "tokens_mean": 1979.33,
+   "tokens_per_correct_cover": 7016.83,
+   "tokens_per_correct_wb": 7274.53,
+   "acc_cover": 0.38
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Adaptive-RAG router",
+   "calls": 1.87,
+   "tokens_mean": 1983.76,
+   "tokens_per_correct_cover": 9648.63,
+   "tokens_per_correct_wb": 10786.38,
+   "acc_cover": 0.37
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Random gate (exact, rate of mean-logprob gate)",
+   "calls": 0.52,
+   "tokens_mean": 480.19,
+   "tokens_per_correct_cover": 1545.3,
+   "tokens_per_correct_wb": 1661.49,
+   "acc_cover": 0.34
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Verbal-confidence gate",
+   "calls": 0.53,
+   "tokens_mean": 605.71,
+   "tokens_per_correct_cover": 2083.63,
+   "tokens_per_correct_wb": 2262.65,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Mean-logprob gate",
+   "calls": 0.52,
+   "tokens_mean": 512.47,
+   "tokens_per_correct_cover": 1584.66,
+   "tokens_per_correct_wb": 1699.24,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Self-consistency gate",
+   "calls": 0.56,
+   "tokens_mean": 606.64,
+   "tokens_per_correct_cover": 2193.22,
+   "tokens_per_correct_wb": 2340.85,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Probe gate",
+   "calls": 0.62,
+   "tokens_mean": 595.37,
+   "tokens_per_correct_cover": 1729.75,
+   "tokens_per_correct_wb": 1819.95,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Learned gate, gain, GBT, D (pre-specified)",
+   "calls": 0.6,
+   "tokens_mean": 747.12,
+   "tokens_per_correct_cover": 3215.59,
+   "tokens_per_correct_wb": 3564.87,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Learned gate, necessity, LR, D",
+   "calls": 0.76,
+   "tokens_mean": 896.15,
+   "tokens_per_correct_cover": 4322.99,
+   "tokens_per_correct_wb": 4640.57,
+   "acc_cover": 0.37
+  },
+  {
+   "block": "Qwen2.5-7B-Instruct",
+   "method": "Oracle gate [privileged ceiling]",
+   "calls": 0.62,
+   "tokens_mean": 571.24,
+   "tokens_per_correct_cover": 1567.33,
+   "tokens_per_correct_wb": 1671.01,
+   "acc_cover": 0.42
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Closed book",
+   "calls": 0.0,
+   "tokens_mean": 88.42,
+   "tokens_per_correct_cover": 585.25,
+   "tokens_per_correct_wb": 740.07,
+   "acc_cover": 0.29
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Always retrieve (1 call)",
+   "calls": 1.0,
+   "tokens_mean": 866.6,
+   "tokens_per_correct_cover": 3686.25,
+   "tokens_per_correct_wb": 4008.64,
+   "acc_cover": 0.39
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "IRCoT",
+   "calls": 4.8,
+   "tokens_mean": 7001.56,
+   "tokens_per_correct_cover": 23459.58,
+   "tokens_per_correct_wb": 24427.35,
+   "acc_cover": 0.4
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "FLARE",
+   "calls": 5.41,
+   "tokens_mean": 7563.87,
+   "tokens_per_correct_cover": 31482.54,
+   "tokens_per_correct_wb": 33315.98,
+   "acc_cover": 0.32
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "FLARE (0.3)",
+   "calls": 4.61,
+   "tokens_mean": 6807.92,
+   "tokens_per_correct_cover": 28856.56,
+   "tokens_per_correct_wb": 30327.44,
+   "acc_cover": 0.32
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "DRAGIN-lite",
+   "calls": 5.03,
+   "tokens_mean": 7223.74,
+   "tokens_per_correct_cover": 28834.73,
+   "tokens_per_correct_wb": 30094.75,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "DRAGIN-lite (1.5)",
+   "calls": 2.65,
+   "tokens_mean": 5199.55,
+   "tokens_per_correct_cover": 21181.84,
+   "tokens_per_correct_wb": 22036.22,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Prompted agent",
+   "calls": 2.59,
+   "tokens_mean": 4704.54,
+   "tokens_per_correct_cover": 18191.46,
+   "tokens_per_correct_wb": 19521.73,
+   "acc_cover": 0.39
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Adaptive-RAG router",
+   "calls": 2.07,
+   "tokens_mean": 2942.22,
+   "tokens_per_correct_cover": 13509.17,
+   "tokens_per_correct_wb": 14710.07,
+   "acc_cover": 0.41
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Random gate (exact, rate of mean-logprob gate)",
+   "calls": 0.46,
+   "tokens_mean": 440.11,
+   "tokens_per_correct_cover": 1422.55,
+   "tokens_per_correct_wb": 1590.14,
+   "acc_cover": 0.36
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Verbal-confidence gate",
+   "calls": 0.43,
+   "tokens_mean": 536.54,
+   "tokens_per_correct_cover": 1851.66,
+   "tokens_per_correct_wb": 2163.25,
+   "acc_cover": 0.38
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Mean-logprob gate",
+   "calls": 0.46,
+   "tokens_mean": 479.41,
+   "tokens_per_correct_cover": 1445.72,
+   "tokens_per_correct_wb": 1613.55,
+   "acc_cover": 0.39
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Self-consistency gate",
+   "calls": 0.43,
+   "tokens_mean": 556.07,
+   "tokens_per_correct_cover": 2133.99,
+   "tokens_per_correct_wb": 2533.18,
+   "acc_cover": 0.38
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Probe gate",
+   "calls": 0.43,
+   "tokens_mean": 453.51,
+   "tokens_per_correct_cover": 1448.55,
+   "tokens_per_correct_wb": 1614.41,
+   "acc_cover": 0.37
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Learned gate, gain, GBT, D (pre-specified)",
+   "calls": 0.47,
+   "tokens_mean": 670.47,
+   "tokens_per_correct_cover": 3075.4,
+   "tokens_per_correct_wb": 3500.97,
+   "acc_cover": 0.37
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Learned gate, necessity, LR, D",
+   "calls": 0.65,
+   "tokens_mean": 829.15,
+   "tokens_per_correct_cover": 3800.18,
+   "tokens_per_correct_wb": 4214.95,
+   "acc_cover": 0.4
+  },
+  {
+   "block": "Llama-3.1-8B-Instruct",
+   "method": "Oracle gate [privileged ceiling]",
+   "calls": 0.55,
+   "tokens_mean": 516.96,
+   "tokens_per_correct_cover": 1389.9,
+   "tokens_per_correct_wb": 1567.23,
+   "acc_cover": 0.45
+  },
+  {
+   "block": "Released agent",
+   "method": "HiPRAG",
+   "calls": 1.96,
+   "tokens_mean": 3447.72,
+   "tokens_per_correct_cover": 7390.8,
+   "tokens_per_correct_wb": 7616.7,
+   "acc_cover": 0.54
+  },
+  {
+   "block": "Released agent",
+   "method": "ASearcher",
+   "calls": 3.04,
+   "tokens_mean": 8225.63,
+   "tokens_per_correct_cover": 21204.71,
+   "tokens_per_correct_wb": 21850.65,
+   "acc_cover": 0.45
+  },
+  {
+   "block": "Released agent",
+   "method": "ReSearch",
+   "calls": 2.89,
+   "tokens_mean": 6626.78,
+   "tokens_per_correct_cover": 18084.21,
+   "tokens_per_correct_wb": 18611.11,
+   "acc_cover": 0.45
+  },
+  {
+   "block": "Released agent",
+   "method": "R1-Searcher",
+   "calls": 2.2,
+   "tokens_mean": 4485.3,
+   "tokens_per_correct_cover": 11924.18,
+   "tokens_per_correct_wb": 12329.96,
+   "acc_cover": 0.44
+  },
+  {
+   "block": "Released agent",
+   "method": "Search-R1",
+   "calls": 2.5,
+   "tokens_mean": 3464.54,
+   "tokens_per_correct_cover": 9990.97,
+   "tokens_per_correct_wb": 10365.17,
+   "acc_cover": 0.44
+  },
+  {
+   "block": "Released agent",
+   "method": "StepSearch",
+   "calls": 2.08,
+   "tokens_mean": 2913.73,
+   "tokens_per_correct_cover": 8354.14,
+   "tokens_per_correct_wb": 8668.34,
+   "acc_cover": 0.41
+  },
+  {
+   "block": "Released agent",
+   "method": "ZeroSearch",
+   "calls": 1.11,
+   "tokens_mean": 1526.43,
+   "tokens_per_correct_cover": 5595.72,
+   "tokens_per_correct_wb": 5777.61,
+   "acc_cover": 0.37
+  },
+  {
+   "block": "Released agent",
+   "method": "Self-RAG",
+   "calls": 0.96,
+   "tokens_mean": 1139.59,
+   "tokens_per_correct_cover": 5177.72,
+   "tokens_per_correct_wb": 5658.68,
+   "acc_cover": 0.36
+  }
+ ],
+ "remark1_waterfall": [
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "policy": "Closed book",
+   "P[K](1-RH)": 0.17833,
+   "P[F]P[S=1|F]p1F": 0.0,
+   "-P[K,S=0,wrong]": -0.00133,
+   "+P[F,S=0,correct]": 0.00433,
+   "+P[H,correct]": 0.00467,
+   "+P[A,correct]": 0.034,
+   "acc": 0.22,
+   "P[K]": 0.17833,
+   "RH": 0.0,
+   "P[F]": 0.19967,
+   "P[S=1|F]": 0.0,
+   "p1F": 0.0,
+   "P[H]": 0.572,
+   "P[A]": 0.05,
+   "eps": 0.04167,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "policy": "Always retrieve",
+   "P[K](1-RH)": 0.14233,
+   "P[F]P[S=1|F]p1F": 0.19967,
+   "-P[K,S=0,wrong]": 0.0,
+   "+P[F,S=0,correct]": 0.0,
+   "+P[H,correct]": 0.0,
+   "+P[A,correct]": 0.02933,
+   "acc": 0.37133,
+   "P[K]": 0.17833,
+   "RH": 0.23629,
+   "P[F]": 0.19967,
+   "P[S=1|F]": 1.0,
+   "p1F": 1.0,
+   "P[H]": 0.572,
+   "P[A]": 0.05,
+   "eps": 0.02933,
+   "identity_residual": -0.0
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "policy": "Learned gate: gain, GBT (pre-spec.)",
+   "P[K](1-RH)": 0.16633,
+   "P[F]P[S=1|F]p1F": 0.15733,
+   "-P[K,S=0,wrong]": -0.00133,
+   "+P[F,S=0,correct]": 0.00067,
+   "+P[H,correct]": 0.00133,
+   "+P[A,correct]": 0.032,
+   "acc": 0.35633,
+   "P[K]": 0.17833,
+   "RH": 0.10171,
+   "P[F]": 0.19967,
+   "P[S=1|F]": 0.72437,
+   "p1F": 1.0,
+   "P[H]": 0.572,
+   "P[A]": 0.05,
+   "eps": 0.03267,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "policy": "Learned gate: necessity, LR",
+   "P[K](1-RH)": 0.16533,
+   "P[F]P[S=1|F]p1F": 0.171,
+   "-P[K,S=0,wrong]": -0.00033,
+   "+P[F,S=0,correct]": 0.0,
+   "+P[H,correct]": 0.0,
+   "+P[A,correct]": 0.03067,
+   "acc": 0.36667,
+   "P[K]": 0.17833,
+   "RH": 0.10573,
+   "P[F]": 0.19967,
+   "P[S=1|F]": 0.83248,
+   "p1F": 1.0,
+   "P[H]": 0.572,
+   "P[A]": 0.05,
+   "eps": 0.03033,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Qwen2.5-7B-Instruct",
+   "policy": "Privileged oracle",
+   "P[K](1-RH)": 0.17733,
+   "P[F]P[S=1|F]p1F": 0.187,
+   "-P[K,S=0,wrong]": -0.00033,
+   "+P[F,S=0,correct]": 0.00367,
+   "+P[H,correct]": 0.00433,
+   "+P[A,correct]": 0.04333,
+   "acc": 0.41533,
+   "P[K]": 0.17833,
+   "RH": 0.00568,
+   "P[F]": 0.19967,
+   "P[S=1|F]": 0.81541,
+   "p1F": 0.83333,
+   "P[H]": 0.572,
+   "P[A]": 0.05,
+   "eps": 0.051,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "policy": "Closed book",
+   "P[K](1-RH)": 0.20433,
+   "P[F]P[S=1|F]p1F": 0.0,
+   "-P[K,S=0,wrong]": -0.00233,
+   "+P[F,S=0,correct]": 0.012,
+   "+P[H,correct]": 0.01,
+   "+P[A,correct]": 0.06867,
+   "acc": 0.29267,
+   "P[K]": 0.20433,
+   "RH": 0.0,
+   "P[F]": 0.15933,
+   "P[S=1|F]": 0.0,
+   "p1F": 0.0,
+   "P[H]": 0.531,
+   "P[A]": 0.10533,
+   "eps": 0.08833,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "policy": "Always retrieve",
+   "P[K](1-RH)": 0.16633,
+   "P[F]P[S=1|F]p1F": 0.15933,
+   "-P[K,S=0,wrong]": 0.0,
+   "+P[F,S=0,correct]": 0.0,
+   "+P[H,correct]": 0.0,
+   "+P[A,correct]": 0.06233,
+   "acc": 0.388,
+   "P[K]": 0.20433,
+   "RH": 0.25726,
+   "P[F]": 0.15933,
+   "P[S=1|F]": 1.0,
+   "p1F": 1.0,
+   "P[H]": 0.531,
+   "P[A]": 0.10533,
+   "eps": 0.06233,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "policy": "Learned gate: gain, GBT (pre-spec.)",
+   "P[K](1-RH)": 0.19567,
+   "P[F]P[S=1|F]p1F": 0.103,
+   "-P[K,S=0,wrong]": -0.00133,
+   "+P[F,S=0,correct]": 0.00467,
+   "+P[H,correct]": 0.003,
+   "+P[A,correct]": 0.06733,
+   "acc": 0.37233,
+   "P[K]": 0.20433,
+   "RH": 0.04031,
+   "P[F]": 0.15933,
+   "P[S=1|F]": 0.58444,
+   "p1F": 1.0,
+   "P[H]": 0.531,
+   "P[A]": 0.10533,
+   "eps": 0.07367,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "policy": "Learned gate: necessity, LR",
+   "P[K](1-RH)": 0.19967,
+   "P[F]P[S=1|F]p1F": 0.129,
+   "-P[K,S=0,wrong]": -0.00133,
+   "+P[F,S=0,correct]": 0.00167,
+   "+P[H,correct]": 0.00033,
+   "+P[A,correct]": 0.06867,
+   "acc": 0.398,
+   "P[K]": 0.20433,
+   "RH": 0.04208,
+   "P[F]": 0.15933,
+   "P[S=1|F]": 0.81616,
+   "p1F": 1.0,
+   "P[H]": 0.531,
+   "P[A]": 0.10533,
+   "eps": 0.06933,
+   "identity_residual": 0.0
+  },
+  {
+   "reader": "Llama-3.1-8B-Instruct",
+   "policy": "Privileged oracle",
+   "P[K](1-RH)": 0.20333,
+   "P[F]P[S=1|F]p1F": 0.139,
+   "-P[K,S=0,wrong]": 0.0,
+   "+P[F,S=0,correct]": 0.01167,
+   "+P[H,correct]": 0.01,
+   "+P[A,correct]": 0.08767,
+   "acc": 0.45167,
+   "P[K]": 0.20433,
+   "RH": 0.00743,
+   "P[F]": 0.15933,
+   "P[S=1|F]": 0.76175,
+   "p1F": 0.83333,
+   "P[H]": 0.531,
+   "P[A]": 0.10533,
+   "eps": 0.10933,
+   "identity_residual": 0.0
+  }
+ ]
+}

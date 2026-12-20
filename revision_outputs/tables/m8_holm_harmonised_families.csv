@@ -1,0 +1,47 @@
+setting,reader,gate,diff,p_raw,p_holm_original,original_family,family,p_holm_harmonised
+CV (Table 8),Llama-3.1-8B-Instruct,learned:g:hgb:D,0.0233813333333333,0.0589557614316421,0.6485133757480631,24 learned configurations,confirmatory (pre-specified),0.0589557614316421
+CV (Table 8),Qwen2.5-7B-Instruct,learned:g:hgb:D,0.0326906666666666,0.0066967990857493,0.1071487853719888,24 learned configurations,confirmatory (pre-specified),0.0133935981714986
+fresh (Table 9),Llama-3.1-8B-Instruct,learned:g:hgb:D,0.023505999999999996,1.338739680421923e-07,,none (unadjusted in Table 9),confirmatory (pre-specified),4.0162190412657684e-07
+fresh (Table 9),Qwen2.5-7B-Instruct,learned:g:hgb:D,0.035396,2.220569136959435e-15,,none (unadjusted in Table 9),confirmatory (pre-specified),8.88227654783774e-15
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:min_prob,0.026398,0.037222469903832,0.5211145786536482,14 uncertainty gates,exploratory,0.9305617475958001
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:mean_logprob,0.0260379999999999,0.0422382992643386,0.5490978904364018,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:neg_entropy,0.0229826666666666,0.0770296433393051,0.8473260767323566,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:consistency,0.016192,0.2083521623403878,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:probe,0.0130326666666666,0.3043228814437102,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:verbal_conf,0.0106406666666666,0.4184836976583765,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Llama-3.1-8B-Instruct,gate:no_need,0.009124,0.4807257965823348,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:verbal_conf,0.0249846666666666,0.046080203416695,0.5529624410003411,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:consistency,0.0200999999999999,0.1130928602407137,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:min_prob,0.01909,0.131487981357834,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:mean_logprob,0.017186,0.1759504496343126,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:neg_entropy,0.0160606666666666,0.2018053400828616,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:probe,0.0127786666666666,0.3105245469043079,1.0,14 uncertainty gates,exploratory,1.0
+CV (Section 6.2),Qwen2.5-7B-Instruct,gate:no_need,0.0081613333333333,0.5186057633497054,1.0,14 uncertainty gates,exploratory,1.0
+CV (Table 8),Llama-3.1-8B-Instruct,learned:n:lr:D,0.0442753333333333,0.0003951141783409,0.0094827402801816,24 learned configurations,exploratory,0.0142241104202724
+CV (Table 8),Llama-3.1-8B-Instruct,learned:n:hgb:DSC,0.0426019999999999,0.0006039496917504,0.0138908429102592,24 learned configurations,exploratory,0.021138239211264
+CV (Table 8),Llama-3.1-8B-Instruct,learned:n:lr:DSC,0.0426746666666666,0.0006769859876248,0.0148936917277456,24 learned configurations,exploratory,0.0230175235792432
+CV (Table 8),Llama-3.1-8B-Instruct,learned:n:hgb:D,0.0412666666666666,0.000905426798264,0.019013962763544,24 learned configurations,exploratory,0.029879084342712
+CV (Table 8),Llama-3.1-8B-Instruct,learned:g:lr:DSC,0.0267413333333333,0.0324224899519729,0.4462868722807683,24 learned configurations,exploratory,0.8606961108271961
+CV (Table 8),Llama-3.1-8B-Instruct,learned:g:lr:D,0.0250873333333333,0.0445522807775648,0.5346273693307776,24 learned configurations,exploratory,1.0
+CV (Table 8),Llama-3.1-8B-Instruct,learned:g:hgb:DSC,0.020608,0.0942965863280896,0.8486692769528064,24 learned configurations,exploratory,1.0
+CV (Table 8),Llama-3.1-8B-Instruct,learned:n:lr:Q,0.0152553333333333,0.2215360813882002,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Llama-3.1-8B-Instruct,learned:n:hgb:Q,0.0135666666666666,0.2766629411993995,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Llama-3.1-8B-Instruct,learned:g:hgb:Q,0.0129993333333333,0.2964860744570207,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Llama-3.1-8B-Instruct,learned:g:lr:Q,0.0092959999999999,0.4593305566510673,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Qwen2.5-7B-Instruct,learned:g:hgb:DSC,0.0388113333333333,0.0011711630083156,0.023423260166312,24 learned configurations,exploratory,0.0374772162660992
+CV (Table 8),Qwen2.5-7B-Instruct,learned:n:hgb:D,0.0368179999999999,0.0024327914567304,0.0462230376778776,24 learned configurations,exploratory,0.07541653515864241
+CV (Table 8),Qwen2.5-7B-Instruct,learned:n:hgb:DSC,0.0355273333333333,0.0035032732036196,0.0630589176651528,24 learned configurations,exploratory,0.10509819610858799
+CV (Table 8),Qwen2.5-7B-Instruct,learned:n:lr:DSC,0.0346733333333333,0.00443080514807,0.07532368751719,24 learned configurations,exploratory,0.12849334929403
+CV (Table 8),Qwen2.5-7B-Instruct,learned:n:lr:D,0.0329193333333333,0.006964836261816,0.1071487853719888,24 learned configurations,exploratory,0.19501541533084799
+CV (Table 8),Qwen2.5-7B-Instruct,learned:g:lr:DSC,0.0262733333333333,0.0318776337343406,0.4462868722807683,24 learned configurations,exploratory,0.8606961108271961
+CV (Table 8),Qwen2.5-7B-Instruct,learned:g:lr:D,0.021004,0.084102216439911,0.84102216439911,24 learned configurations,exploratory,1.0
+CV (Table 8),Qwen2.5-7B-Instruct,learned:n:hgb:Q,0.016336,0.1824514562244689,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Qwen2.5-7B-Instruct,learned:n:lr:Q,0.0120653333333333,0.3312242892711964,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Qwen2.5-7B-Instruct,learned:g:lr:Q,0.003894,0.7465102435003839,1.0,24 learned configurations,exploratory,1.0
+CV (Table 8),Qwen2.5-7B-Instruct,learned:g:hgb:Q,0.0024386666666666,0.8401288193988092,1.0,24 learned configurations,exploratory,1.0
+fresh (Table 9),Llama-3.1-8B-Instruct,learned:n:hgb:D,0.031135333333333334,2.7655977049594184e-13,,none (unadjusted in Table 9),exploratory,1.0785831049341732e-11
+fresh (Table 9),Llama-3.1-8B-Instruct,learned:n:lr:D,0.031879333333333336,7.147149629187276e-13,,none (unadjusted in Table 9),exploratory,2.7159168590911648e-11
+fresh (Table 9),Llama-3.1-8B-Instruct,learned:g:lr:D,0.019328666666666668,1.3954077821402645e-06,,none (unadjusted in Table 9),exploratory,5.163008793918979e-05
+fresh (Table 9),Qwen2.5-7B-Instruct,learned:n:lr:D,0.032579333333333335,1.2613657862496672e-21,,none (unadjusted in Table 9),exploratory,5.297736302248602e-20
+fresh (Table 9),Qwen2.5-7B-Instruct,learned:g:lr:D,0.03546133333333333,1.8488405077498848e-20,,none (unadjusted in Table 9),exploratory,7.580246081774527e-19
+fresh (Table 9),Qwen2.5-7B-Instruct,learned:n:hgb:D,0.034840666666666666,1.5878565301361643e-19,,none (unadjusted in Table 9),exploratory,6.3514261205446574e-18

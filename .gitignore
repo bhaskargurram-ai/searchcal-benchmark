@@ -9,3 +9,7 @@ runs/
 revision_outputs/**/*.pkl
 .repro_work/
 .cache/
+
+# IP&M CPU revision: private audit key (never commit) and the build artefact
+revision_outputs/audit_key_private.csv
+searchcal_cpu_revision_bundle.zip

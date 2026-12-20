@@ -154,3 +154,14 @@ PRISMA 2020 flow diagram (`tools/prisma_counts.py`), corpus statistics figures (
 | 2026-12-17 | **A8. Reporting.** The paper is reported as "following PRISMA 2020 with deviations" and carries a checklist. Protocol not registered in a public registry. (The update-search parts of the original A8 are withdrawn, see A10.) | Transparency. |
 | 2026-12-18 | **A9. Correction of A1.** The second screener (screener 2) was a human, the author, not a language model; A1 and the paper draft were wrong on this point. Screener 1 (Qwen2.5-32B-Instruct) is a language model. The kappa value is therefore agreement between one human and an automation tool. | Correction made at the author's instruction before submission. |
 | 2026-12-19 | **A10. Third screener, update search and LLM full-text check removed.** The third screener (the screening module of an automated review tool, model and version not reported) was incomplete: its per-record labels were never released and cannot be checked. It is removed together with everything that depended on it: the 2-of-3 consensus rule and its sensitivity analysis, the majority and single-screener tiers, the 1,087-record update search (SciSpace, Google Scholar, PubMed) that only it screened, and the LLM full-text check (old A7), whose input set was chosen by those tiers. A5 applies again: the 519 retained records outside the curated corpus are candidates whose full text has not been assessed. The old full-text check output is kept, with a provenance note, in `archive/llm_fulltext_check/`. All counts are recomputed by `tools/screening_summary.py` from `data/screen/` and the quarantined Screener 1 output. | Report only what can be recomputed from released, attributable records. |
+
+## 13. Screening counts after A10 (third screener excluded)
+
+Recomputed by `tools/screening_summary.py` from `data/screen/` and the quarantined Screener 1 output:
+4,973 records identified; 1,837 duplicates removed; 3,136 records; 38 outside the date window; 3,098 screened in the
+window, 1,313 of them by the author (Screener 2) and 1,785 by the automation tool alone (Screener 1), which excluded
+them without human review; 676 retained by at least one screener (358 by the author); 179 coded papers; 519 new
+candidates pending full-text assessment. No count uses the third screener, its consensus rule, its tiers or the
+update search. The CPU analyses of the IP&M revision (`revision_scripts/ipm_*.py`, see the repository README)
+do not touch the screening records.
+

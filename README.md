@@ -41,6 +41,36 @@ The first E5 run on OverSearchQA is not included (licence, see `DATA_LICENSE.md`
 | `gpu_bundle/` | GPU experiments G1-G7. G1, G3, G4, G5 and G6 were run by the author on 18 December 2026 (results in `revision_outputs/gpu_v5/`); G2 and G7 were not run |
 | `survey/` | Protocol, screening records, corpus, LaTeX paper |
 
+## IP&M revision: CPU-only analyses (Major Comments M1-M8, M12)
+
+Run after `./reproduce.sh` (which writes the frames and the out-of-fold learned-gate file they read):
+
+```bash
+bash revision_scripts/ipm_cpu_revision.sh [manuscript/SEARCHCAL_manuscript_IPM.docx] [B=1000]
+```
+
+Everything comes from the released per-question runs; no model is run. The reference audit needs network access
+to api.crossref.org and arxiv.org. Outputs: CSV and Markdown tables in `revision_outputs/tables/`, 300-dpi PNG
+and PDF figures in `revision_outputs/figures/`, `revision_outputs/cpu_revision_summary.json`, and
+`revision_outputs/MANIFEST.md`, which maps every file to the table or section it updates. The last step writes
+`searchcal_cpu_revision_bundle.zip` in the repository root (not tracked).
+
+| Script | Comment | What it computes |
+|---|---|---|
+| `ipm_m1_strict_metrics.py` | M1 | Leaderboard, HR/RH and fresh-question deltas under cover, word-boundary, EM and F1; blind annotation workbook |
+| `ipm_m2_m3_agents.py` | M2, M3 | RL agents vs IRCoT, prompted agent and Adaptive-RAG at matched calls; in-domain vs out-of-domain; K under the reader prompt |
+| `ipm_m3_osr_vs_hiprag.py` | M3 | Our over-search rate against HiPRAG's step-level definition |
+| `ipm_m4_m5_utility.py` | M4, M5 | (lambda, mu) utility grid with confident error; token cost; exact Remark 1 waterfall |
+| `ipm_m6_noise.py` | M6 | Label/self-consistency sample overlap; F-vs-H AUROC within U; reliability ceiling of g+ |
+| `ipm_m7_m8_fresh.py` | M7, M8 | Dataset-ID-only gate; rate-targeting thresholds; full-pipeline, question and dataset-cluster bootstraps; harmonised Holm families |
+| `ipm_m12_docx_numbers.py`, `ipm_m12_reference_audit.py` | M12 | Manuscript table numbers against outputs; DOI/arXiv resolution and metadata of every reference |
+| `ipm_build_summary.py`, `ipm_make_bundle.py` | all | Summary JSON, manifest, ZIP bundle |
+
+The blind workbook `revision_outputs/SEARCHCAL_Human_Annotation_Sheet_FILLED_BLIND.xlsx` holds the 440 audited rows
+without any judge column. The matching key, `revision_outputs/audit_key_private.csv`, is written locally and kept out
+of git (`.gitignore`). The same LLM-judge labels are public in `revision_outputs/audits_judged/`, so annotators should
+be asked not to open that folder.
+
 ## Literature screening, as executed
 
 | Screener | Who | Records | Where |
@@ -48,8 +78,9 @@ The first E5 run on OverSearchQA is not included (licence, see `DATA_LICENSE.md`
 | 1 | Automation tool: Qwen2.5-32B-Instruct-AWQ | 3,032 | `archive/llm_screening_raw/` (never relabelled as human) |
 | 2 | The author, the only human screener | 1,329 | `survey/data/screen/human_screener_2.csv` |
 
-Of 4,973 records identified, 3,136 were screened after deduplication; 1,785 were excluded by the
-automation tool without human review; human-tool agreement on the blind sample is binary
+Of 4,973 records identified, 3,136 remained after deduplication; 38 fell outside the date window, so 3,098 were
+screened in the window (1,313 by the author, the other 1,785 by the automation tool alone, which excluded them
+without human review); 676 were retained (358 by the author) and the coded corpus is 179 papers; human-tool agreement on the blind sample is binary
 kappa 0.43 (95% CI 0.33-0.52, n = 607); 519 new candidates await full-text assessment. There is no
 second human screener. An earlier third screener and everything that depended on it were withdrawn
 (`survey/protocol/PROTOCOL.md`, amendment A10). Details: `survey/README.md`.

@@ -1,0 +1,5 @@
+quantity,unit,numerator,denominator,judge
+OSR (this paper),question,known questions with >= 1 search call,"known questions (own checkpoint, 8 samples, reader prompt)",string match of the 8 samples
+"OSR (HiPRAG, Eq. 2)",search step,"search steps whose sub-query, answered alone without retrieval, gives an equivalent answer",all search steps,gpt-4.1-mini
+calls_on_K_share (here),search call,calls on known questions,all calls,string match
+redundant_calls_share (here),search call,calls on searched questions whose final answer equals the greedy closed-book answer,all calls,normalised exact equality

@@ -1,0 +1,151 @@
+block,metric,lambda,mu,method,utility
+Llama-3.1-8B-Instruct,cover,0.0,0.0,Adaptive-RAG router,0.409
+Llama-3.1-8B-Instruct,cover,0.0,0.25,Adaptive-RAG router,0.27749999999999997
+Llama-3.1-8B-Instruct,cover,0.0,0.5,Adaptive-RAG router,0.14599999999999996
+Llama-3.1-8B-Instruct,cover,0.0,1.0,Adaptive-RAG router,-0.11700000000000005
+Llama-3.1-8B-Instruct,cover,0.0,2.0,"Learned gate, necessity, LR, D",-0.6326666666666667
+Llama-3.1-8B-Instruct,cover,0.01,0.0,"Learned gate, necessity, LR, D",0.39148666666666665
+Llama-3.1-8B-Instruct,cover,0.01,0.25,"Learned gate, necessity, LR, D",0.2626533333333333
+Llama-3.1-8B-Instruct,cover,0.01,0.5,"Learned gate, necessity, LR, D",0.13382
+Llama-3.1-8B-Instruct,cover,0.01,1.0,"Learned gate, necessity, LR, D",-0.12384666666666666
+Llama-3.1-8B-Instruct,cover,0.01,2.0,"Learned gate, necessity, LR, D",-0.63918
+Llama-3.1-8B-Instruct,cover,0.05,0.0,"Learned gate, necessity, LR, D",0.3654333333333333
+Llama-3.1-8B-Instruct,cover,0.05,0.25,"Learned gate, necessity, LR, D",0.23659999999999995
+Llama-3.1-8B-Instruct,cover,0.05,0.5,"Learned gate, necessity, LR, D",0.10776666666666662
+Llama-3.1-8B-Instruct,cover,0.05,1.0,"Learned gate, necessity, LR, D",-0.14990000000000003
+Llama-3.1-8B-Instruct,cover,0.05,2.0,"Learned gate, necessity, LR, D",-0.6652333333333333
+Llama-3.1-8B-Instruct,cover,0.1,0.0,Mean-logprob gate,0.34076666666666655
+Llama-3.1-8B-Instruct,cover,0.1,0.25,"Learned gate, necessity, LR, D",0.20403333333333332
+Llama-3.1-8B-Instruct,cover,0.1,0.5,"Learned gate, necessity, LR, D",0.07519999999999999
+Llama-3.1-8B-Instruct,cover,0.1,1.0,"Learned gate, necessity, LR, D",-0.18246666666666667
+Llama-3.1-8B-Instruct,cover,0.1,2.0,"Learned gate, necessity, LR, D",-0.6978
+Llama-3.1-8B-Instruct,cover,0.2,0.0,Mean-logprob gate,0.2951999999999999
+Llama-3.1-8B-Instruct,cover,0.2,0.25,Mean-logprob gate,0.15178333333333324
+Llama-3.1-8B-Instruct,cover,0.2,0.5,"Learned gate, necessity, LR, D",0.010066666666666613
+Llama-3.1-8B-Instruct,cover,0.2,1.0,"Learned gate, necessity, LR, D",-0.24760000000000004
+Llama-3.1-8B-Instruct,cover,0.2,2.0,"Learned gate, necessity, LR, D",-0.7629333333333334
+Llama-3.1-8B-Instruct,wb,0.0,0.0,Adaptive-RAG router,0.4003333333333334
+Llama-3.1-8B-Instruct,wb,0.0,0.25,Adaptive-RAG router,0.2666666666666667
+Llama-3.1-8B-Instruct,wb,0.0,0.5,Adaptive-RAG router,0.133
+Llama-3.1-8B-Instruct,wb,0.0,1.0,Adaptive-RAG router,-0.13433333333333336
+Llama-3.1-8B-Instruct,wb,0.0,2.0,"Learned gate, necessity, LR, D",-0.6589999999999998
+Llama-3.1-8B-Instruct,wb,0.01,0.0,"Learned gate, necessity, LR, D",0.38248666666666664
+Llama-3.1-8B-Instruct,wb,0.01,0.25,"Learned gate, necessity, LR, D",0.25148666666666664
+Llama-3.1-8B-Instruct,wb,0.01,0.5,"Learned gate, necessity, LR, D",0.12048666666666669
+Llama-3.1-8B-Instruct,wb,0.01,1.0,"Learned gate, necessity, LR, D",-0.14151333333333327
+Llama-3.1-8B-Instruct,wb,0.01,2.0,"Learned gate, necessity, LR, D",-0.6655133333333332
+Llama-3.1-8B-Instruct,wb,0.05,0.0,"Learned gate, necessity, LR, D",0.35643333333333327
+Llama-3.1-8B-Instruct,wb,0.05,0.25,"Learned gate, necessity, LR, D",0.2254333333333333
+Llama-3.1-8B-Instruct,wb,0.05,0.5,"Learned gate, necessity, LR, D",0.09443333333333331
+Llama-3.1-8B-Instruct,wb,0.05,1.0,"Learned gate, necessity, LR, D",-0.16756666666666664
+Llama-3.1-8B-Instruct,wb,0.05,2.0,"Learned gate, necessity, LR, D",-0.6915666666666666
+Llama-3.1-8B-Instruct,wb,0.1,0.0,Mean-logprob gate,0.33243333333333325
+Llama-3.1-8B-Instruct,wb,0.1,0.25,"Learned gate, necessity, LR, D",0.19286666666666666
+Llama-3.1-8B-Instruct,wb,0.1,0.5,"Learned gate, necessity, LR, D",0.06186666666666668
+Llama-3.1-8B-Instruct,wb,0.1,1.0,"Learned gate, necessity, LR, D",-0.20013333333333327
+Llama-3.1-8B-Instruct,wb,0.1,2.0,"Learned gate, necessity, LR, D",-0.7241333333333332
+Llama-3.1-8B-Instruct,wb,0.2,0.0,Mean-logprob gate,0.2868666666666666
+Llama-3.1-8B-Instruct,wb,0.2,0.25,Mean-logprob gate,0.14144999999999994
+Llama-3.1-8B-Instruct,wb,0.2,0.5,"Learned gate, necessity, LR, D",-0.0032666666666666955
+Llama-3.1-8B-Instruct,wb,0.2,1.0,"Learned gate, necessity, LR, D",-0.26526666666666665
+Llama-3.1-8B-Instruct,wb,0.2,2.0,"Learned gate, necessity, LR, D",-0.7892666666666666
+Qwen2.5-7B-Instruct,cover,0.0,0.0,Prompted agent,0.37933333333333336
+Qwen2.5-7B-Instruct,cover,0.0,0.25,Adaptive-RAG router,0.22724999999999998
+Qwen2.5-7B-Instruct,cover,0.0,0.5,IRCoT,0.08183333333333331
+Qwen2.5-7B-Instruct,cover,0.0,1.0,IRCoT,-0.198
+Qwen2.5-7B-Instruct,cover,0.0,2.0,IRCoT,-0.7576666666666667
+Qwen2.5-7B-Instruct,cover,0.01,0.0,Prompted agent,0.36461333333333334
+Qwen2.5-7B-Instruct,cover,0.01,0.25,Prompted agent,0.21178
+Qwen2.5-7B-Instruct,cover,0.01,0.5,Adaptive-RAG router,0.06312999999999996
+Qwen2.5-7B-Instruct,cover,0.01,1.0,Adaptive-RAG router,-0.22770333333333337
+Qwen2.5-7B-Instruct,cover,0.01,2.0,IRCoT,-0.79552
+Qwen2.5-7B-Instruct,cover,0.05,0.0,Verbal-confidence gate,0.3363333333333333
+Qwen2.5-7B-Instruct,cover,0.05,0.25,Self-consistency gate,0.17935000000000012
+Qwen2.5-7B-Instruct,cover,0.05,0.5,Self-consistency gate,0.022516666666666796
+Qwen2.5-7B-Instruct,cover,0.05,1.0,"Learned gate, necessity, LR, D",-0.28820000000000007
+Qwen2.5-7B-Instruct,cover,0.05,2.0,Adaptive-RAG router,-0.8841833333333333
+Qwen2.5-7B-Instruct,cover,0.1,0.0,Verbal-confidence gate,0.30966666666666665
+Qwen2.5-7B-Instruct,cover,0.1,0.25,Verbal-confidence gate,0.15208333333333335
+Qwen2.5-7B-Instruct,cover,0.1,0.5,Self-consistency gate,-0.005299999999999916
+Qwen2.5-7B-Instruct,cover,0.1,1.0,Self-consistency gate,-0.31896666666666657
+Qwen2.5-7B-Instruct,cover,0.1,2.0,"Learned gate, necessity, LR, D",-0.9430666666666667
+Qwen2.5-7B-Instruct,cover,0.2,0.0,Verbal-confidence gate,0.2563333333333333
+Qwen2.5-7B-Instruct,cover,0.2,0.25,Verbal-confidence gate,0.09875
+Qwen2.5-7B-Instruct,cover,0.2,0.5,Verbal-confidence gate,-0.05883333333333329
+Qwen2.5-7B-Instruct,cover,0.2,1.0,Verbal-confidence gate,-0.3739999999999999
+Qwen2.5-7B-Instruct,cover,0.2,2.0,Self-consistency gate,-1.0019333333333331
+Qwen2.5-7B-Instruct,wb,0.0,0.0,Prompted agent,0.37200000000000005
+Qwen2.5-7B-Instruct,wb,0.0,0.25,Prompted agent,0.21733333333333338
+Qwen2.5-7B-Instruct,wb,0.0,0.5,Adaptive-RAG router,0.06650000000000006
+Qwen2.5-7B-Instruct,wb,0.0,1.0,IRCoT,-0.21799999999999992
+Qwen2.5-7B-Instruct,wb,0.0,2.0,IRCoT,-0.7869999999999999
+Qwen2.5-7B-Instruct,wb,0.01,0.0,Prompted agent,0.35728000000000004
+Qwen2.5-7B-Instruct,wb,0.01,0.25,Prompted agent,0.20261333333333337
+Qwen2.5-7B-Instruct,wb,0.01,0.5,Prompted agent,0.04794666666666669
+Qwen2.5-7B-Instruct,wb,0.01,1.0,Adaptive-RAG router,-0.24770333333333328
+Qwen2.5-7B-Instruct,wb,0.01,2.0,IRCoT,-0.8248533333333332
+Qwen2.5-7B-Instruct,wb,0.05,0.0,Verbal-confidence gate,0.33000000000000007
+Qwen2.5-7B-Instruct,wb,0.05,0.25,Self-consistency gate,0.1714333333333334
+Qwen2.5-7B-Instruct,wb,0.05,0.5,Self-consistency gate,0.013016666666666732
+Qwen2.5-7B-Instruct,wb,0.05,1.0,"Learned gate, necessity, LR, D",-0.3012
+Qwen2.5-7B-Instruct,wb,0.05,2.0,Adaptive-RAG router,-0.9135166666666665
+Qwen2.5-7B-Instruct,wb,0.1,0.0,Verbal-confidence gate,0.3033333333333334
+Qwen2.5-7B-Instruct,wb,0.1,0.25,Verbal-confidence gate,0.1443333333333334
+Qwen2.5-7B-Instruct,wb,0.1,0.5,Verbal-confidence gate,-0.014666666666666606
+Qwen2.5-7B-Instruct,wb,0.1,1.0,Self-consistency gate,-0.33163333333333334
+Qwen2.5-7B-Instruct,wb,0.1,2.0,"Learned gate, necessity, LR, D",-0.9624000000000001
+Qwen2.5-7B-Instruct,wb,0.2,0.0,Verbal-confidence gate,0.25000000000000006
+Qwen2.5-7B-Instruct,wb,0.2,0.25,Verbal-confidence gate,0.09100000000000005
+Qwen2.5-7B-Instruct,wb,0.2,0.5,Verbal-confidence gate,-0.06799999999999995
+Qwen2.5-7B-Instruct,wb,0.2,1.0,Verbal-confidence gate,-0.38599999999999995
+Qwen2.5-7B-Instruct,wb,0.2,2.0,Self-consistency gate,-1.0209333333333332
+Released agent,cover,0.0,0.0,HiPRAG,0.5376666666666666
+Released agent,cover,0.0,0.25,HiPRAG,0.428
+Released agent,cover,0.0,0.5,HiPRAG,0.31833333333333336
+Released agent,cover,0.0,1.0,HiPRAG,0.09900000000000003
+Released agent,cover,0.0,2.0,HiPRAG,-0.33966666666666656
+Released agent,cover,0.01,0.0,HiPRAG,0.5180766666666666
+Released agent,cover,0.01,0.25,HiPRAG,0.40841
+Released agent,cover,0.01,0.5,HiPRAG,0.29874333333333336
+Released agent,cover,0.01,1.0,HiPRAG,0.07941000000000004
+Released agent,cover,0.01,2.0,HiPRAG,-0.35925666666666656
+Released agent,cover,0.05,0.0,HiPRAG,0.43971666666666664
+Released agent,cover,0.05,0.25,HiPRAG,0.33005
+Released agent,cover,0.05,0.5,HiPRAG,0.22038333333333335
+Released agent,cover,0.05,1.0,HiPRAG,0.001050000000000051
+Released agent,cover,0.05,2.0,HiPRAG,-0.43761666666666654
+Released agent,cover,0.1,0.0,HiPRAG,0.34176666666666666
+Released agent,cover,0.1,0.25,HiPRAG,0.23210000000000003
+Released agent,cover,0.1,0.5,HiPRAG,0.12243333333333337
+Released agent,cover,0.1,1.0,HiPRAG,-0.09689999999999993
+Released agent,cover,0.1,2.0,HiPRAG,-0.5355666666666665
+Released agent,cover,0.2,0.0,Self-RAG,0.17006666666666667
+Released agent,cover,0.2,0.25,HiPRAG,0.036199999999999996
+Released agent,cover,0.2,0.5,HiPRAG,-0.07346666666666665
+Released agent,cover,0.2,1.0,HiPRAG,-0.29279999999999995
+Released agent,cover,0.2,2.0,HiPRAG,-0.7314666666666665
+Released agent,wb,0.0,0.0,HiPRAG,0.524
+Released agent,wb,0.0,0.25,HiPRAG,0.4109166666666667
+Released agent,wb,0.0,0.5,HiPRAG,0.2978333333333334
+Released agent,wb,0.0,1.0,HiPRAG,0.07166666666666671
+Released agent,wb,0.0,2.0,HiPRAG,-0.3806666666666666
+Released agent,wb,0.01,0.0,HiPRAG,0.50441
+Released agent,wb,0.01,0.25,HiPRAG,0.3913266666666667
+Released agent,wb,0.01,0.5,HiPRAG,0.2782433333333334
+Released agent,wb,0.01,1.0,HiPRAG,0.052076666666666716
+Released agent,wb,0.01,2.0,HiPRAG,-0.4002566666666666
+Released agent,wb,0.05,0.0,HiPRAG,0.42605000000000004
+Released agent,wb,0.05,0.25,HiPRAG,0.3129666666666667
+Released agent,wb,0.05,0.5,HiPRAG,0.19988333333333339
+Released agent,wb,0.05,1.0,HiPRAG,-0.02628333333333327
+Released agent,wb,0.05,2.0,HiPRAG,-0.4786166666666666
+Released agent,wb,0.1,0.0,HiPRAG,0.32810000000000006
+Released agent,wb,0.1,0.25,HiPRAG,0.21501666666666674
+Released agent,wb,0.1,0.5,HiPRAG,0.1019333333333334
+Released agent,wb,0.1,1.0,HiPRAG,-0.12423333333333325
+Released agent,wb,0.1,2.0,HiPRAG,-0.5765666666666666
+Released agent,wb,0.2,0.0,Self-RAG,0.1534
+Released agent,wb,0.2,0.25,HiPRAG,0.019116666666666712
+Released agent,wb,0.2,0.5,HiPRAG,-0.09396666666666662
+Released agent,wb,0.2,1.0,HiPRAG,-0.32013333333333327
+Released agent,wb,0.2,2.0,HiPRAG,-0.7724666666666666

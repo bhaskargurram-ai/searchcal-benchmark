@@ -1,0 +1,197 @@
+{
+ "docx": "SEARCHCAL_manuscript_IPM.docx",
+ "checked": 492,
+ "ok": 473,
+ "not_ok": [
+  {
+   "table": "Table 11",
+   "row": "HR(\u03b8), Qwen2.5-7B-Instruct reader",
+   "column": "Question CI high",
+   "printed": 0.295,
+   "expected": 0.29064,
+   "expected_rounded": 0.291,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "HR(\u03b8), Llama-3.1-8B-Instruct reader",
+   "column": "Question CI low",
+   "printed": 0.203,
+   "expected": 0.19855,
+   "expected_rounded": 0.199,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "HR(\u03b8), Llama-3.1-8B-Instruct reader",
+   "column": "Question CI high",
+   "printed": 0.34,
+   "expected": 0.32331,
+   "expected_rounded": 0.323,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "ASearcher",
+   "column": "Question CI low",
+   "printed": 0.093,
+   "expected": 0.09506,
+   "expected_rounded": 0.095,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "ASearcher",
+   "column": "Question CI high",
+   "printed": 0.245,
+   "expected": 0.24053,
+   "expected_rounded": 0.241,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "HiPRAG",
+   "column": "Question CI low",
+   "printed": 0.058,
+   "expected": 0.05279,
+   "expected_rounded": 0.053,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "HiPRAG",
+   "column": "Question CI high",
+   "printed": 0.164,
+   "expected": 0.16049,
+   "expected_rounded": 0.16,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "R1-Searcher",
+   "column": "Point",
+   "printed": 0.104,
+   "expected": 0.12521,
+   "expected_rounded": 0.125,
+   "status": "MISMATCH",
+   "kind": "point"
+  },
+  {
+   "table": "Table 11",
+   "row": "R1-Searcher",
+   "column": "Question CI low",
+   "printed": 0.061,
+   "expected": 0.07204,
+   "expected_rounded": 0.072,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "R1-Searcher",
+   "column": "Question CI high",
+   "printed": 0.154,
+   "expected": 0.18773,
+   "expected_rounded": 0.188,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "Search-R1",
+   "column": "Question CI low",
+   "printed": 0.086,
+   "expected": 0.08421,
+   "expected_rounded": 0.084,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "Search-R1",
+   "column": "Question CI high",
+   "printed": 0.254,
+   "expected": 0.2576,
+   "expected_rounded": 0.258,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "Self-RAG",
+   "column": "Question CI low",
+   "printed": 0.077,
+   "expected": 0.08028,
+   "expected_rounded": 0.08,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "StepSearch",
+   "column": "Question CI low",
+   "printed": 0.123,
+   "expected": 0.12534,
+   "expected_rounded": 0.125,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "StepSearch",
+   "column": "Question CI high",
+   "printed": 0.307,
+   "expected": 0.29919,
+   "expected_rounded": 0.299,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "ZeroSearch",
+   "column": "Question CI low",
+   "printed": 0.121,
+   "expected": 0.12314,
+   "expected_rounded": 0.123,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "ZeroSearch",
+   "column": "Question CI high",
+   "printed": 0.322,
+   "expected": 0.32082,
+   "expected_rounded": 0.321,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "Single retrieval call, Qwen reader",
+   "column": "Question CI low",
+   "printed": 0.187,
+   "expected": 0.18488,
+   "expected_rounded": 0.185,
+   "status": "MISMATCH",
+   "kind": "ci"
+  },
+  {
+   "table": "Table 11",
+   "row": "Single retrieval call, Llama reader",
+   "column": "Question CI low",
+   "printed": 0.196,
+   "expected": 0.19855,
+   "expected_rounded": 0.199,
+   "status": "MISMATCH",
+   "kind": "ci"
+  }
+ ]
+}
