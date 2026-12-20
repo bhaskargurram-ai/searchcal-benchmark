@@ -17,7 +17,7 @@ Better gating has bounded headroom & Tab.~\ref{tab:e1-main} & Oracle $+4.4$ (Qwe
 Multi-step search does not suppress abstention; RL agents rarely abstain & Tab.~\ref{tab:e5} & With the same instruction: Abst-F1 0.65--0.67 (multi-step, Qwen) vs 0.69--0.70 (one call or none); RL agents 0.19--0.54 (recall 0.11--0.40); without it 0.00--0.12 for all & One reader; the instruction is appended to the agents' question text, which their training may not support \\
 Two calls keep most of four-call accuracy & Tab.~\ref{tab:e4}, Fig.~\ref{fig:budget} & Acc@2/Acc@4 94--101\% & HotpotQA and MuSiQue; one run per cap \\
 Policies do not adapt their number of calls to retriever quality & Tab.~\ref{tab:e3}, \ref{tab:e3-strat} & $\le$0.2 extra calls under BM25 or distractors while losing 3--7 pts & One synthetic degradation; no adversarial corpus \\
-String-match leaderboard is robust in rank & Tab.~\ref{tab:audit-match} & Spearman 0.99 between cover-match and LLM-judge-adjusted accuracy over 24 methods; largest rank change 2 & One LLM judge; audit rates applied per stratum \\
+String-match leaderboard is robust in rank & Tab.~\ref{tab:audit-match} & Spearman 0.99 between cover-match and LLM-judge-adjusted accuracy over 24 methods; largest rank change 2 & LLM judge, validated by two blind human annotators; audit rates applied per stratum \\
 \bottomrule
 \end{tabular}
 \end{table*}

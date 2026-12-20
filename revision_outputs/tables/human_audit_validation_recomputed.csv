@@ -1,0 +1,15 @@
+sample,comparison,n_reported,agree_n_reported,agree_n_recomputed,kappa_reported,kappa_recomputed,ci_lo_recomputed,ci_hi_recomputed,ci_diff_max
+S1_Harmful_Flips,Human A vs Human B (5-class),180,174,174,0.914,0.914,0.84,0.974,0.007
+S1_Harmful_Flips,Human A vs Human B (binary T),180,175,175,0.923,0.923,0.848,0.984,0.004
+S1_Harmful_Flips,Human A vs LLM (5-class),180,160,160,0.732,0.732,0.631,0.828,0.006
+S1_Harmful_Flips,Human B vs LLM (5-class),180,161,161,0.752,0.752,0.66,0.843,0.004
+S1_Harmful_Flips,Human A vs LLM (binary T),180,169,169,0.836,0.836,0.728,0.919,0.01
+S1_Harmful_Flips,Human B vs LLM (binary T),180,172,172,0.883,0.883,0.793,0.957,0.002
+S1_Harmful_Flips,Agreed Human (A==B) vs LLM (5-class),174,159,159,0.785,0.785,0.685,0.877,0.002
+S1_Harmful_Flips,Agreed Human (A==B) vs LLM (binary T),174,167,167,0.889,0.889,0.799,0.965,0.007
+S2_Match_Disagreements,Human A vs Human B (YES/NO/UNSURE),200,197,197,0.96,0.96,0.912,1.0,0.004
+S2_Match_Disagreements,Human A vs Human B (failure_mode),200,194,194,0.958,0.958,0.922,0.986,0.001
+S2_Match_Disagreements,Human A vs LLM (YES/NO/UNSURE),200,187,187,0.836,0.836,0.747,0.915,0.001
+S2_Match_Disagreements,Human B vs LLM (YES/NO/UNSURE),200,186,186,0.825,0.825,0.737,0.904,0.002
+S2_Match_Disagreements,Agreed Human (A==B) vs LLM (YES/NO/UNSURE),197,185,185,0.844,0.844,0.754,0.92,0.002
+S3_Gold_Removed,Human A vs Human B (gold in passages YES/NO),60,60,60,1.0,1.0,1.0,1.0,0.0

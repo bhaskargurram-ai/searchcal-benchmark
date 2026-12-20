@@ -1,7 +1,7 @@
 {
- "docx": "SEARCHCAL_manuscript_IPM.docx",
+ "docx": "SEARCHCAL_manuscript_IPM_v4.docx",
  "checked": 492,
- "ok": 473,
+ "ok": 474,
  "not_ok": [
   {
    "table": "Table 11",
@@ -72,16 +72,6 @@
    "expected_rounded": 0.16,
    "status": "MISMATCH",
    "kind": "ci"
-  },
-  {
-   "table": "Table 11",
-   "row": "R1-Searcher",
-   "column": "Point",
-   "printed": 0.104,
-   "expected": 0.12521,
-   "expected_rounded": 0.125,
-   "status": "MISMATCH",
-   "kind": "point"
   },
   {
    "table": "Table 11",

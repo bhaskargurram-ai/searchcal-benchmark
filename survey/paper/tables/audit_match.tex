@@ -1,7 +1,7 @@
 \begin{table}[t]
 \centering
 \small
-\caption{LLM-judge audit of the string-match metric on a stratified sample of 200 answers (one LLM judge; no human annotator). The 20 wrong cover-match-only answers are all substring false positives (gold aliases such as `in' or `Han' inside unrelated words, or answers that repeat the question's entities); the three correct answers missed by both metrics are an alias, a spelling variant and a date format.}
+\caption{LLM-judge audit of the string-match metric on a stratified sample of 200 answers (one LLM judge; two blind human annotators agree with each other at $\kappa = 0.960$ and with the judge at $\kappa = 0.83$--$0.84$, \S\ref{sec:audit}). The 20 wrong cover-match-only answers are all substring false positives (gold aliases such as `in' or `Han' inside unrelated words, or answers that repeat the question's entities); the three correct answers missed by both metrics are an alias, a spelling variant and a date format.}
 \label{tab:audit-match}
 \begin{tabular}{lrrrrr}
 \toprule

@@ -468,7 +468,7 @@
 | Table 11 | HiPRAG                                            | Point                      |    0.1070 |     0.1069 |             0.1070 | ok       | point  |
 | Table 11 | HiPRAG                                            | Question CI low            |    0.0580 |     0.0528 |             0.0530 | MISMATCH | ci     |
 | Table 11 | HiPRAG                                            | Question CI high           |    0.1640 |     0.1605 |             0.1600 | MISMATCH | ci     |
-| Table 11 | R1-Searcher                                       | Point                      |    0.1040 |     0.1252 |             0.1250 | MISMATCH | point  |
+| Table 11 | R1-Searcher                                       | Point                      |    0.1250 |     0.1252 |             0.1250 | ok       | point  |
 | Table 11 | R1-Searcher                                       | Question CI low            |    0.0610 |     0.0720 |             0.0720 | MISMATCH | ci     |
 | Table 11 | R1-Searcher                                       | Question CI high           |    0.1540 |     0.1877 |             0.1880 | MISMATCH | ci     |
 | Table 11 | ReSearch                                          | Point                      |    0.1560 |     0.1558 |             0.1560 | ok       | point  |

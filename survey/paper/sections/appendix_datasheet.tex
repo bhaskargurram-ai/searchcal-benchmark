@@ -21,7 +21,7 @@ This appendix documents \Bench{} following the structure of \emph{Datasheets for
 \subsection{Collection and labelling}
 \begin{itemize}[leftmargin=*,itemsep=1pt]
   \item Necessity labels are computed automatically by sampling each reader (and each agent checkpoint) eight times without retrieval at temperature 1, top-$p$ 1, at most 32 new tokens, scored by cover match. A question is \Known{} if at least six samples are correct, unknown if at most two are, and ambiguous otherwise; ambiguous questions are excluded from OSR and USR denominators. The greedy closed-book and single-call outcomes $a_0, a_1$ are separate runs. Labels are relative to the reader, retriever and corpus by design. The released label files (30{,}000 records with eight samples each) follow this rule without exception.
-  \item Answers are judged by string matching (cover match and normalised exact match). Stratified audit samples of harmful flips (180 rows), match disagreements (200 rows) and gold-removed missing-evidence cases (60 rows) were labelled by one LLM judge (Claude Opus 5.5) with no human annotator (\S\ref{sec:audit}); the per-row labels are released as LLM-judge labels, next to blank copies of the templates for human annotation.
+  \item Answers are judged by string matching (cover match and normalised exact match). Stratified audit samples of harmful flips (180 rows), match disagreements (200 rows) and gold-removed missing-evidence cases (60 rows) were labelled by one LLM judge (Claude Opus 5.5) and then, blind to its labels, by two human annotators (\S\ref{sec:audit}); both sets of per-row labels are released (\texttt{audits\_judged/}, \texttt{audits\_human/}).
 \end{itemize}
 
 \subsection{Uses}

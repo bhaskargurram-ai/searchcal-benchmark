@@ -1,5 +1,7 @@
 # Data licence
 
+Copyright (c) 2026 Bhaskar Gurram (ORCID 0009-0005-2947-102X).
+
 Predictions, labels, the annotated corpus, screening records and the CSV files released with
 "Know When to Search" are licensed under Creative Commons Attribution 4.0 International
 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/

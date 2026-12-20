@@ -76,7 +76,11 @@ MAP = [
     ("M1", "tables/m1_table9_fresh_gates_by_metric.*", "Table 9 (Section 6.3)", "Frozen gates on fresh questions under each metric."),
     ("M1", "tables/m1_fresh_fixed_policies_by_metric.*", "Section 6.3 text", "Closed book and always-retrieve on fresh questions per metric."),
     ("M1", "SEARCHCAL_Human_Annotation_Sheet_FILLED_BLIND.xlsx", "Section 6.8; Tables 15-16", "Blind workbook, 440 rows (S1 180, S2 200, S3 60), no judge column."),
-    ("M1", "audit_key_private.csv", "Section 6.8 (after human annotation)", "LLM-judge labels keyed by audit_id. Private: not in the workbook, not in git."),
+    ("M1", "audit_key_private.csv", "Section 6.8", "LLM-judge labels keyed by audit_id. Private: not in the workbook, not in git (same labels as audits_judged/)."),
+    ("M1", "audits_human/SEARCHCAL_Annotation_Sheet_Human_Annotator_{A,B}.xlsx", "Section 6.8; Tables 15-16", "The two human annotators' labels for all 440 rows, in the blind workbook's layout."),
+    ("M1", "audits_human/human_annotators_A_vs_B.csv", "Section 6.8", "Row-by-row comparison of the two annotators (label, agreement, notes)."),
+    ("M1", "tables/human_audit_validation_summary.csv", "Section 6.8", "Agreement counts and Cohen's kappa: A vs B, each annotator vs the LLM judge."),
+    ("M1", "tables/human_audit_validation_recomputed.csv", "Section 6.8", "The same counts and kappas recomputed by ipm_human_audit_check.py from released files."),
     ("M2", "tables/m2_operating_points_e4_questions.*", "Table 14 (Section 6.7); new supplement table", "Calls and accuracy of each operating point on the 1,500 E4 questions."),
     ("M2", "tables/m2_cap_matched_agents_vs_baselines.*", "Sections 6.5 and 6.7; Table 14", "Agents minus IRCoT / prompted agent at the same hard cap."),
     ("M2", "tables/m2_call_matched_agents_vs_baselines.*", "Sections 6.1 and 6.5", "Agents against baselines at matched mean calls (concave envelope of operating points)."),
@@ -104,13 +108,13 @@ MAP = [
 lines = ["# IP&M CPU revision bundle: manifest", "",
          "All files are produced by `revision_scripts/ipm_cpu_revision.sh` from the released per-question runs (no GPU, no model call). ",
          "Accuracy is cover match unless a file says otherwise; intervals are 95%. Section and table numbers refer to "
-         "`SEARCHCAL_manuscript_IPM.docx` as in the repository (Tables 1-17).", "",
+         "`manuscript/SEARCHCAL_manuscript_IPM_v4.docx` as in the repository.", "",
          "| Comment | File (under revision_outputs/) | Updates | Content |", "|---|---|---|---|"]
 for c, f, where, what in MAP:
     lines.append(f"| {c} | `{f}` | {where} | {what} |")
 lines += ["", "## Read before using", "",
-          "* `audit_key_private.csv` holds the LLM-judge labels. Keep it away from annotators until the human labels are in. "
-          "The same labels are public in `revision_outputs/audits_judged/` of the repository, so annotators must be asked not to open it.",
+          "* `audit_key_private.csv` holds the LLM-judge labels; the human annotation is complete and the same labels are public in "
+          "`revision_outputs/audits_judged/`. `ipm_human_audit_check.py` recomputes the agreement table from released files.",
           "* K/A/U labels are cover-match labels from 8 closed-book samples whose texts were not saved. They are not rescored under "
           "stricter metrics, and the self-consistency signal shares all 8 samples with them; the disjoint re-evaluation needs new samples (GPU).",
           f"* The full-pipeline bootstrap of Table 9 used B = {m78['pipeline_B']} resamples (refit inside each); "

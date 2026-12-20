@@ -10339,21 +10339,10 @@
    "n_failed": 0
   },
   "docx_table_numbers": {
-   "docx": "SEARCHCAL_manuscript_IPM.docx",
+   "docx": "SEARCHCAL_manuscript_IPM_v4.docx",
    "checked": 492,
-   "ok": 473,
-   "not_ok_points": [
-    {
-     "table": "Table 11",
-     "row": "R1-Searcher",
-     "column": "Point",
-     "printed": 0.104,
-     "expected": 0.12521,
-     "expected_rounded": 0.125,
-     "status": "MISMATCH",
-     "kind": "point"
-    }
-   ],
+   "ok": 474,
+   "not_ok_points": [],
    "not_ok_interval_ends": 18
   },
   "reference_audit": {

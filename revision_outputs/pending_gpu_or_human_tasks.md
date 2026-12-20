@@ -10,11 +10,11 @@ per-question run files. The GPU tasks G1, G3, G4, G5 and G6 were **run by the au
 agree within rounding, the other two being G4 bootstrap interval ends that differ by 0.01
 (`revision_outputs/gpu_v6_check/recomputed_vs_imported.csv`). GPU-hours were not recorded.
 
-**Correctness audit (done in v5, LLM judge only).** The 180 harmful-flip, 200 match-disagreement and 60
-gold-removed rows were labelled by **one LLM judge: Claude Opus 5.5**, the AI assistant that also drafted the
-revision analyses. **Zero human annotators.** No agreement statistic exists. Labels:
-`revision_outputs/audits_judged/*_llm_judge.csv` (rubric in `revision_scripts/audit_labels_llm_judge.py`).
-These are LLM-judge labels, not human judgements; the blank human templates remain in `revision_outputs/audits/`.
+**Correctness audit (LLM judge, then two blind human annotators; 20 December 2026).** The 180 harmful-flip, 200
+match-disagreement and 60 gold-removed rows were labelled first by one LLM judge, Claude Opus 5.5
+(`revision_outputs/audits_judged/`), and then by two human annotators in copies of the blind workbook
+(`revision_outputs/audits_human/`). Between the annotators: kappa 0.914 (S1), 0.960 (S2), 1.000 (S3); each
+annotator with the judge: 0.73-0.75 (S1) and 0.83-0.84 (S2). Recomputed by `revision_scripts/ipm_human_audit_check.py`.
 
 ## GPU tasks — bundle `gpu_bundle/` (README, `run_all.sh`, Colab notebook)
 
@@ -33,8 +33,8 @@ These are LLM-judge labels, not human judgements; the blank human templates rema
 
 | ID | Task | Review item | Where |
 |---|---|---|---|
-| H1–H3 | Human validation of the 440 LLM-judge audit labels (at least a second, human annotator on a subsample, with agreement) | Major 1 | `revision_outputs/audits/` (blank templates), `audits_judged/` (LLM labels) |
-| H3b | Gold-removed passage check: does a paraphrase or duplicate of the gold survive in the retrieved passages? Needs Wikipedia-2018 passage text | Major 2 | `audits/audit_e5_gold_removed_sample.csv` |
+| H1–H3 | Human validation of the 440 LLM-judge audit labels | Major 1 | **Done** (two annotators, all 440 rows): `revision_outputs/audits_human/` |
+| H3b | Gold-removed passage check: does a paraphrase or duplicate of the gold survive in the retrieved passages? | Major 2 | **Done** (S3 of the human audit: 7 of 60 YES, both annotators) |
 | H4 | Human review of the 1,785 records excluded by the automation tool alone, or of a stratified sample of them (the author retained 11 of 98 checked) | PRISMA | `survey/data/screen/derived/screening_status.csv` (status `excluded_by_automation_no_human_review`) |
 | H5 | Full-text assessment of the 519 new candidates retained at title and abstract (amendments A5, A10) | PRISMA | `survey/data/screen/derived/screening_status.csv` |
 | H5b | A second human screener on the blind sample, for inter-human agreement | PRISMA | `survey/data/screen/blind_sample_v2.csv` |

@@ -467,7 +467,7 @@ Table 11,ASearcher,Question CI high,0.245,0.24053,0.241,MISMATCH,ci
 Table 11,HiPRAG,Point,0.107,0.10685,0.107,ok,point
 Table 11,HiPRAG,Question CI low,0.058,0.05279,0.053,MISMATCH,ci
 Table 11,HiPRAG,Question CI high,0.164,0.16049,0.16,MISMATCH,ci
-Table 11,R1-Searcher,Point,0.104,0.12521,0.125,MISMATCH,point
+Table 11,R1-Searcher,Point,0.125,0.12521,0.125,ok,point
 Table 11,R1-Searcher,Question CI low,0.061,0.07204,0.072,MISMATCH,ci
 Table 11,R1-Searcher,Question CI high,0.154,0.18773,0.188,MISMATCH,ci
 Table 11,ReSearch,Point,0.156,0.15584,0.156,ok,point

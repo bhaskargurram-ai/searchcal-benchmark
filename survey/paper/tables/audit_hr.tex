@@ -1,7 +1,7 @@
 \begin{table}[t]
 \centering
 \small
-\caption{LLM-judge audit of harmful flips: questions labelled \Known{} whose greedy closed-book answer cover-matches but whose answer after searching does not (stratified sample, $n=180$). Judge: one LLM (Claude Opus 5.5); no human annotator. T: true harm (closed-book correct, searched answer wrong); S: searched answer also correct (alias, format or synonym the string match missed); C: closed-book answer not actually correct; G: gold or question problem; U: unsure. True harm $=$ T$/n$ with Wilson interval; lenient $=$ (T+U+G)$/n$.}
+\caption{LLM-judge audit of harmful flips: questions labelled \Known{} whose greedy closed-book answer cover-matches but whose answer after searching does not (stratified sample, $n=180$). Judge: one LLM (Claude Opus 5.5); two blind human annotators agree with each other at $\kappa = 0.914$ and with the judge at $\kappa = 0.73$--$0.75$ (\S\ref{sec:audit}). T: true harm (closed-book correct, searched answer wrong); S: searched answer also correct (alias, format or synonym the string match missed); C: closed-book answer not actually correct; G: gold or question problem; U: unsure. True harm $=$ T$/n$ with Wilson interval; lenient $=$ (T+U+G)$/n$.}
 \label{tab:audit-hr}
 \begin{tabular}{lrrrrrrrr}
 \toprule

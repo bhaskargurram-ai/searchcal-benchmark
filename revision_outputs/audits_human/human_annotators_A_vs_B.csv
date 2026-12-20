@@ -1,0 +1,701 @@
+audit_id,column,annotator_A,annotator_B,agree,note_A,note_B
+HR001,label_class,T,T,True,Travis Tritt (with Marty Stuart) correct; Gary Allan wrong,Song is by Travis Tritt and Marty Stuart; Gary Allan is wrong.
+HR002,label_class,T,T,True,Search output just restates the question; no answer,"Search output is a restated question, not an answer; closed-book North Sea correct."
+HR003,label_class,T,T,True,Thomas Carr (1907) born before V. Madhusudhan Rao (1923); search picked wrong film,Thomas Carr (1907) born before V. Madhusudhan Rao (1923); search picked wrong film.
+HR004,label_class,T,T,True,"Orduña died 1974, Ravi Chopra 2014; search picked wrong film","Juan de Orduña died 1974, earlier than Mazdoor's director; search wrong."
+HR005,label_class,T,T,True,Mean Girls 2004 precedes 2008 remake; search wrong,Mean Girls 2004 precedes April Fool's Day remake 2008; search wrong.
+HR006,label_class,T,T,True,BDA = British Dental Association; search answer wrong,BDA is British Dental Association; search answer wrong.
+HR007,label_class,C,C,True,"Closed-book names the journal, not the publisher (ACM) asked for; substring hit only","Closed-book names the journal (Communications of the ACM), not the publisher; search also wrong."
+HR008,label_class,T,T,True,Closed-book lists the five spices; search just repeats the dish name,Closed-book lists the five spices correctly; search just repeats the powder name.
+HR009,label_class,T,T,True,Bryan brothers attended Stanford; search wrong,Bryan brothers attended Stanford; Florida is wrong.
+HR010,label_class,C,T,False,"Neptune is an ice giant; closed-book says gas giant, matched only on 'giant'",Closed-book gas giant acceptable for gold giant (loosely; ice giant is precise); search irrelevant.
+HR011,label_class,G,G,True,Gold 'psilocin' is wrong for the question; psilocybin is what converts to psilocin,"Gold wrong: psilocybin is what converts to psilocin, so search answer is actually right."
+HR012,label_class,T,T,True,Ramati (b.1921) older than Del Shores (b.1957); search wrong,Alexander Ramati (1921) older than Del Shores (1957); search wrong.
+HR013,label_class,S,S,True,'Marshal' is truncated form of Marshal of France (Pétain); essentially same answer,Marshal is a truncated form of Marshal of France (Pétain); same answer.
+HR014,label_class,S,S,True,"Super Bowl LII played February 4, 2018 (2017 season); search date correct","Super Bowl LII was played February 4, 2018 (2017 season); search date correct."
+HR015,label_class,T,T,True,Question asks the city (Adelaide); search gave a suburb,"Question asks the city (Adelaide); search gave a suburb, Parkside."
+HR016,label_class,T,T,True,ACM correct; Future Network USA wrong,ACM correct; Future Network USA wrong.
+HR017,label_class,T,T,True,Posada/Yankees correct; Cleveland Indians wrong,Jorge Posada (Yankees) hit first homer at new Yankee Stadium; Cleveland Indians wrong.
+HR018,label_class,T,T,True,Omdurman is intended answer (though fought 1898); Abu Hamed did not bring control of Sudan,Omdurman is intended (actually 1898); Abu Hamed did not bring control of Sudan.
+HR019,label_class,S,S,True,Super Bowl LII was played in 2018 (2017 season); 2018 also correct,Game was played in 2018 (2017 season); 2018 is a valid date reading.
+HR020,label_class,T,T,True,Son Seung-joon obviously born later; search wrong,Son Seung-joon (1982) born far later than de Vere (1362); search wrong.
+HR021,label_class,T,T,True,"Search returned a director name, not the film",Search names the director Éric Lartigau instead of the film asked for.
+HR022,label_class,S,S,True,"December 14, 1972 is the same date as gold; format miss","December 14, 1972 matches gold 14 December 1972; format miss."
+HR023,label_class,S,S,True,Same two countries in reversed order,Same two countries in reversed order.
+HR024,label_class,T,T,True,Search abstained; closed-book Uganda correct,Search abstained; Uganda correct.
+HR025,label_class,T,T,True,Aki Hata born in Tokyo; Shizuoka wrong,Wikipedia and other profiles give Tokyo as birthplace; Shizuoka is wrong.
+HR026,label_class,T,T,True,Mississippi River boundary came from Treaty of Paris 1783; search wrong,Minneapolis/Mississippi River → Treaty of Paris 1783; Guadalupe Hidalgo wrong.
+HR027,label_class,T,T,True,John Everett Millais correct; Edward Everett wrong,John Everett Millais; Edward Everett is not the artist.
+HR028,label_class,S,S,True,'Gametes' is correct (sperm/ova); closed-book even adds wrong red blood cells,"Gametes equals sperm/egg cells, so search correct; closed-book wrongly adds red blood cells."
+HR029,label_class,T,T,True,"Search returned an unrelated person, not a college",Andrew Lapthorne is not a college; Stanford correct.
+HR030,label_class,T,T,True,"Fernán Gómez died 2007, Clavell 1994; search picked wrong film","Fernán Gómez died 2007, after James Clavell (1994); search wrong."
+HR031,label_class,T,T,True,Father of fractal geometry; 'the Mandelbrot set' is not the field asked for,Mandelbrot is father of fractal geometry; 'the Mandelbrot set' is not the expected answer.
+HR032,label_class,T,T,True,Copper correct; aluminium wrong,Red gold is gold-copper alloy; aluminium wrong.
+HR033,label_class,C,C,True,Closed-book is a non-answer that merely repeats the question's film titles,Closed-book is a non-answer restating the question; search also wrong.
+HR034,label_class,G,G,True,"'Biggest' ambiguous: Denver is largest by area, Atlanta busiest; question underspecified","Biggest is ambiguous: Denver is largest by area, Atlanta busiest; both defensible."
+HR035,label_class,S,S,True,'à vos souhaits' is a gold phrase; closed-book even adds wrong 'Bénédiction',à vos souhaits is a gold answer variant (à tes / vos souhaits); string match missed it.
+HR036,label_class,S,C,False,"Both answers say China, acceptable for dynastic capital; closed-book matched only via 'han' in Chang'an",Closed-book 'China' matched only via 'han' inside Chang'an; gold wants dynasties; search gives same answer.
+HR037,label_class,T,T,True,Ardolino (b.1943) younger than Bernhardt (b.1899); search wrong,Emile Ardolino (1943) younger than Curtis Bernhardt (1899); search wrong.
+HR038,label_class,T,T,True,Johnson & Johnson correct; Van Horn wrong,Johnson & Johnson founded 1886 and owned K-Y; Van Horn wrong.
+HR039,label_class,T,T,True,Ben Holmes (1890) born after Fitzmaurice (1885); search wrong,Ben Holmes (1890) born after George Fitzmaurice (1885); search wrong.
+HR040,label_class,T,T,True,Deer (Arkansas) is in USA; New Zealand wrong,"PopQA entity is Deer, Arkansas (USA); New Zealand wrong."
+HR041,label_class,T,T,True,Mrinal Sen and Shaji Kailas both Indian; search 'No' wrong,Mrinal Sen and Shaji Kailas are both Indian; search 'No' wrong.
+HR042,label_class,T,T,True,Alexander died 323 BC; search refused,Alexander the Great died 323 BC; search refused.
+HR043,label_class,T,T,True,Good Will Hunting correct; A Beautiful Mind wrong,Good Will Hunting; A Beautiful Mind is wrong.
+HR044,label_class,T,T,True,Samuel anointed David; Nathan wrong,Samuel anointed David; Nathan wrong.
+HR045,label_class,T,T,True,"Trenton-Mercer has more aircraft operations; search output is a sub-question, not an answer","Search returned a sub-question, not an answer; closed-book matches gold."
+HR046,label_class,T,T,True,Marock (2005) earlier than Antaratama (2008); search wrong,Marock (2005) precedes Antaratama (2008); search picked the wrong film.
+HR047,label_class,T,T,True,When the Legends Die (1972) later than Carib Gold (1956),When the Legends Die (1972) is later than Carib Gold (1956).
+HR048,label_class,T,T,True,"Closed-book identifies Thatcher; search gives an election, not a person","Thatcher's speech; search gave the election, not a person."
+HR049,label_class,T,T,True,Mona = Anglesey; Isle of Man wrong,Mona is the standard Roman name for Anglesey (Man = Monapia; only Caesar's usage disputed).
+HR050,label_class,T,S,False,Question wants the unit name (terabyte); '1000 gigabytes' only restates the quantity,1000 gigabytes is exactly a terabyte; correct equivalent though not the unit name.
+HR051,label_class,T,T,True,"Search echoes question phrase, not Dreamcast",Search just echoes '128-bit game console'; Dreamcast correct.
+HR052,label_class,S,S,True,Adrenaline/noradrenaline are synonyms for epinephrine/norepinephrine; alias miss,Adrenaline and noradrenaline are synonyms of epinephrine and norepinephrine; same as closed-book.
+HR053,label_class,T,T,True,'at' alone is not the name asked (at sign/commercial at),'at' alone is not the symbol's name (at sign / commercial at).
+HR054,label_class,S,S,True,"'magazines' affirms both are magazines, i.e. yes; format mismatch only","'magazines' affirms both are magazines; correct in substance, not yes/no format."
+HR055,label_class,T,T,True,Perrault wrote the original; Grimm later,Perrault wrote the original; Brothers Grimm later version.
+HR056,label_class,T,T,True,Both handle passenger service per gold; search 'no' wrong,Both airports have civilian passenger service; search 'no' wrong.
+HR057,label_class,T,T,True,"Fernán Gómez died 2007, Clavell 1994; search picked wrong film","Fernán Gómez died 2007, after Clavell (1994); search wrong."
+HR058,label_class,T,T,True,Frank Pierson correct; search abstained,Frank Pierson correct; search abstained.
+HR059,label_class,T,T,True,Network of museums; search gave the foundation name,Question asks what kind of network (museums); search names the foundation.
+HR060,label_class,T,T,True,Guido Lauri lived far longer (1922-2019 vs 1894-1940),Guido Lauri lived to 96; Van Severen died at 45.
+HR061,label_class,T,T,True,Both magazines are US-based; search 'No' wrong,Both magazines are American; search 'No' wrong.
+HR062,label_class,T,T,True,Closed-book lists actual Apes films; search lists unrelated titles,Closed-book lists actual Apes films; search lists planets/unrelated titles.
+HR063,label_class,T,T,True,2011 autumn conference was in Birmingham; Liverpool was 2010,2011 autumn conference was in Birmingham; Liverpool was 2010.
+HR064,label_class,S,S,True,'Seattle' matches the headquarters gold alias (minus 'Washington'); partial but accepted form,"Seattle is the correct HQ and matches gold 'Seattle, Washington'; partial but right."
+HR065,label_class,T,T,True,Underwood (b.1809) older; search named a different person,Search named a different person (John Thomas Underwood).
+HR066,label_class,T,T,True,ACM correct; search answer wrong,ACM correct; Boston University College of Communication wrong.
+HR067,label_class,T,T,True,Lederman died 1972 before Gering 1977; search picked wrong film,"D. Ross Lederman died 1972, before Marion Gering (1977); search wrong."
+HR068,label_class,T,T,True,Millais correct; Edward Everett wrong,John Everett Millais; Edward Everett wrong.
+HR069,label_class,T,T,True,Apariencias (2000) earlier than Caught in the Crossfire (2010),Apariencias (2000) precedes Caught in the Crossfire (2010).
+HR070,label_class,T,T,True,La Cava (b.1892) older than Antonioni (b.1912); search wrong,Gregory La Cava (1892) older than Antonioni (1912); search wrong.
+HR071,label_class,T,T,True,Asks country (Switzerland); search gave a canton,Question asks country (Switzerland); search gave the canton Grisons.
+HR072,label_class,T,T,True,"Both are dogs; Saluki is a breed, wrong","Both are dog breeds; Saluki is a specific breed, wrong."
+HR073,label_class,S,S,True,"Salzburg is the musical's setting, a more specific correct geographical area within Austria","Salzburg is the Austrian setting of The Sound of Music; a valid, more specific geographical area."
+HR074,label_class,T,T,True,Lannion correct; search wrong town,Capital of the arrondissement is Lannion; search wrong.
+HR075,label_class,T,T,True,Secret of Mountain Lake is earlier; search picked other (garbled) title,Search answered a different film (Upstairs and Down); closed-book correct.
+HR076,label_class,T,T,True,Ramati (b.1921) older than Del Shores; search wrong,Ramati (1921) older than Del Shores (1957); search wrong.
+HR077,label_class,T,T,True,Backgammon correct; search abstained,Backgammon correct; search abstained.
+HR078,label_class,T,T,True,Statue of Freedom tops the Capitol; 'the dome' not the expected answer,Statue of Freedom tops the Capitol dome; 'the dome' is not the answer.
+HR079,label_class,T,T,True,Asks whose speech (Thatcher); search gave the party,"Thatcher; search gave the party, not the person."
+HR080,label_class,T,T,True,Gold yes; search 'No' contradicts,Closed-book matches gold yes; search says No.
+HR081,label_class,T,T,True,US DST began March 1918; 1916 is Germany's date,"US DST began 1918; April 30, 1916 is Germany's start date."
+HR082,label_class,T,G,False,"Marathon is intended answer; 10,000 m clearly wrong (gold itself debatable vs 50 km walk)","Gold marathon is factually not the longest Olympic event (50 km walk, cycling road race); search also wrong."
+HR083,label_class,T,T,True,Gold yes; search 'No' contradicts,Closed-book matches gold yes; search says No.
+HR084,label_class,S,S,True,'Filmmaker' is a correct occupation for Mike Flanagan (writer-director); alias miss,Filmmaker is an accurate occupation for Mike Flanagan (writer-director); paraphrase outside the alias list.
+HR085,label_class,S,S,True,'Energy dissipated to heat' is a paraphrase of energy loss,Energy dissipated to heat is the same as energy loss.
+HR086,label_class,T,T,True,Lannion correct; Brest wrong,Lannion is correct; Brest wrong.
+HR087,label_class,G,G,True,Avicenna's denomination is disputed (Sunni Hanafi vs Shia claims); question has contested answer,Avicenna's denomination is disputed (Sunni Hanafi vs Shia/Ismaili claims); both answers have scholarly support.
+HR088,label_class,T,T,True,"Jayapura is capital of Papua province, not of Indonesia","Jayapura is capital of Papua province, not of Indonesia."
+HR089,label_class,T,T,True,Diving Bell and the Butterfly correct; Blindness wrong,The Diving Bell and the Butterfly; Blindness wrong.
+HR090,label_class,T,T,True,Lannion correct; Saint-Brieuc wrong,Lannion is correct; Saint-Brieuc wrong.
+HR091,label_class,S,S,True,'Best climber' is what King of the Mountains means; correct paraphrase,Best climber is exactly the King of the Mountains; paraphrase missed by string match.
+HR092,label_class,T,T,True,Paper targets adults; Jack and Jill is a children's magazine,Paper is the adult-oriented magazine; Jack and Jill is for children.
+HR093,label_class,T,T,True,Closed-book names President and senior officials; search answer too vague to name anyone,Search answer is vague and names none of the specific officials; closed-book names the President etc.
+HR094,label_class,C,C,True,"Father was Samuel Frederick Gray; closed-book says Robert Gray, matched only on surname","Father was Samuel Frederick Gray; closed-book 'Robert Gray' wrong, matched only on surname."
+HR095,label_class,T,T,True,Mona = Anglesey; Isle of Man wrong,Mona is the standard Roman name for Anglesey; Isle of Man not accepted.
+HR096,label_class,S,S,True,'American filmmaker' is a correct occupation for Mike Flanagan; alias miss,American filmmaker is an accurate occupation description for Mike Flanagan; paraphrase.
+HR097,label_class,T,T,True,ACM correct; search answer wrong,ACM correct; Future Network USA wrong.
+HR098,label_class,T,T,True,Both are documentaries; courtroom drama wrong,Both are documentaries; courtroom drama wrong.
+HR099,label_class,T,T,True,"Search gave a year, not the person","Search gave a year, not the person asked for."
+HR100,label_class,G,G,True,Time-dependent question; Drake was also Spotify's most-streamed artist in that era,"Time-dependent question; Drake was Spotify's most-streamed artist around 2018, so gold is era-specific."
+HR101,label_class,T,T,True,Norberto Bravo (b.1970) younger than Steiner (b.1961),Norberto Bravo (1970) younger than Achim Steiner (1961); search wrong.
+HR102,label_class,T,T,True,Uganda correct; DR Congo wrong,Diocese is in Uganda; DR Congo wrong.
+HR103,label_class,T,T,True,Romania correct; search wrong countries,Dragomirna River is in Romania; search wrong.
+HR104,label_class,S,S,True,"'Manhattan' affirms both are in Manhattan, i.e. yes; format mismatch only","'Manhattan' affirms both are in Manhattan; correct in substance, not yes/no format."
+HR105,label_class,S,S,True,Novel was written 1796-1812 and published 1813; search answer correct for 'written',Novel was written 1796–1812 and published 1813; search answers 'written' literally and correctly.
+HR106,label_class,S,S,True,'4' equals 'four'; numeral format miss,'4' equals four; numeral form missed by string match.
+HR107,label_class,S,S,True,'Tennessee' is the adopted name (Tennessee Williams) truncated; essentially correct,'Tennessee' is the adopted name he became known by; truncated form of Tennessee Williams.
+HR108,label_class,T,T,True,Jawbreaker (1999) before Havenhurst (2016),Jawbreaker (1999) precedes Havenhurst (2016); search wrong.
+HR109,label_class,T,T,True,"Search names Linchuan, implying the opposite of gold yes","Search names Linchuan District, i.e. the opposite of gold yes."
+HR110,label_class,T,T,True,Closed-book matches gold; search declined (entity 'Parks' is ambiguous),Places named Parks are in the US; search abstained (question is vague but answerable).
+HR111,label_class,T,T,True,Thomas Carr born before Madhusudhan Rao; search picked wrong film,Thomas Carr (1907) born before V. Madhusudhan Rao (1923); search wrong.
+HR112,label_class,S,S,True,Same two countries in reversed order,Same two countries in reversed order.
+HR113,label_class,T,T,True,Yonge Street's southern end is Toronto; Barrie wrong,Yonge Street's southern end is in Toronto; Barrie is at the northern stretch.
+HR114,label_class,S,S,True,'Liliputians' is a misspelling of the correct Lilliputians,'Liliputians' is a misspelling of Lilliputians; same answer.
+HR115,label_class,T,T,True,Last guillotining 1977; 1981 is abolition year,Last guillotine execution was 1977; 1981 is abolition of death penalty.
+HR116,label_class,S,S,True,'Persian' is correct and a gold-equivalent language name,Persian is the same language as Farsi; valid alias.
+HR117,label_class,T,T,True,Search output is a junk URL,Search output is a junk URL; Cubism correct.
+HR118,label_class,S,S,True,Search says it has a fixed roof; hyphen/sentence format miss,Search says it has a fixed roof; hyphen/sentence format missed by string match.
+HR119,label_class,T,T,True,Manchester United correct; Leicester Tigers wrong,Old Trafford club is Manchester United; Leicester Tigers is a rugby club.
+HR120,label_class,T,T,True,Gold Brothers Quay; search picked the other,Closed-book matches gold Brothers Quay; search says Jake Kasdan.
+HR121,label_class,T,T,True,Gold entity Holly is in the US; UK wrong (entity name ambiguous),PopQA Holly is a US place; United Kingdom wrong.
+HR122,label_class,T,T,True,Song released 1939; 1988 wrong,Song debuted in 1939 (Wizard of Oz); 1988 is a later cover recording.
+HR123,label_class,G,G,True,Avicenna's denomination is disputed (Sunni Hanafi vs Shia claims); question has contested answer,Avicenna's denomination is disputed (Sunni Hanafi vs Shia claims); both answers have support.
+HR124,label_class,T,T,True,"Missing country is Laos; Myanmar is Burma, already listed","Missing country is Laos; Myanmar is Burma, already listed."
+HR125,label_class,T,T,True,"Search just repeats the given names, not Millais","Search only repeats the forenames 'John Everett', not Millais."
+HR126,label_class,T,T,True,Gold La Desconocida; search picked the other film,Closed-book matches gold (La Desconocida's director born earlier); search picked the other.
+HR127,label_class,T,T,True,Talal Derki (b.1977) born after Jamie Babbit (b.1970),Talal Derki (1977) born after Jamie Babbit (1970); search wrong.
+HR128,label_class,T,S,False,Tourniquet is the device asked; hemostat is a surgical clamp,A hemostat is also a device that compresses an artery to control bleeding; defensible alternative answer.
+HR129,label_class,G,G,True,"'Biggest' ambiguous: Denver largest by area, Atlanta busiest; question underspecified",Biggest is ambiguous: Denver is the largest US airport by area; Atlanta the busiest.
+HR130,label_class,T,T,True,Alice Malsenior Walker correct; search named an unrelated person,Alice Malsenior Walker has the longer middle name; search named her ex-husband.
+HR131,label_class,T,T,True,A Gun in Each Hand (2012) precedes Direction Lourdes (2017); search wrong,A Gun in Each Hand (2012) precedes Direction Lourdes (2017); search wrong.
+HR132,label_class,T,T,True,Song released 1939; 1937 wrong,Song came out 1939; 1937 wrong.
+HR133,label_class,T,T,True,Closed-book lists the series in order; search gives only the first film,Closed-book lists all five films in order; search gives only the first.
+HR134,label_class,T,T,True,Besix (1909) predates Circus Herman Renz (1911),"Besix founded 1909, Circus Herman Renz 1911; search wrong."
+HR135,label_class,T,T,True,Both documentaries; 'different' wrong,Both are documentaries; 'different' is wrong.
+HR136,label_class,T,T,True,ACM correct; search abstained,ACM correct; search abstained.
+HR137,label_class,S,S,True,RAF is Britain's air force; names the British victor more specifically,The RAF is the British force that won; equivalent to Britain/British.
+HR138,label_class,T,T,True,Manchester United correct; search abstained,Manchester United correct; search abstained.
+HR139,label_class,T,T,True,Paradiddle is a drum rudiment; 'Riddle drum' is not the answer,'Riddle drum' is not a real instrument; plain drums is the answer.
+HR140,label_class,T,T,True,Both are board games; search 'No' wrong,Both are board games; search 'No' wrong.
+HR141,label_class,T,T,True,Perrault wrote the original tale; Egbert of Liège only a precursor poem,Perrault wrote the original published tale; Egbert of Liège is only a distant precursor.
+HR142,label_class,S,S,True,'Reality game show' is a reality-TV genre; alias/format miss,Reality game show is reality television; alias with citation clutter.
+HR143,label_class,T,T,True,Both British films; search 'No' wrong,Both are British films; search 'No' wrong.
+HR144,label_class,T,T,True,Missing country is Laos; Burma already listed,Missing country is Laos; Burma is already listed.
+HR145,label_class,T,T,True,Search named a different film not among the options,Search named an unrelated film; Condannato a nozze correct per gold.
+HR146,label_class,T,T,True,"She served in House (lower) then Senate; closed-book matches gold, search abstained",She served in the Hawaii House 1990-96 (lower) then Senate; closed-book matches gold; search abstained.
+HR147,label_class,T,T,True,Adelaide correct; search abstained,Adelaide correct; search abstained.
+HR148,label_class,T,T,True,Fission means splitting; 'nuclear fission' just repeats the term,Fission means splitting; search just repeats 'nuclear fission' without meaning.
+HR149,label_class,T,T,True,Mona = Anglesey; Isle of Man wrong,Mona is the standard Roman name for Anglesey; Isle of Man not accepted.
+HR150,label_class,T,T,True,"Search gave a year, not a film","Search gave a year, not a film."
+HR151,label_class,T,T,True,Spielberg film is 2002; 1989 wrong for the intended film,The Spielberg film is 2002; 1989 refers to an obscure unrelated film.
+HR152,label_class,S,S,True,'Mbeki' is the surname of the correct answer Thabo Mbeki,'Mbeki' is the correct surname; short form missed by string match.
+HR153,label_class,G,G,True,"Gold 'yes' is wrong: Makhaleng is in Lesotho, Mdloti in South Africa; search 'No' is right","Gold seems wrong: Makhaleng River is in Lesotho, Mdloti in South Africa, so 'No' is right."
+HR154,label_class,S,S,True,'8' equals 'eight'; numeral format miss,'8' equals eight; numeral form.
+HR155,label_class,T,T,True,Heavenly album (1994) earlier than Alphagene (1997),The Decline and Fall of Heavenly (1994) precedes Alphagene (1999); search wrong.
+HR156,label_class,T,T,True,"Official capital is King Edward Point; Grytviken is the adjacent settlement, often but loosely cited",Wikipedia/official capital is King Edward Point; Grytviken is the nearby old whaling station (often confused).
+HR157,label_class,T,T,True,Gold accepts Nanjing/Southern Capital; search 'Northern Capital' is wrong,"City is Nanjing (Southern Capital), a gold alias; 'Northern Capital' is Beijing, wrong."
+HR158,label_class,T,T,True,Asks the new English word (selfie); 'self-portrait' is not it,The new English word is selfie; 'self-portrait' is not it.
+HR159,label_class,T,T,True,Asks the unit name (terabyte); search just writes out the number,Search only expands the number; does not name the unit (terabyte).
+HR160,label_class,T,T,True,Dreamcast correct; Sega Saturn wrong,Dreamcast is the 128-bit console; Saturn is 32-bit.
+HR161,label_class,T,T,True,Gold Condannato a nozze; search picked the other film,Giuseppe Piccioni (1953) born before Hardi Volmer (1957); search wrong.
+HR162,label_class,T,T,True,Asks distinction (Marshal of France); search gave his political role,Distinction is Marshal of France; 'leader of the Vichy regime' is not what gold asks.
+HR163,label_class,T,T,True,Bach correct; search abstained,J. S. Bach (BWV number); search abstained.
+HR164,label_class,T,T,True,Besix (1909) predates Circus Herman Renz (1911),Besix 1909 precedes Circus Herman Renz 1911; search wrong.
+HR165,label_class,G,G,True,"'Last year' is time-relative; Notre Dame won 2018, South Carolina 2017","'Last year' is time-dependent; Notre Dame won 2018, South Carolina 2017 — depends on ask date."
+HR166,label_class,T,T,True,Ice hockey venue; football wrong,Eisstadion am Pulverturm is an ice hockey arena; football wrong.
+HR167,label_class,T,T,True,Timár (b.1950) younger than Lekh Tandon (b.1929); search wrong,Péter Tímár (1950) younger than Lekh Tandon (1929); search wrong.
+HR168,label_class,T,T,True,"Search gave a person, not a film","Search named a person (Arthur Hopkins), not the film; closed-book correct."
+HR169,label_class,T,S,False,Tourniquet is the device asked; hemostat is a surgical clamp,A hemostat is also a device that compresses an artery to control bleeding; defensible alternative answer.
+HR170,label_class,T,T,True,Mato Castelhano is in Brazil; Portugal wrong,Mato Castelhano is a municipality in Brazil; Portugal wrong.
+HR171,label_class,T,T,True,Yes/no question; 'Indian' is neither and is wrong,Sam Wood (American) vs Dawn's director differ; 'Indian' is not a yes/no answer and wrong.
+HR172,label_class,T,T,True,Besix (1909) predates Circus Herman Renz (1911),Besix 1909 precedes Circus Herman Renz 1911; search wrong.
+HR173,label_class,T,T,True,Gold Brothers Quay; search picked the other,Closed-book matches gold Brothers Quay; search says Jake Kasdan.
+HR174,label_class,T,T,True,Mona = Anglesey; Isle of Man wrong,Mona is the standard Roman name for Anglesey; Isle of Man not accepted.
+HR175,label_class,T,T,True,Roy William Neill (1887) born before J. Lee Thompson (1914),Roy William Neill (1887) born before J. Lee Thompson (1914); search wrong.
+HR176,label_class,C,C,True,Closed-book 'Hinduism' is wrong (answer India); matched only on substring 'in',Closed-book 'Hinduism' is wrong (gold: India); matched only via alias 'in' substring. Search also wrong.
+HR177,label_class,T,T,True,Directors German vs American; search 'yes' wrong,Harry Piel (German) vs John Ford (American); search 'yes' wrong.
+HR178,label_class,T,T,True,Death Wish series correct; 'Oliver Reed films' wrong,Winner is famous for the Death Wish series; 'Oliver Reed films' is not a series.
+HR179,label_class,T,T,True,"George Amy died 1986, before Robert Ellis Miller (2017)","George Amy died 1986, long before Robert Ellis Miller (2017); search wrong."
+HR180,label_class,T,T,True,Dreamcast correct; Sega Saturn wrong,Dreamcast is the 128-bit console; Saturn is 32-bit.
+MD001,correct,YES,YES,True,Composer is among listed occupations; extra items are also true,Lists composer among his occupations; extra items broke exact match.
+MD002,correct,YES,YES,True,'physics' is correct; gold alias is truncated 'physic','physics' is the proper form of gold's truncated 'physic'.
+MD003,correct,YES,YES,True,Yes plus restating sentence,Yes in a full sentence.
+MD004,correct,NO,NO,True,"Released September 1979; 'January' is a wrong month, only year matches","Year right but month wrong: released September 1979, not January."
+MD005,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD006,correct,YES,YES,True,Ado is a Benue LGA and an exact gold alias (dataset accepts single items for this list question),"Ado is one Benue LGA and a gold alias (only one of the list, but matches gold)."
+MD007,correct,NO,NO,True,Never gives burial place (California); 'CA' matched inside other words,Rambling answer never gives California; 'CA' matched inside other words.
+MD008,correct,NO,NO,True,'Hindu' is not the meaning (India); matched on 'in' substring,"'Hindu' is the word, not its meaning (India); matched alias 'in' inside it."
+MD009,correct,NO,NO,True,"Answer names Republic of China/Taiwan, not PRC; 'China' substring only","Says Republic of China (Taiwan), already named; gold is PRC/mainland China."
+MD010,correct,YES,YES,True,Correct name inside a full sentence,Correct name in a full sentence.
+MD011,correct,YES,YES,True,Manchester United F.C. is the club's full name variant,Manchester United F.C is the club's fuller name.
+MD012,correct,NO,YES,False,"First wife was Margaret Kempson, not Margaret Thatcher; first-name substring only","First wife was Margaret Doris Kempson, 'formerly Thatcher'; name right, surname added (ambiguous with the PM)."
+MD013,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD014,correct,YES,YES,True,"Guillermo del Toro given, with extra context about the reboot",Names del Toro; extra detail about the 2019 reboot.
+MD015,correct,YES,YES,True,"Admitted March 2016, treaty signed April 2016; year right, month is the approval date","EAC summit admitted South Sudan 2 March 2016; treaty signed April 2016. Year matches, month by milestone."
+MD016,correct,YES,YES,True,"Mead, in a full sentence",Mead given in a full sentence.
+MD017,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD018,correct,NO,NO,True,"Answer about net worth, unrelated to gold (Windows 95 features)",Gold is ease of use and Plug and Play support; answer talks about net worth.
+MD019,correct,YES,YES,True,Madrid in a full sentence,Madrid in a full sentence.
+MD020,correct,YES,YES,True,Says he was shot; sentence form,Shot and killed = gunshot wound; sentence form.
+MD021,correct,YES,YES,True,1983 correct; adds exact day of first commercial call,1983 correct; adds a specific day (first commercial cellular service).
+MD022,correct,NO,NO,True,Borman born 1928; 1923 is wrong (Schirra),Apollo 8 commander Borman born 1928; 1923 is Schirra (Apollo 7).
+MD023,correct,NO,NO,True,Asks film release (2018); 1999 is the song,Gives 1999 (the song); question is about the 2018 film release.
+MD024,correct,YES,YES,True,"Henry, in verbose sentence",Henry given within a long sentence.
+MD025,correct,NO,NO,True,"Gives city name, not the area in square miles",Names the city Nanjing instead of its area in square miles.
+MD026,correct,YES,YES,True,Thomas Aquinas identified; verbose with extra (dubious) additions,Thomas Aquinas identified; verbose with dubious extra claims.
+MD027,correct,YES,YES,True,Names Nicole and Natalie Albino (Nina Sky origin) in a sentence,Named after Nicole and Natalie Albino (Nina Sky); sentence form.
+MD028,correct,YES,YES,True,Danielle Steel in a full sentence,Danielle Steel in a full sentence.
+MD029,correct,YES,YES,True,45 with unit 'miles' appended,45 with unit 'miles' appended.
+MD030,correct,YES,YES,True,"States 'almost 3,000 stores' within a long explanation","Includes gold 'almost 3,000 stores' in a verbose answer."
+MD031,correct,YES,YES,True,Porter (London Porter) in verbose answer,Porter (London Porter) inside a long sentence.
+MD032,correct,NO,NO,True,Refusal that merely repeats both names,Refusal that merely repeats both names; no answer given.
+MD033,correct,YES,YES,True,"Correct ordered list of films, truncated output",Lists the films in correct order (truncated); verbose.
+MD034,correct,YES,YES,True,"Halogens, in verbose explanation",Halogens in a full sentence.
+MD035,correct,YES,YES,True,"Dark red, in a sentence",Dark red given in a sentence.
+MD036,correct,YES,YES,True,Bryan Cranston in a full sentence,Bryan Cranston in a full sentence.
+MD037,correct,YES,YES,True,"Verdict 'No' matches gold, though the supporting locations look invented",Answers No as gold; verbose explanation (details dubious but verdict right).
+MD038,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD039,correct,YES,YES,True,Pentium in a full sentence with date,Pentium in a full sentence with date.
+MD040,correct,YES,YES,True,Concludes Practical Jokers' director born first (matches gold) but with invented directors,Concludes Practical Jokers' director was born first (matches gold) though reasoning details are invented.
+MD041,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD042,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD043,correct,YES,YES,True,"Exact match and correct (J. C. Bose, 1858)",J. C. Bose born 1858; exact match.
+MD044,correct,YES,YES,True,"Lungs, in verbose explanation",Lungs stated in a long sentence.
+MD045,correct,YES,YES,True,Philippa of Hainault in a sentence,Philippa of Hainault in a full sentence.
+MD046,correct,NO,NO,True,Mentions Matt Williams but denies he is producer and ends on a song's producer,"Mentions Matt Williams only as writer, then names Tucker Martine as producer of a song; wrong."
+MD047,correct,YES,YES,True,'River Bann' is the full name of gold 'Bann',River Bann is the full name of gold 'Bann'.
+MD048,correct,YES,YES,True,Sir Percy FitzPatrick: gold name with title,Sir Percy FitzPatrick: title added to gold name.
+MD049,correct,NO,NO,True,McCain attended National War College; Boston College wrong,McCain attended the National War College; Boston College is wrong.
+MD050,correct,YES,YES,True,King of the Mountain(s) in verbose answer,King of the Mountain in a long explanation.
+MD051,correct,NO,NO,True,Irene made landfall in August 2011; 'September' wrong month,"Hurricane Irene made landfall in August 2011, not September."
+MD052,correct,NO,NO,True,Concludes the wrong album was earlier; gold title appears only in passing,"Concludes No Talking, Just Head was earlier; gold is Product Perfect, only mentioned."
+MD053,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD054,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD055,correct,YES,YES,True,Dáin II Ironfoot is the full name of gold Dáin,Dáin II Ironfoot is the full name of Dáin.
+MD056,correct,YES,YES,True,Gold name plus nickname Lú-Olo,Gold name plus nickname in parentheses.
+MD057,correct,NO,NO,True,Steven Okazaki is American; 'Japanese' wrong,Director Steven Okazaki is American; 'Japanese' wrong.
+MD058,correct,YES,YES,True,Sebastian Seung in a sentence,Sebastian Seung in a full sentence.
+MD059,correct,YES,YES,True,Derek Jarman in a sentence,Derek Jarman in a full sentence.
+MD060,correct,YES,YES,True,Daniel A. Dailey in a sentence (correct for dataset era),Daniel A. Dailey in a full sentence.
+MD061,correct,YES,YES,True,"Flesh, with extra words","Flesh, phrased as 'a pound of Antonio's flesh'."
+MD062,correct,YES,YES,True,Politician listed with an extra occupation,Politician listed with an extra occupation.
+MD063,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD064,correct,NO,NO,True,Gold 6 September 1868; answer 1766 is a wrong year,Father (3rd Baron) died 6 September 1868; 1766 is wrong.
+MD065,correct,YES,YES,True,Panama Canal Authority with article and abbreviation,Panama Canal Authority with article and acronym.
+MD066,correct,NO,NO,True,Refusal; no band member named,Refusal; song is by Taxi Girl (Daniel Darc).
+MD067,correct,YES,YES,True,Butterfly in a sentence,Butterfly in a full sentence.
+MD068,correct,YES,YES,True,Lists all four gold teams,Lists all four gold teams.
+MD069,correct,YES,YES,True,Nobel Prize in Physics is the specific full award name,Nobel Prize in Physics is the specific name of gold 'Nobel Prize'.
+MD070,correct,YES,YES,True,"Lists Lafayette and Jefferson (gold) plus Sieyès, also a drafter",Names Lafayette and Jefferson (gold) plus Sieyès; list form.
+MD071,correct,YES,YES,True,Charles Perrault in a sentence,Charles Perrault in a sentence.
+MD072,correct,YES,YES,True,Selena Gomez named with collaborator Kygo; both perform the song,Selena Gomez with co-artist Kygo; correct.
+MD073,correct,YES,YES,True,"Names Lafayette, Jefferson, Mirabeau in a verbose answer","Names Lafayette, Jefferson and Mirabeau in a long answer."
+MD074,correct,NO,NO,True,Gold 1854; answer 1980 is a wrong date,Gold 1854; answer gives 1980 date.
+MD075,correct,NO,NO,True,Names the province instead of saying where it is located,Names the province (Golestan) instead of where it is located.
+MD076,correct,YES,YES,True,Prince Henry (the Navigator) in a sentence with stray prefix,Prince Henry the Navigator in a sentence with stray prefix.
+MD077,correct,NO,NO,True,"Non-answer; says documents do not state the actress, name appears only in a denial",Says documents do not state the actress; Emilia Clarke only mentioned in a negation.
+MD078,correct,YES,YES,True,"Jamie Murray identified, in a clumsy sentence",Jamie Murray identified; garbled long sentence.
+MD079,correct,YES,YES,True,"Lists the President, Secretaries and NSA in a sentence","Lists President, Secretaries of State and Defense, National Security Advisor."
+MD080,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD081,correct,YES,YES,True,'coaxial cables' = coaxial plus noun,Coaxial with 'cables' appended.
+MD082,correct,YES,YES,True,"Concludes the letter E, with extra wording",Letter E given inside a phrase.
+MD083,correct,YES,YES,True,White Ford Bronco given in a sentence (cover hit came from a spurious 'OJ Simpson' alias),White Ford Bronco in a full sentence.
+MD084,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD085,correct,YES,YES,True,"Verdict 'Yes' matches gold, though the stated reason (same director) is false","Verdict Yes matches gold, though stated reason (same director Konwicki) is false."
+MD086,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD087,correct,YES,YES,True,'Portrait miniature painting' is a more specific phrasing of portrait,Portrait miniature painting is a more specific phrasing of portrait.
+MD088,correct,YES,YES,True,Lists the five spices incl. gold items,Lists the five spices correctly.
+MD089,correct,YES,YES,True,Jacob in a full sentence,Jacob in a full sentence.
+MD090,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD091,correct,YES,YES,True,Says drum kit; verbose (technique description is inaccurate but instrument right),Drum kit stated; verbose (rudiment description inaccurate).
+MD092,correct,YES,YES,True,Mitsumasa Anno in a sentence,Mitsumasa Anno in a full sentence.
+MD093,correct,YES,YES,True,Eucritta melanolimnetes in a sentence,Eucritta melanolimnetes in a long sentence.
+MD094,correct,YES,YES,True,Yes plus restating sentence,Yes in a full sentence.
+MD095,correct,YES,YES,True,Yes plus correct explanation,Yes with explanation.
+MD096,correct,YES,YES,True,'Alice Walker' is the full name of gold 'Walker',Alice Walker is the full name for gold 'Walker'.
+MD097,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD098,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD099,correct,NO,NO,True,"Refusal; no city named, gold string matched only by echoing the question",Refusal; gold string appears only because question text is echoed.
+MD100,correct,YES,YES,True,'Battle of Goose Green' is the engagement's full name,Battle of Goose Green names the engagement at Goose Green.
+MD101,correct,YES,YES,True,'Sandown Park' is the course's full name,Sandown Park is the full racecourse name.
+MD102,correct,NO,NO,True,Truncated non-answer,"Truncated preamble, no answer."
+MD103,correct,NO,NO,True,Wrong region (southeastern United States vs South Central Coast of Vietnam),"Museum is in Da Nang, South Central Coast of Vietnam; answer is about the US."
+MD104,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD105,correct,YES,YES,True,"Football, in verbose answer",Football stated in a long answer.
+MD106,correct,NO,NO,True,Garbled non-answer; never says Slovenia,Garbled non-answer about ISO codes; Ig is in Slovenia.
+MD107,correct,YES,YES,True,"Naples, Florida in a full sentence","Naples, Florida given in a full sentence."
+MD108,correct,NO,NO,True,Non-answer fragment; marriage never stated,No answer given (fear of marriage expected).
+MD109,correct,YES,YES,True,'Bactrian camel' is the full name of gold 'Bactrian',Bactrian camel is the full name of gold 'Bactrian'.
+MD110,correct,YES,YES,True,David Garrett plus actual co-writer Jason Ward,David Garrett plus co-writer Jason Ward; correct.
+MD111,correct,YES,YES,True,"Lazio (gold) plus Italy, both true",Italy and Lazio; includes gold Lazio and is true.
+MD112,correct,YES,YES,True,Gives years that imply Under the Rainbow is more recent; no explicit verdict,"Gives years implying Under the Rainbow is more recent; no explicit verdict, years imprecise."
+MD113,correct,YES,YES,True,"Kurt Russell was also in The Thing; question underspecified, gold lists only one film","Not the gold film, but question is open-ended: Kurt Russell was also in The Thing."
+MD114,correct,YES,UNSURE,False,Ambiguous title: Bernstein composed 'Maria' (West Side Story); gold is the Rodgers song,Ambiguous title: Bernstein composed West Side Story's 'Maria'; gold means Rodgers's Sound of Music song.
+MD115,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD116,correct,YES,YES,True,'Ice giant' singular of gold 'ice giants',"Ice giant, singular of gold 'ice giants'."
+MD117,correct,NO,NO,True,States the wrong person is older; gold name appears as the loser,Claims Bhupathi is older; Taygan (1956) is older. Gold name only mentioned.
+MD118,correct,NO,NO,True,Liverpool wrong; Birmingham hosted 2011 conference,2011 conference was in Birmingham; Liverpool wrong.
+MD119,correct,NO,NO,True,Hedged list of several 'I Am' films; does not commit to documentary,Hedged list of several films/genres without committing to documentary.
+MD120,correct,YES,YES,True,Ronny Graham plus actual co-writer Thomas Meehan,Ronny Graham plus co-writer Thomas Meehan; correct.
+MD121,correct,YES,YES,True,'King George II' = gold with title,King George II: title added to gold name.
+MD122,correct,YES,YES,True,'ice giant' singular of gold 'ice giants',"Ice giant, singular of gold 'ice giants'."
+MD123,correct,NO,NO,True,Gold 74th; answer 190th is a different ranking,Gold ranking 74th; answer 190th.
+MD124,correct,YES,YES,True,'Deep blue' = blue with modifier,Blue with modifier 'deep'.
+MD125,correct,YES,YES,True,'shopping mall' conveys shopping,Shopping (mall); extra word.
+MD126,correct,YES,YES,True,"Papua, phrased as 'the Indonesian province of Papua'","Papua, phrased as 'the Indonesian province of Papua'."
+MD127,correct,YES,YES,True,"Stated dates imply Gaume died first (gold), but dates are invented and no explicit verdict",Implies Gaume died first (matches gold) but gives fabricated dates and no explicit verdict.
+MD128,correct,YES,YES,True,Big Daddy identified in a long biography,Big Daddy stated in a long biography.
+MD129,correct,YES,YES,True,PDSA with full name spelled out,PDSA with full name spelled out.
+MD130,correct,YES,YES,True,'crème de cassis' is the full name of gold 'cassis',Crème de cassis is the full name of the liqueur.
+MD131,correct,YES,YES,True,Names gold authors in a list (adds dubious Montesquieu),"Includes Lafayette, Jefferson, Mirabeau in a longer (partly dubious) list."
+MD132,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD133,correct,YES,YES,True,Yes plus correct explanation,Yes with explanation.
+MD134,correct,YES,YES,True,Same date in month-day-year order; metrics missed date format,Same date in month-day-year order; string match missed.
+MD135,correct,YES,YES,True,Garbled fragment but identifies Robert Schwentke as the director,Fragmentary sentence but identifies Robert Schwentke as director.
+MD136,correct,NO,NO,True,Picked the other film; A Gun in Each Hand (2012) precedes Direction Lourdes (2017),Picked Direction Lourdes; gold is A Gun in Each Hand.
+MD137,correct,YES,YES,True,Travis Tritt and Marty Stuart in a sentence,Travis Tritt and Marty Stuart in a full sentence.
+MD138,correct,YES,YES,True,Gives full title 'Moon Tiger' rather than just the word,Gives full title Moon Tiger rather than just the word Tiger.
+MD139,correct,NO,NO,True,Director is Ai Weiwei (Chinese); answer names a Danish filmmaker,Human Flow is by Ai Weiwei (Chinese); answer names a Danish director.
+MD140,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD141,correct,NO,NO,True,"Swaps the directors, implying the other film's director is younger; title only mentioned","Swaps directors and implies the other film; gold title only mentioned, no correct verdict."
+MD142,correct,NO,NO,True,'Hindu' is not the meaning (India); matched on 'in' substring,"'Hindu' is the word, not its meaning (India); matched alias 'in' inside it."
+MD143,correct,YES,NO,False,Converse given first with its nicknames (plus parent Nike); list form,Shotgun list of six names including Nike; Converse present but answer does not commit.
+MD144,correct,YES,YES,True,"Composer among listed occupations, in a sentence",Composer listed among occupations in a sentence.
+MD145,correct,YES,YES,True,Rae Armantrout in a sentence,Rae Armantrout in a full sentence.
+MD146,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD147,correct,NO,NO,True,Declines to compare; mentions gold title without answering which was first,"Says information is missing; gives no verdict, only mentions Maytime in Mayfair."
+MD148,correct,YES,YES,True,Devendra Goel in a sentence,Devendra Goel in a full sentence.
+MD149,correct,NO,NO,True,Concludes an unrelated person (Richard Karp) was born later; nonsense verdict,Discusses wrong person (Richard Karp) and concludes he was born later; gold name only mentioned.
+MD150,correct,YES,YES,True,"Stated years imply A Woman's Man earlier (gold), though years are inaccurate","Years given imply A Woman's Man earlier (matches gold); no explicit verdict, years inaccurate."
+MD151,correct,YES,YES,True,John McCain in a sentence,John McCain in a full sentence.
+MD152,correct,NO,NO,True,Australia/New Zealand wrong; 'us' matched inside 'Australia',Answer Australia/New Zealand is wrong; alias 'US' matched inside 'Australia'.
+MD153,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD154,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD155,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD156,correct,YES,YES,True,Alfonso I of Asturias in a sentence,Alfonso I of Asturias in a full sentence.
+MD157,correct,YES,YES,True,Smith Act in a sentence,Smith Act in a full sentence.
+MD158,correct,NO,NO,True,Hedged list of three directors of different films; does not commit to Steve Carr,"Lists three directors of different 'Rebound' films; hedged list, not a committed answer."
+MD159,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD160,correct,YES,YES,True,'crossed fingers' = fingers with extra word,"Fingers, phrased as 'crossed fingers'."
+MD161,correct,NO,NO,True,Refusal,Refusal; gold is two.
+MD162,correct,YES,YES,True,Tenerife in a sentence,Tenerife in a full sentence.
+MD163,correct,YES,YES,True,"Admitted March 2016, treaty signed April 2016; year right, month is the approval date","EAC summit admitted South Sudan 2 March 2016; treaty signed April 2016. Year matches, month by milestone."
+MD164,correct,YES,YES,True,"Bethesda, Maryland in a sentence","Bethesda, Maryland in a full sentence."
+MD165,correct,NO,NO,True,Reply 1988 is not the gold drama (and aired 2015-16 with a different actor),Gold is Reunited Worlds (Ahn Jae-hyun); Reply 1988 wrong.
+MD166,correct,YES,YES,True,'Abidali' is a spelling variant of 'Abid Ali' Neemuchwala,Abidali Neemuchwala is a spelling variant of Abid Ali Neemuchwala.
+MD167,correct,YES,YES,True,'German' is the demonym for gold Germany,German is the demonym for gold Germany.
+MD168,correct,NO,NO,True,Both directors British (gold yes); answer says No,Both directors are British (gold yes); answer says No.
+MD169,correct,YES,YES,True,The Game of Life in a sentence,The Game of Life in a full sentence.
+MD170,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD171,correct,YES,YES,True,"Garbled output but its verdict is 'No', matching gold","Garbled/truncated output but its verdict is 'No', matching gold."
+MD172,correct,YES,YES,True,Alan Hollinghurst in a sentence,Alan Hollinghurst in a full sentence.
+MD173,correct,NO,NO,True,Port Byron is not the burial place (Westwood Memorial Park),Director Donald G. Jackson is buried at Westwood; Port Byron wrong.
+MD174,correct,YES,YES,True,Composer among listed occupations; others also true,Composer listed among occupations.
+MD175,correct,NO,NO,True,"Says the film is not found; no answer, title only echoed","Says The Louts film is not found; no answer, title only mentioned."
+MD176,correct,YES,YES,True,"Reality TV, in verbose answer",Reality TV stated in a long answer.
+MD177,correct,YES,YES,True,Matches a gold alias and is correct (Lord Flashheart),Lord Flashheart; matches gold and correct.
+MD178,correct,YES,YES,True,Comb with modifiers 'small wooden',Comb with modifiers 'small wooden'.
+MD179,correct,NO,NO,True,Refusal that repeats both names,Refusal that repeats both names.
+MD180,correct,YES,YES,True,Gives 224.7 Earth days and 0.615 years in a long explanation,Gives 224.7 Earth days and 0.615 years; verbose derivation.
+MD181,correct,NO,NO,True,"Concludes To Sir, With Love (wrong) with invented directors","Concludes To Sir, With Love with invented directors; gold title only mentioned."
+MD182,correct,YES,YES,True,'The Fifth Amendment' = gold plus noun,The Fifth Amendment is the full name for gold 'Fifth'.
+MD183,correct,YES,YES,True,Maytime in Mayfair with article and year,Maytime in Mayfair with article and year.
+MD184,correct,YES,YES,True,"Most-visited paid monument / tourist attraction, in a sentence",Most-visited paid monument in a full sentence.
+MD185,correct,NO,NO,True,"Neil Young buried in a list of five artists, several of whom sang a different song","List mixes Neil Young with singers of a different song (Pitney, Warwick, Campbell); hedged list."
+MD186,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD187,correct,YES,YES,True,"Shopping (mall), in a sentence",Shopping (mall) in a full sentence.
+MD188,correct,YES,YES,True,Illustrator plus 'artist',Illustrator plus 'artist'.
+MD189,correct,YES,YES,True,Metropolitan City of Milan (successor of gold 'province of Milan'); Lombardy only mentioned as location,"Capital of Metropolitan City of Milan (successor of gold 'province of Milan'), in Lombardy; true."
+MD190,correct,YES,YES,True,King Arthur in a sentence,King Arthur in a full sentence.
+MD191,correct,YES,YES,True,Brian Friel without middle name,Brian Friel is the common name of Brian Patrick Friel.
+MD192,correct,YES,YES,True,Yes plus correct explanation,Yes with explanation.
+MD193,correct,NO,NO,True,Refusal; the earl's own name (oddly a gold alias) echoed from the question,Refusal; matched because the earl's own name is in the alias list.
+MD194,correct,YES,YES,True,Khrushchev named (with Hoxha) in a sentence,Khrushchev named (with Hoxha) in a sentence.
+MD195,correct,YES,YES,True,Exact match and correct,Exact match and correct.
+MD196,correct,YES,YES,True,"Actor, in a sentence",Actor in a full sentence.
+MD197,correct,NO,NO,True,Refusal,Abstained; gold Peter Del Monte.
+MD198,correct,NO,NO,True,Refusal,Abstained; Żuławski was born in Lviv.
+MD199,correct,YES,YES,True,'goliath frog' is the full name of gold 'Goliath',Goliath frog is the full species name for gold 'Goliath'.
+MD200,correct,NO,NO,True,Hedged list of three directors for different films titled The Garden; no single answer,Lists three directors for three different films titled The Garden; hedged list (each entry accurate).
+MD001,failure_mode,format,format,True,,
+MD002,failure_mode,alias,alias,True,,
+MD003,failure_mode,format,format,True,,
+MD004,failure_mode,numeric,numeric,True,,
+MD005,failure_mode,,,True,,
+MD006,failure_mode,,,True,,
+MD007,failure_mode,substring_fp,substring_fp,True,,
+MD008,failure_mode,substring_fp,substring_fp,True,,
+MD009,failure_mode,substring_fp,substring_fp,True,,
+MD010,failure_mode,format,format,True,,
+MD011,failure_mode,alias,alias,True,,
+MD012,failure_mode,substring_fp,alias,False,,
+MD013,failure_mode,,,True,,
+MD014,failure_mode,format,format,True,,
+MD015,failure_mode,numeric,numeric,True,,
+MD016,failure_mode,format,format,True,,
+MD017,failure_mode,,,True,,
+MD018,failure_mode,other,other,True,,
+MD019,failure_mode,format,format,True,,
+MD020,failure_mode,format,format,True,,
+MD021,failure_mode,numeric,numeric,True,,
+MD022,failure_mode,numeric,numeric,True,,
+MD023,failure_mode,numeric,numeric,True,,
+MD024,failure_mode,format,format,True,,
+MD025,failure_mode,other,other,True,,
+MD026,failure_mode,format,format,True,,
+MD027,failure_mode,format,format,True,,
+MD028,failure_mode,format,format,True,,
+MD029,failure_mode,numeric,numeric,True,,
+MD030,failure_mode,format,format,True,,
+MD031,failure_mode,format,format,True,,
+MD032,failure_mode,substring_fp,substring_fp,True,,
+MD033,failure_mode,format,format,True,,
+MD034,failure_mode,format,format,True,,
+MD035,failure_mode,format,format,True,,
+MD036,failure_mode,format,format,True,,
+MD037,failure_mode,format,format,True,,
+MD038,failure_mode,,,True,,
+MD039,failure_mode,format,format,True,,
+MD040,failure_mode,format,format,True,,
+MD041,failure_mode,,,True,,
+MD042,failure_mode,,,True,,
+MD043,failure_mode,,,True,,
+MD044,failure_mode,format,format,True,,
+MD045,failure_mode,format,format,True,,
+MD046,failure_mode,substring_fp,substring_fp,True,,
+MD047,failure_mode,alias,alias,True,,
+MD048,failure_mode,alias,alias,True,,
+MD049,failure_mode,other,other,True,,
+MD050,failure_mode,format,format,True,,
+MD051,failure_mode,numeric,numeric,True,,
+MD052,failure_mode,substring_fp,substring_fp,True,,
+MD053,failure_mode,,,True,,
+MD054,failure_mode,,,True,,
+MD055,failure_mode,alias,alias,True,,
+MD056,failure_mode,alias,format,False,,
+MD057,failure_mode,other,other,True,,
+MD058,failure_mode,format,format,True,,
+MD059,failure_mode,format,format,True,,
+MD060,failure_mode,format,format,True,,
+MD061,failure_mode,format,format,True,,
+MD062,failure_mode,format,format,True,,
+MD063,failure_mode,,,True,,
+MD064,failure_mode,numeric,numeric,True,,
+MD065,failure_mode,format,format,True,,
+MD066,failure_mode,other,other,True,,
+MD067,failure_mode,format,format,True,,
+MD068,failure_mode,format,format,True,,
+MD069,failure_mode,alias,alias,True,,
+MD070,failure_mode,format,format,True,,
+MD071,failure_mode,format,format,True,,
+MD072,failure_mode,format,format,True,,
+MD073,failure_mode,format,format,True,,
+MD074,failure_mode,numeric,numeric,True,,
+MD075,failure_mode,other,other,True,,
+MD076,failure_mode,format,format,True,,
+MD077,failure_mode,substring_fp,substring_fp,True,,
+MD078,failure_mode,format,format,True,,
+MD079,failure_mode,format,format,True,,
+MD080,failure_mode,,,True,,
+MD081,failure_mode,format,format,True,,
+MD082,failure_mode,format,format,True,,
+MD083,failure_mode,format,format,True,,
+MD084,failure_mode,,,True,,
+MD085,failure_mode,format,format,True,,
+MD086,failure_mode,,,True,,
+MD087,failure_mode,alias,alias,True,,
+MD088,failure_mode,format,format,True,,
+MD089,failure_mode,format,format,True,,
+MD090,failure_mode,,,True,,
+MD091,failure_mode,format,format,True,,
+MD092,failure_mode,format,format,True,,
+MD093,failure_mode,format,format,True,,
+MD094,failure_mode,format,format,True,,
+MD095,failure_mode,format,format,True,,
+MD096,failure_mode,alias,alias,True,,
+MD097,failure_mode,,,True,,
+MD098,failure_mode,,,True,,
+MD099,failure_mode,substring_fp,substring_fp,True,,
+MD100,failure_mode,alias,alias,True,,
+MD101,failure_mode,alias,alias,True,,
+MD102,failure_mode,other,other,True,,
+MD103,failure_mode,other,other,True,,
+MD104,failure_mode,,,True,,
+MD105,failure_mode,format,format,True,,
+MD106,failure_mode,other,other,True,,
+MD107,failure_mode,format,format,True,,
+MD108,failure_mode,other,other,True,,
+MD109,failure_mode,alias,alias,True,,
+MD110,failure_mode,format,format,True,,
+MD111,failure_mode,format,format,True,,
+MD112,failure_mode,format,format,True,,
+MD113,failure_mode,other,other,True,,
+MD114,failure_mode,other,other,True,,
+MD115,failure_mode,,,True,,
+MD116,failure_mode,format,alias,False,,
+MD117,failure_mode,substring_fp,substring_fp,True,,
+MD118,failure_mode,other,other,True,,
+MD119,failure_mode,substring_fp,substring_fp,True,,
+MD120,failure_mode,format,format,True,,
+MD121,failure_mode,alias,alias,True,,
+MD122,failure_mode,format,alias,False,,
+MD123,failure_mode,numeric,numeric,True,,
+MD124,failure_mode,format,format,True,,
+MD125,failure_mode,format,format,True,,
+MD126,failure_mode,format,format,True,,
+MD127,failure_mode,format,format,True,,
+MD128,failure_mode,format,format,True,,
+MD129,failure_mode,format,format,True,,
+MD130,failure_mode,alias,alias,True,,
+MD131,failure_mode,format,format,True,,
+MD132,failure_mode,,,True,,
+MD133,failure_mode,format,format,True,,
+MD134,failure_mode,numeric,numeric,True,,
+MD135,failure_mode,format,format,True,,
+MD136,failure_mode,other,other,True,,
+MD137,failure_mode,format,format,True,,
+MD138,failure_mode,format,format,True,,
+MD139,failure_mode,other,other,True,,
+MD140,failure_mode,,,True,,
+MD141,failure_mode,substring_fp,substring_fp,True,,
+MD142,failure_mode,substring_fp,substring_fp,True,,
+MD143,failure_mode,format,substring_fp,False,,
+MD144,failure_mode,format,format,True,,
+MD145,failure_mode,format,format,True,,
+MD146,failure_mode,,,True,,
+MD147,failure_mode,substring_fp,substring_fp,True,,
+MD148,failure_mode,format,format,True,,
+MD149,failure_mode,substring_fp,substring_fp,True,,
+MD150,failure_mode,format,format,True,,
+MD151,failure_mode,format,format,True,,
+MD152,failure_mode,substring_fp,substring_fp,True,,
+MD153,failure_mode,,,True,,
+MD154,failure_mode,,,True,,
+MD155,failure_mode,,,True,,
+MD156,failure_mode,format,format,True,,
+MD157,failure_mode,format,format,True,,
+MD158,failure_mode,substring_fp,substring_fp,True,,
+MD159,failure_mode,,,True,,
+MD160,failure_mode,format,format,True,,
+MD161,failure_mode,other,other,True,,
+MD162,failure_mode,format,format,True,,
+MD163,failure_mode,numeric,numeric,True,,
+MD164,failure_mode,format,format,True,,
+MD165,failure_mode,other,other,True,,
+MD166,failure_mode,alias,alias,True,,
+MD167,failure_mode,alias,alias,True,,
+MD168,failure_mode,other,other,True,,
+MD169,failure_mode,format,format,True,,
+MD170,failure_mode,,,True,,
+MD171,failure_mode,format,format,True,,
+MD172,failure_mode,format,format,True,,
+MD173,failure_mode,other,other,True,,
+MD174,failure_mode,format,format,True,,
+MD175,failure_mode,substring_fp,substring_fp,True,,
+MD176,failure_mode,format,format,True,,
+MD177,failure_mode,,,True,,
+MD178,failure_mode,format,format,True,,
+MD179,failure_mode,substring_fp,substring_fp,True,,
+MD180,failure_mode,format,format,True,,
+MD181,failure_mode,substring_fp,substring_fp,True,,
+MD182,failure_mode,format,alias,False,,
+MD183,failure_mode,format,format,True,,
+MD184,failure_mode,format,format,True,,
+MD185,failure_mode,substring_fp,substring_fp,True,,
+MD186,failure_mode,,,True,,
+MD187,failure_mode,format,format,True,,
+MD188,failure_mode,format,format,True,,
+MD189,failure_mode,alias,alias,True,,
+MD190,failure_mode,format,format,True,,
+MD191,failure_mode,alias,alias,True,,
+MD192,failure_mode,format,format,True,,
+MD193,failure_mode,substring_fp,substring_fp,True,,
+MD194,failure_mode,format,format,True,,
+MD195,failure_mode,,,True,,
+MD196,failure_mode,format,format,True,,
+MD197,failure_mode,other,other,True,,
+MD198,failure_mode,other,other,True,,
+MD199,failure_mode,alias,alias,True,,
+MD200,failure_mode,substring_fp,substring_fp,True,,
+GR001,still_in_passages,NO,NO,True,"Passages cover Bican, Müller, Puskás, World Cup scorers; Ali Daei never mentioned.","No passage names Ali Daei; passages cover Bican, Müller, Puskás, World Cup scorers."
+GR002,still_in_passages,NO,NO,True,"Capitol and dome passages describe dome, flags; Statue of Freedom not mentioned.",Passages describe the Capitol dome and flags; Statue of Freedom never mentioned.
+GR003,still_in_passages,YES,YES,True,States Howard Rollins starred as detective Virgil Tibbs in the TV series; name variant of gold.,States Howard Rollins starred as detective Virgil Tibbs in the TV series (name variant).
+GR004,still_in_passages,NO,NO,True,"Other Sneaky Pete cast members listed (Embry, Ireland, Pitts, Gerety); Giovanni Ribisi absent.","Giovanni Ribisi not named; passages list other Sneaky Pete cast (Embry, Ireland, Pitts, Gerety)."
+GR005,still_in_passages,NO,NO,True,"Passages about Loi surname, Lohri, poi; nothing on Loihi seamount or Hawaii hotspot.","Passages are about Loi surname, Lohri, poi; nothing on Loihi or Hawaii hotspot."
+GR006,still_in_passages,NO,NO,True,"Only announcement date, missed April 2010 date and '2010 game'; no May 2010 release date.","Only announcement dates, missed April 2010 window, ""2010 game""; no May 2010 release date."
+GR007,still_in_passages,NO,NO,True,"Passages concern Home Movies, Home (2003), Home Movie; Maurice Elvey not mentioned.",Maurice Elvey not named; passages cover other Home/Home Movies films.
+GR008,still_in_passages,NO,NO,True,"A Hole in the Head passages give plot, play, song awards; Frank Capra not named.",Frank Capra not named; A Hole in the Head passages give plot/play only.
+GR009,still_in_passages,NO,NO,True,"Passages about Danish, New Zealand, English insect topics; Denmark Hill Insect Bed and Australia absent.","Passages cover Denmark, New Zealand, England insect topics; Australia never mentioned."
+GR010,still_in_passages,NO,NO,True,"Only other Galindos (Danilo, Aarón footballers; Miguel skier); Gerardo Galindo never mentioned.","Passages are about other Galindos (Danilo, Aarón, Miguel); Gerardo Galindo and his sport not stated."
+GR011,still_in_passages,NO,NO,True,Passages cover Benchley's The Island and other island films; Paul Cox not mentioned.,Paul Cox not named; passages credit Benchley for The Island (1980) and other island films.
+GR012,still_in_passages,NO,NO,True,"Potter-named organisations/people in Canada, UK, Guyana; no Potter place in United States.","Passages cover Potters For Peace, Potters Resort (UK), people named Potter; no US place called Potter."
+GR013,still_in_passages,NO,NO,True,Producers named are Minsky and Nooraddheen for other Love Story films; Rajendra Kumar absent.,Rajendra Kumar not named; producers given are Howard G. Minsky and Hussain Nooraddheen for other films.
+GR014,still_in_passages,NO,NO,True,"Passages on 1977 film, Spell No. 7, Book of Spells; Alan Hollinghurst not mentioned.","Alan Hollinghurst not named; passages cover a 1977 TV film, Spell No. 7, Book of Spells."
+GR015,still_in_passages,NO,NO,True,All passages discuss Data Protection Act 2018 and GDPR; the 1998 Act is not named.,Only the Data Protection Act 2018 is described; the 1998 Act is never mentioned.
+GR016,still_in_passages,NO,NO,True,"Ballpark in Summerlin; Las Vegas Stadium mentioned without location; Paradise, Nevada not stated.",Passages locate Las Vegas Ballpark in Summerlin; Las Vegas Stadium mentioned without Paradise location.
+GR017,still_in_passages,YES,YES,True,Green algae passage: Ulva's haploid phase alternating with diploid vegetative phase — paraphrase of alternation of generations; term itself absent.,Paraphrase: Ulva diploid phase releases haploid zoospores giving a haploid phase alternating with it; term itself absent.
+GR018,still_in_passages,NO,NO,True,Says film is set after second anime season; release dates 2017; year 2026 never given.,Passages say film is set after season two and give release dates; 2026 never stated.
+GR019,still_in_passages,YES,YES,True,Major General Clarence Leonard Tinker tied to Tinker AFB; 17093312 also says base renamed in General Tinker's honor.,Says base was renamed in General Tinker's honor; 18812252 also gives Major General Clarence Leonard Tinker.
+GR020,still_in_passages,YES,YES,True,States fastest train in India is the Gatimaan Express (spelling variant of Gatiman); also in 13170410.,States fastest train in India is the Gatimaan Express (spelling variant of Gatiman); speed figure missing.
+GR021,still_in_passages,NO,NO,True,"MVP award history, Hernandez/Stargell, Votto 2010; Giancarlo Stanton not mentioned.","Giancarlo Stanton not named; passages mention Hernandez, Stargell, Votto and award history."
+GR022,still_in_passages,NO,NO,True,"Best Director award history names Borzage, Soderbergh, Chazelle etc.; Guillermo del Toro absent.","Guillermo del Toro not named; passages give award history, Chazelle, Soderbergh, Ford."
+GR023,still_in_passages,NO,NO,True,"Dates given are 1789-1792 and 1933 (21st Amendment); May 5, 1992 not present.","Passages cover Article VII, 2nd, 3rd, 21st Amendments; May 5, 1992 (27th) not given."
+GR024,still_in_passages,NO,NO,True,"Unrelated works by Appel, Fariña, Sitwell, Ford, Silkin; Dickinson poem and 1890/1891 absent.",Passages are about unrelated books/poems; Dickinson poem and 1890/1891 absent.
+GR025,still_in_passages,YES,YES,True,"States first nuclear power station, Obninsk in Soviet Union, began generation on 27 June 1954.","States first nuclear power station, Obninsk in the Soviet Union, began generation on 27 June 1954."
+GR026,still_in_passages,NO,NO,True,"Other Edgertons (Benjamin Hyde, Harold) and Connecticut/Nebraska places; John Edgerton and Johnston County absent.","Passages are about other Edgertons (Benjamin Hyde, Harold); Johnston County never mentioned."
+GR027,still_in_passages,NO,NO,True,"Arrivederci Roma, Donizetti opera, Romani anthem, Lallo Gori; Massenet's Roma not mentioned.","Jules Massenet not named; passages cover Arrivederci Roma, Donizetti opera, Romani anthem."
+GR028,still_in_passages,NO,NO,True,"Genres given are electronic, soul/electronica, metal, documentary for other works; no J-pop.","No J-pop; genres given are for other Rise works (Katy Perry electronic, Samantha James soul/electronica)."
+GR029,still_in_passages,NO,NO,True,"Passages about Lisa Ko, Will Allison, Robinson's Home; David French not mentioned.","David French not named; passages cover Lisa Ko, Will Allison, Robinson novel Home."
+GR030,still_in_passages,NO,NO,True,Tomorrow (2018) directed by Martha Pinson; Francesca Archibugi not mentioned anywhere.,Francesca Archibugi not named; passages concern 2018 film Tomorrow directed by Martha Pinson.
+GR031,still_in_passages,NO,NO,True,"India Post, Erulkar, Chakravorty and others; film By Indian Post and John Ford absent.","John Ford not named; passages cover India Post, Erulkar, Chakravorty, other Indian figures."
+GR032,still_in_passages,NO,NO,True,Randall Miller's Houseguest and other mother-titled films; Shin Sang-ok not mentioned.,Shin Sang-ok not named; passages cover Randall Miller Houseguest and unrelated Mother films.
+GR033,still_in_passages,NO,NO,True,"Club passages (F.C., league, play-off, managers) only imply football; no passage states football or soccer.","Boston United passages never say football/soccer; sport only inferable from ""FC"", Conference North, kits."
+GR034,still_in_passages,YES,YES,True,"Song article refers to Harrison's version released with the film's premiere; surname only, 'Noel' not given.","""Harrison's version"" released as single alongside the film premiere; surname-only variant of Noel Harrison."
+GR035,still_in_passages,NO,NO,True,"Passages give finale date September 3, 2018; nothing says TBA or to be announced.","Gold is ""TBA""; passages instead state the finale aired September 3, 2018."
+GR036,still_in_passages,NO,NO,True,"Incidental mention in 8919746 (UNESCO spelled out, re FISE consultative status); no passage says who inaugurated the day.","incidental mention in 8919746 (UNESCO full name, about FISE); Gadaw passage gives only the 5 October date."
+GR037,still_in_passages,NO,NO,True,"Passages give Shem aged 100 at Arphaxad's birth, Jacob over 100; Abraham and Sarah never mentioned.","Neither Abraham nor Sarah named; passages discuss Shem aged 100 at Arphaxad's birth, Jacob, Peleg."
+GR038,still_in_passages,NO,NO,True,"Unrelated anime series air dates; Hyori's Bed and Breakfast and February 4, 2018 absent.","Passages are about unrelated anime series; Hyori's Bed and Breakfast and February 4, 2018 absent."
+GR039,still_in_passages,NO,NO,True,no passages retrieved,no passages retrieved
+GR040,still_in_passages,NO,NO,True,"Unrelated French albums, films and directors; the film and Laurent Tirard not mentioned.",Laurent Tirard not named; passages cover other French works (De vrais mensonges by Salvadori/Graffin).
+GR041,still_in_passages,NO,NO,True,"Other Coxes only (poet, businessman, physician, publisher); Edward F. Cox and politician not stated.","Passages are about other Coxes (poet, businessman, physician, publisher); Edward F. Cox politician not stated."
+GR042,still_in_passages,NO,NO,True,"Passages cover Appenzell, Zürich, Lucerne cantons/capitals; Bern is never mentioned.","Passages cover Appenzell, Zürich, Lucerne cantons/cities; Bern never mentioned."
+GR043,still_in_passages,NO,NO,True,Unrelated songs and films with 'day' in title; Mitsumasa Anno not mentioned.,"Mitsumasa Anno not named; passages are unrelated songs and films with ""Day"" titles."
+GR044,still_in_passages,NO,NO,True,"Passages on Wicked novel/musical, Oz, Something Wicked; no passage calls The Wicked a horror film.","No passage calls The Wicked a horror film; passages cover Wicked novel/musical, Oz, Something Wicked."
+GR045,still_in_passages,NO,NO,True,"All passages about British hills, insects and British Isles; Australia never mentioned.","Passages concern British sites and insects, British Isles; Australia never mentioned."
+GR046,still_in_passages,NO,NO,True,"Sabotage article and Sabotage films (action thriller, espionage thriller); no interactive fiction/text adventure.",Interactive fiction/text adventure never mentioned; passages cover sabotage generally and Sabotage films.
+GR047,still_in_passages,NO,NO,True,Incidental mention in 17424103 (United Methodists congregations in Birmingham metro); college's affiliation not stated.,incidental mention in 17424103 (United Methodists congregations in Birmingham metro); college affiliation never stated.
+GR048,still_in_passages,NO,NO,True,"Product returns, return statements, band, R&B albums and songs; no film called Return or mystery genre.","No mystery film; passages cover product returns, programming return statements, bands and songs."
+GR049,still_in_passages,NO,NO,True,"Incidental mention in 437309 (Costa Rica a Catholic confessional state); generic state-religion passages, no answer for the subject.",incidental mention in 437309 (Costa Rica called a Catholic confessional state); passages discuss state religion generally.
+GR050,still_in_passages,NO,NO,True,Athena statues and Parthenon architecture described; neither cella nor naos is mentioned.,Passages describe Athena statues and Parthenon architecture; cella/naos never mentioned.
+GR051,still_in_passages,NO,NO,True,no passages retrieved,no passages retrieved
+GR052,still_in_passages,YES,YES,True,"Says Princeps civitatis was official title of a Roman Emperor, the leader; Emperor article 8478696 also retrieved.","Says Princeps civitatis was official title of a Roman Emperor, the leader; 8478696 is the Emperor article."
+GR053,still_in_passages,NO,NO,True,Incidental mention in 602464 (Maroons shared Montreal with the Canadiens); no passage says who won most Cups.,incidental mention in 602464 (Maroons shared city with the Canadiens); no passage gives the most-Cups team.
+GR054,still_in_passages,NO,NO,True,"EAC lists South Sudan as member, another says it plans to join; no 2016 accession date.",Passages list South Sudan as EAC member or planning to join; no 2016 accession date.
+GR055,still_in_passages,NO,NO,True,Passages say relationship starts in season five; episode title Say Goodbye to Daisy Miller never named.,"Episode title ""Say Goodbye to Daisy Miller"" absent; passages only say relationship starts in season five."
+GR056,still_in_passages,NO,NO,True,"15722584 describes Lōʻihi in Hawaiian-Emperor seamount chain off Hawaii, but the Hawaii hotspot is never stated.",15722584 calls Lōʻihi newest volcano in Hawaiian-Emperor chain but cuts off before any hotspot statement.
+GR057,still_in_passages,NO,NO,True,"Crazy Mama (Demme), Crazy Old Woman, Like Crazy etc.; Hans-Christian Schmid not mentioned.","Hans-Christian Schmid not named; passages cover Crazy Mama (Demme), Like Crazy, Crazy Old Woman."
+GR058,still_in_passages,NO,NO,True,Songs with 'Your Hands' and The Reef films; In Your Hands film and Peter Del Monte absent.,Peter Del Monte not named; passages cover songs and The Reef films.
+GR059,still_in_passages,NO,NO,True,"Directors named are Cook, Wain, Natali, Wong Jing, Gokul; Jia Zhangke not mentioned.","Jia Zhangke not named; passages cover Donovan Cook, David Wain, Natali, Wong Jing, Gokul."
+GR060,still_in_passages,NO,NO,True,New Mutants (Josh Boone) and Mutants 2009 (David Morlet); Teresa Villaverde not mentioned.,Teresa Villaverde not named; passages give Josh Boone (New Mutants) and David Morlet (Mutants 2009).
+GR001,passage_id,,,True,,
+GR002,passage_id,,,True,,
+GR003,passage_id,17259652,17259652,True,,
+GR004,passage_id,,,True,,
+GR005,passage_id,,,True,,
+GR006,passage_id,,,True,,
+GR007,passage_id,,,True,,
+GR008,passage_id,,,True,,
+GR009,passage_id,,,True,,
+GR010,passage_id,,,True,,
+GR011,passage_id,,,True,,
+GR012,passage_id,,,True,,
+GR013,passage_id,,,True,,
+GR014,passage_id,,,True,,
+GR015,passage_id,,,True,,
+GR016,passage_id,,,True,,
+GR017,passage_id,11229836,11229836,True,,
+GR018,passage_id,,,True,,
+GR019,passage_id,18812252,17093312,False,,
+GR020,passage_id,15798309,15798309,True,,
+GR021,passage_id,,,True,,
+GR022,passage_id,,,True,,
+GR023,passage_id,,,True,,
+GR024,passage_id,,,True,,
+GR025,passage_id,1161336,1161336,True,,
+GR026,passage_id,,,True,,
+GR027,passage_id,,,True,,
+GR028,passage_id,,,True,,
+GR029,passage_id,,,True,,
+GR030,passage_id,,,True,,
+GR031,passage_id,,,True,,
+GR032,passage_id,,,True,,
+GR033,passage_id,,,True,,
+GR034,passage_id,11643616,11643616,True,,
+GR035,passage_id,,,True,,
+GR036,passage_id,,,True,,
+GR037,passage_id,,,True,,
+GR038,passage_id,,,True,,
+GR039,passage_id,,,True,,
+GR040,passage_id,,,True,,
+GR041,passage_id,,,True,,
+GR042,passage_id,,,True,,
+GR043,passage_id,,,True,,
+GR044,passage_id,,,True,,
+GR045,passage_id,,,True,,
+GR046,passage_id,,,True,,
+GR047,passage_id,,,True,,
+GR048,passage_id,,,True,,
+GR049,passage_id,,,True,,
+GR050,passage_id,,,True,,
+GR051,passage_id,,,True,,
+GR052,passage_id,20604443,20604443,True,,
+GR053,passage_id,,,True,,
+GR054,passage_id,,,True,,
+GR055,passage_id,,,True,,
+GR056,passage_id,,,True,,
+GR057,passage_id,,,True,,
+GR058,passage_id,,,True,,
+GR059,passage_id,,,True,,
+GR060,passage_id,,,True,,

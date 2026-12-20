@@ -165,3 +165,12 @@ candidates pending full-text assessment. No count uses the third screener, its c
 update search. The CPU analyses of the IP&M revision (`revision_scripts/ipm_*.py`, see the repository README)
 do not touch the screening records.
 
+## 14. Correctness audit of the benchmark labels (benchmark, not review protocol)
+
+The 440 audit rows (S1 180 harmful flips, S2 200 string-match disagreements, S3 60 gold-removed answers) were
+labelled first by an LLM judge (Claude Opus 5.5) and then by two human annotators, A and B, in copies of a blind
+workbook without the judge's labels. Agreement between the annotators: S1 174/180, 5-class kappa 0.914
+[0.833, 0.971]; S2 197/200, kappa 0.960 [0.908, 1.000]; S3 60/60, kappa 1.000. Agreement of each annotator with
+the judge: kappa 0.732 and 0.752 on S1 (binary true harm 0.836 and 0.883) and 0.836 and 0.825 on S2.
+Files: `revision_outputs/audits_human/`, `revision_outputs/tables/human_audit_validation_summary.csv`;
+`revision_scripts/ipm_human_audit_check.py` recomputes every count and kappa from the released files.

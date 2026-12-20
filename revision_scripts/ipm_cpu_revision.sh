@@ -5,7 +5,7 @@
 # The reference audit needs network access to api.crossref.org, arxiv.org and export.arxiv.org.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-DOCX=${1:-manuscript/SEARCHCAL_manuscript_IPM.docx}
+DOCX=${1:-manuscript/SEARCHCAL_manuscript_IPM_v4.docx}
 BP=${2:-1000}
 RS=revision_scripts; OUT=revision_outputs; WORK=${WORK:-.repro_work}
 export PYTHONPATH="$PWD/src:${PYTHONPATH:-}"
@@ -20,6 +20,7 @@ python $RS/ipm_m4_m5_utility.py $RUNS $OUT                    # M4, M5
 python $RS/ipm_m6_noise.py $OUT                               # M6
 OMP_NUM_THREADS=1 python $RS/ipm_m7_m8_fresh.py $HELD $OUT $BP 2   # M7, M8 (about 2 h at B=1000 on 2 cores; B=400 about 50 min)
 python $RS/verify_claims.py $OUT survey/paper                 # M12: LaTeX claims
+python $RS/ipm_human_audit_check.py $OUT                      # M1: two-annotator audit agreement
 python $RS/ipm_m12_docx_numbers.py "$DOCX" $OUT               # M12: Word tables
 python $RS/ipm_m12_reference_audit.py "$DOCX" $OUT/reference_audit.csv   # M12: references (network)
 python $RS/ipm_build_summary.py $OUT

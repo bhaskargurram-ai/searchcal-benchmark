@@ -94,7 +94,7 @@ for g in ["reader_single_call", "reader_prompted_agent", "rl_agent", "all"]:
                 f"{x.true_harm_strict:.2f} [{x.ci_lo:.2f}, {x.ci_hi:.2f}] & {x.true_harm_lenient:.2f}")
 table("audit_hr.tex", "lrrrrrrrr", "Rows & $n$ & T & S & C & G & U & True harm [95\\% CI] & Lenient", rows,
       "LLM-judge audit of harmful flips: questions labelled \\Known{} whose greedy closed-book answer cover-matches but whose answer after "
-      "searching does not (stratified sample, $n=180$). Judge: one LLM (Claude Opus 5.5); no human annotator. T: true harm (closed-book "
+      "searching does not (stratified sample, $n=180$). Judge: one LLM (Claude Opus 5.5); two blind human annotators agree with each other at $\\kappa = 0.914$ and with the judge at $\\kappa = 0.73$--$0.75$ (\\S\\ref{sec:audit}). T: true harm (closed-book "
       "correct, searched answer wrong); S: searched answer also correct (alias, format or synonym the string match missed); C: closed-book "
       "answer not actually correct; G: gold or question problem; U: unsure. True harm $=$ T$/n$ with Wilson interval; lenient $=$ (T+U+G)$/n$.",
       "tab:audit-hr", size="\\small")
@@ -108,7 +108,7 @@ for s in ["cover1_em1", "cover1_em0", "cover0_em0"]:
             y = RM[(RM.stratum == "cover1_em0") & (RM.group == g)].iloc[0]
             rows.append(f"{nm} & {int(y.n)} & {int(y.YES)} & {int(y.NO)} & {int(y.UNSURE)} & {y.p_yes:.2f}")
 table("audit_match.tex", "lrrrrr", "Stratum & $n$ & Correct & Wrong & Unsure & Share correct (decided) [95\\% CI]", rows,
-      "LLM-judge audit of the string-match metric on a stratified sample of 200 answers (one LLM judge; no human annotator). The 20 "
+      "LLM-judge audit of the string-match metric on a stratified sample of 200 answers (one LLM judge; two blind human annotators agree with each other at $\\kappa = 0.960$ and with the judge at $\\kappa = 0.83$--$0.84$, \\S\\ref{sec:audit}). The 20 "
       "wrong cover-match-only answers are all substring false positives (gold aliases such as `in' or `Han' inside unrelated words, or "
       "answers that repeat the question's entities); the three correct answers missed by both metrics are an alias, a spelling variant and "
       "a date format.", "tab:audit-match", size="\\small")

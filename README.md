@@ -12,7 +12,8 @@ under one retriever, corpus and cost accounting, and the literature map that pla
 * `revision_scripts/` + `revision_outputs/`: the CPU chain that recomputes every number, table and check.
 * `survey/`: review protocol, search and screening records and tools, the 179-paper coded corpus,
   and a LaTeX version of the paper (`survey/paper/`).
-* `manuscript/SEARCHCAL_manuscript_IPM.docx`: the submitted manuscript.
+* `manuscript/SEARCHCAL_manuscript_IPM_v4.docx`: the submitted manuscript (revision 4);
+  `manuscript/IPM_Cover_Letter_and_Highlights.docx`: cover letter and highlights.
 * `archive/`: model-generated screening output, kept for provenance only (see `archive/README.md`).
 
 ## Reproduce the paper's numbers
@@ -37,7 +38,7 @@ The first E5 run on OverSearchQA is not included (licence, see `DATA_LICENSE.md`
 | Folder | Contents |
 |---|---|
 | `revision_scripts/` | CPU analysis chain; `verify_claims.py` checks the numbers quoted in the LaTeX against the outputs |
-| `revision_outputs/` | All CSV/JSON outputs; `audits_judged/` holds the correctness-audit labels from **one LLM judge (Claude Opus 5.5), with no human annotator**; `audits/` holds blank templates for human annotation; `pending_gpu_or_human_tasks.md` lists what is still to do |
+| `revision_outputs/` | All CSV/JSON outputs; `audits_judged/` holds the correctness-audit labels of the LLM judge (Claude Opus 5.5); `audits_human/` holds the two blind human annotators' labels for the same 440 rows; `audits/` holds the sampling templates; `pending_gpu_or_human_tasks.md` lists what is still to do |
 | `gpu_bundle/` | GPU experiments G1-G7. G1, G3, G4, G5 and G6 were run by the author on 18 December 2026 (results in `revision_outputs/gpu_v5/`); G2 and G7 were not run |
 | `survey/` | Protocol, screening records, corpus, LaTeX paper |
 
@@ -46,7 +47,7 @@ The first E5 run on OverSearchQA is not included (licence, see `DATA_LICENSE.md`
 Run after `./reproduce.sh` (which writes the frames and the out-of-fold learned-gate file they read):
 
 ```bash
-bash revision_scripts/ipm_cpu_revision.sh [manuscript/SEARCHCAL_manuscript_IPM.docx] [B=1000]
+bash revision_scripts/ipm_cpu_revision.sh [manuscript/SEARCHCAL_manuscript_IPM_v4.docx] [B=1000]
 ```
 
 Everything comes from the released per-question runs; no model is run. The reference audit needs network access
@@ -64,12 +65,28 @@ and PDF figures in `revision_outputs/figures/`, `revision_outputs/cpu_revision_s
 | `ipm_m6_noise.py` | M6 | Label/self-consistency sample overlap; F-vs-H AUROC within U; reliability ceiling of g+ |
 | `ipm_m7_m8_fresh.py` | M7, M8 | Dataset-ID-only gate; rate-targeting thresholds; full-pipeline, question and dataset-cluster bootstraps; harmonised Holm families |
 | `ipm_m12_docx_numbers.py`, `ipm_m12_reference_audit.py` | M12 | Manuscript table numbers against outputs; DOI/arXiv resolution and metadata of every reference |
+| `ipm_human_audit_check.py` | M1 | Recomputes every count and kappa in `tables/human_audit_validation_summary.csv` from the two annotated sheets and the public judge labels |
 | `ipm_build_summary.py`, `ipm_make_bundle.py` | all | Summary JSON, manifest, ZIP bundle |
 
-The blind workbook `revision_outputs/SEARCHCAL_Human_Annotation_Sheet_FILLED_BLIND.xlsx` holds the 440 audited rows
-without any judge column. The matching key, `revision_outputs/audit_key_private.csv`, is written locally and kept out
-of git (`.gitignore`). The same LLM-judge labels are public in `revision_outputs/audits_judged/`, so annotators should
-be asked not to open that folder.
+## Correctness audit: LLM judge and two blind human annotators
+
+The 440 audited rows (S1: 180 harmful flips; S2: 200 string-match disagreements; S3: 60 gold-removed answers) were
+first labelled by an LLM judge (Claude Opus 5.5, `revision_outputs/audits_judged/`). The author then had two human
+annotators, A and B, label all 440 rows in copies of the blind workbook
+`revision_outputs/SEARCHCAL_Human_Annotation_Sheet_FILLED_BLIND.xlsx`, which has no judge column; their sheets
+are in `revision_outputs/audits_human/`. Agreement (`revision_outputs/tables/human_audit_validation_summary.csv`):
+
+| Sample | A vs B | Human vs LLM judge |
+|---|---|---|
+| S1 harmful flips (5 classes) | 174/180, kappa 0.914 [0.833, 0.971] | A 0.732, B 0.752 (binary true harm: 0.836, 0.883) |
+| S2 match disagreements (YES/NO/UNSURE) | 197/200, kappa 0.960 [0.908, 1.000] | A 0.836, B 0.825 |
+| S3 gold in retrieved passages (YES/NO) | 60/60, kappa 1.000 | not compared (the judge also used ABSTAIN/UNSURE) |
+
+`python revision_scripts/ipm_human_audit_check.py` checks that both sheets hold the same rows and item cells as the
+blind workbook and recomputes all 14 counts and kappas (14/14 reproduce; bootstrap CI ends within 0.01). It also
+reports that the two annotators' free-text notes are word-for-word identical on 62 of 440 rows (6 of the 258 notes
+of eight or more words). The judge key `revision_outputs/audit_key_private.csv` is local and gitignored; the same
+labels are public in `audits_judged/`.
 
 ## Literature screening, as executed
 

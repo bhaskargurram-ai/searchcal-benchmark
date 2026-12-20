@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.0.0-ipm, final (20 December 2026)
+
+- Manuscript replaced by revision 4 (`manuscript/SEARCHCAL_manuscript_IPM_v4.docx`); cover letter and highlights
+  added (`manuscript/IPM_Cover_Letter_and_Highlights.docx`).
+- Correctness audit: the two human annotators' sheets for all 440 rows (`revision_outputs/audits_human/`), the
+  agreement summary (`revision_outputs/tables/human_audit_validation_summary.csv`) and a script that recomputes
+  it from released files (`revision_scripts/ipm_human_audit_check.py`). README, PROTOCOL (section 14), the
+  pending-task list and the LaTeX audit text no longer say that no human annotated the audit.
+- CPU analyses for IP&M Major Comments M1-M8 and M12 (`revision_scripts/ipm_*`, outputs in `revision_outputs/`).
+
 ## v1.0.0-ipm (19 December 2026)
 
 First release of this repository, accompanying the manuscript submitted to
