@@ -68,6 +68,8 @@ def _policy(p: str) -> str:
         if any(m in tail for m in ("</information>", "</result>", "<|end_of_documents|>", "</context>", "<conclusion>")):
             return " <answer> Paris </answer>"
         return " <|begin_of_query|> capital city <|end_of_query|>" if "begin_of_query" in p else " <search> capital city </search>"
+    if "CORRECT, INCORRECT or UNSURE" in p:
+        return "CORRECT" if len(p) % 3 else "INCORRECT"
     if "Reply with only a number" in p:
         return "80"
     if "Reply with only Yes or No" in p:

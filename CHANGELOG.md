@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (21 December 2026)
+
+- TACL revision, Round 4: CPU experiments (`revision_scripts/r4_cpu_tacl.py`, tables `r4_*`), results document
+  `revision_outputs/TACL_R4_RESULTS.md`, GPU kit r4 (jobs 05-09 in `runpod_gpu_kit/`, data in `runpod_gpu_kit/data/r4/`),
+  ingestion script `revision_scripts/r4_gpu_ingest.py`, blind annotation sheet for 200 judged questions.
+
 ## v1.0.2-ipm (21 December 2026)
 
 - Manuscript revision 5 (`manuscript/SEARCHCAL_manuscript_IPM_v5.docx`, and a tracked-changes copy against

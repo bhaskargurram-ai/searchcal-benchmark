@@ -12,9 +12,11 @@ revision_outputs/**/*.pkl
 
 # IP&M CPU revision: private audit key (never commit) and the build artefact
 revision_outputs/audit_key_private.csv
+revision_outputs/r4_human200_key_private.csv
 searchcal_cpu_revision_bundle.zip
 searchcal_cpu_round2_bundle.zip
 searchcal_runpod_gpu_kit.zip
+searchcal_runpod_gpu_kit_r4.zip
 runpod_gpu_kit/wts/
 runpod_gpu_kit/outputs*/
 runpod_gpu_kit/work*/

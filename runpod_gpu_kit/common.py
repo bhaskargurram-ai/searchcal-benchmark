@@ -34,7 +34,12 @@ READERS = {"qwen": ("qwen2.5-7b-it", "Qwen/Qwen2.5-7B-Instruct"), "llama": ("lla
 AGENTS = {"research": ("research-7b", "agentrl/ReSearch-Qwen-7B-Instruct"),
           "r1searcher": ("r1searcher-7b", "XXsongLALA/Qwen-2.5-7B-base-RAG-RL"),
           "stepsearch": ("stepsearch-7b", "Zill1/StepSearch-7B-Base"),
-          "searchr1": ("searchr1-7b", "PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo")}
+          "searchr1": ("searchr1-7b", "PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo"),
+          "zerosearch": ("zerosearch-7b", "Alibaba-NLP/ZeroSearch_wiki_V2_Qwen2.5_7B"),
+          "hiprag": ("hiprag-7b", "qualidea1217/Qwen2.5-7B-Instruct-GRPO-HiPRAG"),
+          "asearcher": ("asearcher-7b", "inclusionAI/ASearcher-Local-7B")}      # the seven E1 checkpoints (configs/e1_main.yaml)
+R4 = os.path.join(DATA, "r4")
+JUDGE = os.environ.get("SC_JUDGE", "Qwen/Qwen2.5-72B-Instruct-AWQ")
 
 
 # ------------------------------------------------------------------ io
@@ -58,12 +63,13 @@ def jl_write(path, rows):
 
 def questions(split):
     """The exact question sets of the paper: 'main' (3,000 E1 questions), 'fresh' (3,000 G6 questions),
-    'subset600' (100 per dataset, seed 0) and 'latency200' (stratified, seed 0)."""
+    'subset600' (100 per dataset, seed 0), 'latency200' (stratified, seed 0) and 'judge600' (Round 4)."""
     from wts.data import Example
 
-    rows = jl_read(os.path.join(DATA, f"questions_{'main' if split in ('subset600', 'latency200') else split}.jsonl.gz"))
-    if split in ("subset600", "latency200"):
-        keep = set(json.load(open(os.path.join(DATA, f"{split}_ids.json"))))
+    sub = {"subset600": "subset600_ids.json", "latency200": "latency200_ids.json", "judge600": os.path.join("r4", "judge600_ids.json")}
+    rows = jl_read(os.path.join(DATA, f"questions_{'fresh' if split == 'fresh' else 'main'}.jsonl.gz"))
+    if split in sub:
+        keep = set(json.load(open(os.path.join(DATA, sub[split]))))
         rows = [r for r in rows if r["id"] in keep]
     return [Example(id=r["id"], question=r["question"], answers=r["answers"], dataset=r["dataset"], meta=r.get("meta", {}))
             for r in rows]

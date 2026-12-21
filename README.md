@@ -103,6 +103,18 @@ samples with texts; agent direct-answer and BM25 controls; per-question latency)
 `package_outputs.sh` and a CPU dry run (`SC_MOCK=1`). `python revision_scripts/r3_build_runpod_kit.py .` fills its
 `data/`, copies `src/wts` in and writes `searchcal_runpod_gpu_kit.zip` (not tracked). See `runpod_gpu_kit/RUNPOD_README.md`.
 
+### TACL revision, Round 4 (CPU results and GPU kit r4)
+
+`revision_outputs/TACL_R4_RESULTS.md` reports the nine experiments of the TACL revision plan.
+`revision_scripts/r4_cpu_tacl.py` ran the CPU ones (D-feature ablation, QPP gates against dataset-ID and matched
+random gates, five-seed refits, whole-word gain labels for every signal, closed-book accuracy of all seven agents) into
+`revision_outputs/tables/r4_*` and `revision_outputs/r4_cpu_summary.json`. The GPU ones (repeated retrieval answers,
+exact-index gain labels, a judged 600-question subsample, agents with no call allowed, a tuned FLARE / DRAGIN-lite
+sweep, and optionally R1-Searcher on its own stack) are jobs 05-09 of `runpod_gpu_kit/` (kit `r4-1`, built by
+`revision_scripts/r4_build_kit_data.py` and `r4_build_runpod_kit.py`); `revision_scripts/r4_gpu_ingest.py` turns the
+returned `runpod_gpu_outputs_r4.zip` into `revision_outputs/tables/r4g_*`. `revision_outputs/r4_human200_annotation_sheet.xlsx`
+is an optional blind sheet for a second human pass on 200 of the 600 judged questions.
+
 ### Round 3 GPU results (RunPod, 1 x A100-SXM4-80GB, 0.91 GPU-hours logged)
 
 `revision_outputs/runpod_r3/` holds the unpacked `runpod_gpu_outputs.zip` (kit r3-1, built from commit 4863314; every

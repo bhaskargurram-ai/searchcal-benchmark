@@ -1,4 +1,37 @@
-# SEARCHCAL Round 3: RunPod GPU kit
+# SEARCHCAL RunPod GPU kit (r4: TACL revision)
+
+**Round 4 (this kit, `r4-1`)** adds five jobs for the TACL revision. Run them with `bash run_all_gpu.sh` (jobs 05-08;
+job 09 is optional) and bring back **`runpod_gpu_outputs_r4.zip`**. Setup is the same as Round 3 (section 2 below):
+the same pod, volume and data. If you kept the Round 3 volume, skip straight to `bash run_all_gpu.sh`.
+
+| Job | Script | TACL item | What it produces | Est. A100 time |
+|---|---|---|---|---|
+| 05 | `05_rag_draws.py` | A1, A3 | Both readers, 3,000 main + 3,000 fresh questions, single-retrieval prompt: on the archived top-5 passages one greedy answer (drift check) and **8 answers at T = 1** (p1); on the **exact-index** top-5 one greedy answer (`--exact-draws` adds 8 samples). Every text saved with cover and whole-word scores. | 0.5-1 h |
+| 06 | `06_judge_subsample.py` | A2 | Fixed-rubric judge (open weights, default `Qwen/Qwen2.5-72B-Instruct-AWQ`, `SC_JUDGE` to change) on (i) 529 human-labelled audit answers, to validate it, and (ii) the 600-question subsample: a0, a1, the 8 closed-book samples of set A and (after job 05) a1 on the exact index, both readers. | 0.5-1 h (incl. a ~40 GB download) |
+| 07 | `07_agents_budget0.py` | A4 | All seven RL checkpoints with their own protocol and **no search call allowed** (B = 0, the E4 cap mechanism) on the 3,000 main questions. | 1-1.5 h (mostly downloads) |
+| 08 | `08_flare_dragin_sweep.py` | A6 | FLARE theta 0.1-0.9 and DRAGIN-lite theta 0.5-2.5 (nine each) on the 3,000 main questions, both readers; theta frozen by U = acc - 0.1 calls; the frozen theta once on the 3,000 fresh questions. | 4-8 h |
+| 09 | `09_build_r1searcher_native_index.py` | A5 (optional) | Builds R1-Searcher's own stack (BGE-large-en-v1.5 over the 2019 KILT Wikipedia, 100-word passages, IVF-PQ) and runs R1-Searcher on it and on the shared E5 stack for the 600 subset questions (via job 03). Needs ~250 GB free in `SC_DATA`. | 4-8 h |
+
+Default run (05-08): about **7-11 A100-hours**. Order matters only for 06, which picks up job 05's exact-index
+answers if they exist. Every job is resumable; a finished job leaves `outputs/.done_<job>`.
+
+Notes on Round 4:
+* **Judge.** The judge is an open-weights model so the labels can be reproduced. Its agreement with the two human
+  annotators on the 529 audit answers they agree on is reported first, so a reader can weigh the judged AUROCs.
+  The rubric is in `06_judge_subsample.py`.
+* **Human annotation (optional).** `data/r4/human200_ids.json` lists 200 of the 600 questions, stratified by
+  dataset, for a second human pass; the blind sheet is `revision_outputs/r4_human200_annotation_sheet.xlsx` in the
+  repository (no pod needed).
+* **R1-Searcher native stack (job 09).** The KILT knowledge source is split into passages of at most 100 words with
+  the page title; R1-Searcher's exact passage splitting may differ, so the result is "R1-Searcher on a BGE-large +
+  KILT-2019 stack", reported as such. StepSearch needs no native run: it was trained on a MuSiQue-derived corpus but
+  evaluated on E5 + Wikipedia-2018, which is the shared stack already used.
+* **Mock dry run.** `SC_MOCK=1 bash run_all_gpu.sh 05 06 07 08 09` runs every code path on CPU in about 3 minutes
+  (numbers meaningless). The repository's `revision_scripts/r4_gpu_ingest.py` reads the returned ZIP.
+
+---
+
+# Round 3 jobs (01-04, already run; kept for reference)
 
 Four GPU jobs answer the review points the CPU analyses cannot. The kit is self-contained: it carries the paper's
 question sets, the `wts` package that produced the original runs (same prompts, retriever and agent wrappers), and
@@ -114,7 +147,7 @@ Each agent's native stack, as published:
 * **Mean-logprob gate:** decides live with the paper's frozen threshold (`data/gate_params.json`).
 * **Learned necessity gate:** pays for its real feature calls (draft + verbal-confidence prompt + need-search prompt), plus one prefill pass standing in for the hidden-state probe. Its retrieve/skip decision is the released cross-validated decision for that question (`data/latency200_decisions.json`). The sklearn model itself takes microseconds on CPU.
 
-## 5. Bring back exactly this file: `runpod_gpu_outputs.zip`
+## 5. Bring back exactly this file: `runpod_gpu_outputs.zip` (Round 4: `runpod_gpu_outputs_r4.zip`)
 
 `package_outputs.sh` (run automatically at the end) zips only these. With the `native` arm, `outputs/agent_controls/r1searcher__native.jsonl.gz` is added.
 

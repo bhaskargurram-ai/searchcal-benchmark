@@ -1,0 +1,729 @@
+{
+ "A2": {
+  "necessity_auroc_range_main": {
+   "cover (archived samples)": [
+    0.5,
+    0.897
+   ],
+   "cover (re-drawn set A)": [
+    0.492,
+    0.897
+   ],
+   "wb (re-drawn set A)": [
+    0.486,
+    0.9
+   ]
+  },
+  "gain_auroc_range_all_signals": {
+   "main cover": [
+    0.491,
+    0.688
+   ],
+   "main wb": [
+    0.486,
+    0.688
+   ],
+   "fresh cover": [
+    0.487,
+    0.678
+   ],
+   "fresh wb": [
+    0.484,
+    0.678
+   ]
+  },
+  "gplus_agreement_cover_vs_wb": [
+   {
+    "split": "main",
+    "reader": "Qwen2.5-7B-Instruct",
+    "gplus_agreement_cover_vs_wb": 0.9937
+   },
+   {
+    "split": "fresh",
+    "reader": "Qwen2.5-7B-Instruct",
+    "gplus_agreement_cover_vs_wb": 0.9963
+   },
+   {
+    "split": "main",
+    "reader": "Llama-3.1-8B-Instruct",
+    "gplus_agreement_cover_vs_wb": 0.993
+   },
+   {
+    "split": "fresh",
+    "reader": "Llama-3.1-8B-Instruct",
+    "gplus_agreement_cover_vs_wb": 0.9947
+   }
+  ]
+ },
+ "A4_archived_closed_book": [
+  {
+   "agent": "asearcher-7b",
+   "n": 3000,
+   "cb_cover": 0.217,
+   "cb_cover_lo": 0.2037,
+   "cb_cover_hi": 0.2313,
+   "cb_wb": 0.2117,
+   "search_cover": 0.451,
+   "search_minus_cb_pts": 23.4
+  },
+  {
+   "agent": "hiprag-7b",
+   "n": 3000,
+   "cb_cover": 0.2223,
+   "cb_cover_lo": 0.2087,
+   "cb_cover_hi": 0.236,
+   "cb_wb": 0.215,
+   "search_cover": 0.5377,
+   "search_minus_cb_pts": 31.5333
+  },
+  {
+   "agent": "r1searcher-7b",
+   "n": 3000,
+   "cb_cover": 0.211,
+   "cb_cover_lo": 0.1963,
+   "cb_cover_hi": 0.225,
+   "cb_wb": 0.203,
+   "search_cover": 0.437,
+   "search_minus_cb_pts": 22.6
+  },
+  {
+   "agent": "research-7b",
+   "n": 3000,
+   "cb_cover": 0.217,
+   "cb_cover_lo": 0.2037,
+   "cb_cover_hi": 0.2313,
+   "cb_wb": 0.2107,
+   "search_cover": 0.4453,
+   "search_minus_cb_pts": 22.8333
+  },
+  {
+   "agent": "searchr1-7b",
+   "n": 3000,
+   "cb_cover": 0.219,
+   "cb_cover_lo": 0.2047,
+   "cb_cover_hi": 0.2333,
+   "cb_wb": 0.2137,
+   "search_cover": 0.4357,
+   "search_minus_cb_pts": 21.6667
+  },
+  {
+   "agent": "stepsearch-7b",
+   "n": 3000,
+   "cb_cover": 0.2247,
+   "cb_cover_lo": 0.2107,
+   "cb_cover_hi": 0.2387,
+   "cb_wb": 0.2193,
+   "search_cover": 0.408,
+   "search_minus_cb_pts": 18.3333
+  },
+  {
+   "agent": "zerosearch-7b",
+   "n": 3000,
+   "cb_cover": 0.2333,
+   "cb_cover_lo": 0.22,
+   "cb_cover_hi": 0.2477,
+   "cb_wb": 0.229,
+   "search_cover": 0.3733,
+   "search_minus_cb_pts": 14.0
+  }
+ ],
+ "A7": {
+  "p0_only_ceiling_gain_auroc": {
+   "Qwen2.5-7B-Instruct": 0.5765,
+   "Llama-3.1-8B-Instruct": 0.541
+  },
+  "gain_gates_within_std_main_oof_auroc": [
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Gain, GBT (pre-specified)",
+    "main_oof_auroc_gain": 0.72,
+    "main_oof_auroc_gain_within": 0.615
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Gain, LR",
+    "main_oof_auroc_gain": 0.627,
+    "main_oof_auroc_gain_within": 0.601
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Gain, GBT (pre-specified)",
+    "main_oof_auroc_gain": 0.641,
+    "main_oof_auroc_gain_within": 0.585
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Gain, LR",
+    "main_oof_auroc_gain": 0.606,
+    "main_oof_auroc_gain_within": 0.596
+   }
+  ],
+  "gain_gates_without_question_surface_main_oof_auroc": [
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Gain, GBT (pre-specified)",
+    "main_oof_auroc_gain": 0.62,
+    "main_oof_auroc_gain_within": 0.599
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Gain, LR",
+    "main_oof_auroc_gain": 0.601,
+    "main_oof_auroc_gain_within": 0.575
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Gain, GBT (pre-specified)",
+    "main_oof_auroc_gain": 0.565,
+    "main_oof_auroc_gain_within": 0.546
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Gain, LR",
+    "main_oof_auroc_gain": 0.596,
+    "main_oof_auroc_gain_within": 0.585
+   }
+  ],
+  "largest_fresh_drop_vs_full_D_pts": {
+   "reader": "Llama-3.1-8B-Instruct",
+   "gate": "Necessity, LR",
+   "variant": "full D, standardised within dataset",
+   "d_vs_full_D_pts": -2.766666666666667,
+   "d_vs_full_D_lo": -3.6666666666666665,
+   "d_vs_full_D_hi": -1.8333333333333333
+  }
+ },
+ "A8_fresh": {
+  "matched random (per-dataset rates)": [
+   0.47,
+   5.4
+  ],
+  "matched random (overall rate)": [
+   0.8,
+   7.31
+  ],
+  "dataset-ID gate (gain), natural rate": [
+   -4.27,
+   3.47
+  ],
+  "dataset-ID gate (necessity), natural rate": [
+   -6.6,
+   3.2
+  ],
+  "best dataset-ID gate at the same overall rate": [
+   -1.74,
+   2.71
+  ],
+  "always retrieve": [
+   -8.0,
+   -0.2
+  ]
+ },
+ "A8_fresh_any_ci_above_zero": {
+  "matched random (per-dataset rates)": [
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "top-1 score",
+    "d_pts": 1.9,
+    "d_lo": 1.31,
+    "d_hi": 2.5
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "top-1 minus top-2 margin",
+    "d_pts": 0.7,
+    "d_lo": 0.09,
+    "d_hi": 1.35
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "mean of top-10",
+    "d_pts": 0.98,
+    "d_lo": 0.33,
+    "d_hi": 1.63
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "SD of top-10",
+    "d_pts": 4.31,
+    "d_lo": 3.38,
+    "d_hi": 5.23
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "SD of top-100",
+    "d_pts": 2.53,
+    "d_lo": 1.78,
+    "d_hi": 3.24
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "NQC",
+    "d_pts": 2.72,
+    "d_lo": 1.89,
+    "d_hi": 3.5
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "WIG top-5",
+    "d_pts": 1.6,
+    "d_lo": 0.85,
+    "d_hi": 2.37
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "WIG top-10",
+    "d_pts": 1.23,
+    "d_lo": 0.48,
+    "d_hi": 2.0
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 4.21,
+    "d_lo": 3.45,
+    "d_hi": 4.97
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D only",
+    "d_pts": 3.55,
+    "d_lo": 2.8,
+    "d_hi": 4.32
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 5.4,
+    "d_lo": 4.56,
+    "d_hi": 6.25
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D only",
+    "d_pts": 3.54,
+    "d_lo": 2.63,
+    "d_hi": 4.41
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "top-1 score",
+    "d_pts": 1.18,
+    "d_lo": 0.45,
+    "d_hi": 1.95
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "top-1 minus top-2 margin",
+    "d_pts": 1.53,
+    "d_lo": 0.69,
+    "d_hi": 2.35
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "SD of top-10",
+    "d_pts": 3.24,
+    "d_lo": 2.36,
+    "d_hi": 4.12
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "SD of top-100",
+    "d_pts": 2.08,
+    "d_lo": 1.18,
+    "d_hi": 2.93
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "NQC",
+    "d_pts": 2.36,
+    "d_lo": 1.47,
+    "d_hi": 3.21
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 3.23,
+    "d_lo": 2.35,
+    "d_hi": 4.05
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain LR, D only",
+    "d_pts": 1.93,
+    "d_lo": 1.11,
+    "d_hi": 2.71
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 3.18,
+    "d_lo": 2.31,
+    "d_hi": 4.03
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain HGB, D only",
+    "d_pts": 2.35,
+    "d_lo": 1.44,
+    "d_hi": 3.24
+   }
+  ],
+  "matched random (overall rate)": [
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "top-1 score",
+    "d_pts": 4.33,
+    "d_lo": 3.57,
+    "d_hi": 5.05
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "top-1 minus top-2 margin",
+    "d_pts": 0.8,
+    "d_lo": 0.18,
+    "d_hi": 1.45
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "mean of top-10",
+    "d_pts": 3.81,
+    "d_lo": 2.99,
+    "d_hi": 4.67
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "SD of top-10",
+    "d_pts": 4.82,
+    "d_lo": 3.86,
+    "d_hi": 5.74
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "SD of top-100",
+    "d_pts": 4.11,
+    "d_lo": 3.31,
+    "d_hi": 4.87
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "NQC",
+    "d_pts": 4.27,
+    "d_lo": 3.39,
+    "d_hi": 5.08
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "WIG top-5",
+    "d_pts": 3.13,
+    "d_lo": 2.34,
+    "d_hi": 3.93
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "WIG top-10",
+    "d_pts": 2.78,
+    "d_lo": 1.98,
+    "d_hi": 3.58
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 6.47,
+    "d_lo": 5.64,
+    "d_hi": 7.33
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D only",
+    "d_pts": 5.55,
+    "d_lo": 4.68,
+    "d_hi": 6.42
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 7.31,
+    "d_lo": 6.38,
+    "d_hi": 8.24
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D only",
+    "d_pts": 5.49,
+    "d_lo": 4.53,
+    "d_hi": 6.45
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "top-1 score",
+    "d_pts": 2.42,
+    "d_lo": 1.53,
+    "d_hi": 3.28
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "top-1 minus top-2 margin",
+    "d_pts": 1.68,
+    "d_lo": 0.84,
+    "d_hi": 2.5
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "mean of top-10",
+    "d_pts": 1.72,
+    "d_lo": 0.82,
+    "d_hi": 2.62
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "SD of top-10",
+    "d_pts": 3.65,
+    "d_lo": 2.77,
+    "d_hi": 4.55
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "SD of top-100",
+    "d_pts": 3.14,
+    "d_lo": 2.19,
+    "d_hi": 4.02
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "NQC",
+    "d_pts": 3.39,
+    "d_lo": 2.44,
+    "d_hi": 4.28
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "WIG top-5",
+    "d_pts": 1.87,
+    "d_lo": 0.95,
+    "d_hi": 2.83
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "WIG top-10",
+    "d_pts": 1.61,
+    "d_lo": 0.68,
+    "d_hi": 2.51
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 4.29,
+    "d_lo": 3.33,
+    "d_hi": 5.19
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain LR, D only",
+    "d_pts": 3.14,
+    "d_lo": 2.23,
+    "d_hi": 4.0
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 4.08,
+    "d_lo": 3.15,
+    "d_hi": 4.99
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain HGB, D only",
+    "d_pts": 3.26,
+    "d_lo": 2.28,
+    "d_hi": 4.17
+   }
+  ],
+  "dataset-ID gate (gain), natural rate": [
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "top-1 score",
+    "d_pts": 2.63,
+    "d_lo": 1.6,
+    "d_hi": 3.63
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "mean of top-10",
+    "d_pts": 1.73,
+    "d_lo": 0.73,
+    "d_hi": 2.8
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "SD of top-10",
+    "d_pts": 3.43,
+    "d_lo": 2.17,
+    "d_hi": 4.7
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "SD of top-100",
+    "d_pts": 3.47,
+    "d_lo": 2.33,
+    "d_hi": 4.53
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "NQC",
+    "d_pts": 3.37,
+    "d_lo": 2.2,
+    "d_hi": 4.43
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "WIG top-5",
+    "d_pts": 1.53,
+    "d_lo": 0.43,
+    "d_hi": 2.67
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "WIG top-10",
+    "d_pts": 1.97,
+    "d_lo": 0.9,
+    "d_hi": 3.13
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 2.2,
+    "d_lo": 1.2,
+    "d_hi": 3.17
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 3.03,
+    "d_lo": 2.0,
+    "d_hi": 4.1
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain HGB, D only",
+    "d_pts": 2.03,
+    "d_lo": 0.93,
+    "d_hi": 3.1
+   }
+  ],
+  "dataset-ID gate (necessity), natural rate": [
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "top-1 score",
+    "d_pts": 3.2,
+    "d_lo": 2.2,
+    "d_hi": 4.17
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "top-1 minus top-2 margin",
+    "d_pts": 1.73,
+    "d_lo": 0.67,
+    "d_hi": 2.9
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "mean of top-10",
+    "d_pts": 1.87,
+    "d_lo": 0.8,
+    "d_hi": 2.9
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "SD of top-100",
+    "d_pts": 2.07,
+    "d_lo": 1.0,
+    "d_hi": 3.13
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "NQC",
+    "d_pts": 1.2,
+    "d_lo": 0.07,
+    "d_hi": 2.27
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "WIG top-5",
+    "d_pts": 1.6,
+    "d_lo": 0.53,
+    "d_hi": 2.67
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "WIG top-10",
+    "d_pts": 1.27,
+    "d_lo": 0.27,
+    "d_hi": 2.3
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 3.17,
+    "d_lo": 2.1,
+    "d_hi": 4.17
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D only",
+    "d_pts": 2.37,
+    "d_lo": 1.3,
+    "d_hi": 3.4
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 1.3,
+    "d_lo": 0.2,
+    "d_hi": 2.4
+   }
+  ],
+  "best dataset-ID gate at the same overall rate": [
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 1.62,
+    "d_lo": 0.85,
+    "d_hi": 2.45
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D + QPP",
+    "d_pts": 2.71,
+    "d_lo": 1.74,
+    "d_hi": 3.67
+   },
+   {
+    "reader": "Qwen2.5-7B-Instruct",
+    "gate": "Learned gain HGB, D only",
+    "d_pts": 1.12,
+    "d_lo": 0.12,
+    "d_hi": 2.16
+   },
+   {
+    "reader": "Llama-3.1-8B-Instruct",
+    "gate": "Learned gain LR, D + QPP",
+    "d_pts": 1.45,
+    "d_lo": 0.5,
+    "d_hi": 2.39
+   }
+  ],
+  "always retrieve": []
+ },
+ "A9": {
+  "acc_sd_pts_range": [
+   0.04,
+   0.95
+  ],
+  "calls_sd_range": [
+   0.012,
+   0.061
+  ],
+  "max_d_vs_always_over_seeds": 0.13
+ }
+}

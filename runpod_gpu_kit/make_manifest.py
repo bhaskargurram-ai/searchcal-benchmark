@@ -11,7 +11,7 @@ import platform
 import common as K
 
 files = []
-for d in ("qpp_scores", "disjoint_sc", "agent_controls", "latency"):
+for d in ("qpp_scores", "disjoint_sc", "agent_controls", "latency", "rag_draws", "judge", "agents_b0", "sweep"):
     p = os.path.join(K.OUT, d)
     for f in sorted(os.listdir(p)) if os.path.isdir(p) else []:
         fp = os.path.join(p, f)

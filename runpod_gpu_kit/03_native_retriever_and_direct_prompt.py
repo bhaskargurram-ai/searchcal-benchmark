@@ -69,7 +69,7 @@ retr = {}
 for arm in todo_arms:
     rk = "e5" if arm.startswith("e5") else arm
     if rk not in retr:
-        if rk == "native":   # BGE query instruction instead of e5's "query: " prefix (as gpu_bundle/g2_native_retriever.py)
+        if rk == "native" and not K.MOCK:   # BGE query instruction instead of e5's "query: " prefix (as gpu_bundle/g2_native_retriever.py)
             import numpy as np
             from wts import retrieval as R
             def _q(self, qs, bs=256):
