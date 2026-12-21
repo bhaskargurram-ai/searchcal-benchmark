@@ -1,0 +1,143 @@
+{
+ "created_utc": "2026-12-21T01:02:29.264038+00:00",
+ "note": "Rebuilt off-pod: the pod was stopped before its own runpod_manifest.json was copied out. Files, rows and SHA-256 are computed from the pod's final backup of outputs/ (taken after all four jobs finished). Library versions are taken from the pod's install log.",
+ "kit_version": "r3-1",
+ "kit_built_from_commit": "4863314c9d6b9985366ccbc1c3e6073e717263af",
+ "jobs_done": [
+  "01",
+  "02",
+  "03",
+  "04"
+ ],
+ "gpu": {
+  "gpus": [
+   {
+    "name": "NVIDIA A100-SXM4-80GB",
+    "memory": "81920 MiB"
+   }
+  ],
+  "driver": "595.112.07"
+ },
+ "python": "3.11",
+ "libraries": {
+  "torch": "2.14.0+cu130",
+  "vllm": "0.34.0",
+  "transformers": "not recorded (manifest rebuilt off-pod from the pod's install log)",
+  "sentence_transformers": "6.3.0",
+  "faiss": "1.16.1 (faiss-cpu)",
+  "pyserini": "1.6.0",
+  "numpy": "not recorded (manifest rebuilt off-pod from the pod's install log)"
+ },
+ "total_logged_gpu_hours": 0.914,
+ "timing_records": 15,
+ "files": [
+  {
+   "path": "outputs/qpp_scores/e3_gold_in_topk.jsonl.gz",
+   "bytes": 283923,
+   "rows": 56000,
+   "sha256": "67ad0be990fe3a0371e484618c833c8675c963ce2d641fd064ac8b82f9688c9c"
+  },
+  {
+   "path": "outputs/qpp_scores/fresh_e5_scores.jsonl.gz",
+   "bytes": 859886,
+   "rows": 3000,
+   "sha256": "216065c6dd7a32f35a26e69a9dea5569c8f66c665a92898d8260c4426e0e772c"
+  },
+  {
+   "path": "outputs/qpp_scores/main_e5_scores.jsonl.gz",
+   "bytes": 859174,
+   "rows": 3000,
+   "sha256": "57f1f0840d5e8bb40d65938a094878c89fed0a7c01c6a53d262c1fa86a98647e"
+  },
+  {
+   "path": "outputs/disjoint_sc/llama_main_8samples.jsonl.gz",
+   "bytes": 446797,
+   "rows": 3000,
+   "sha256": "4b472eff3bcaf1eb101bb0969240e6255831cb5a66411745342f280e741d05e4"
+  },
+  {
+   "path": "outputs/disjoint_sc/qwen_main_8samples.jsonl.gz",
+   "bytes": 306678,
+   "rows": 3000,
+   "sha256": "571ce3cdac2c992f254f07a9c9054603b55e922fe58cb26f6604c0002418e9c2"
+  },
+  {
+   "path": "outputs/agent_controls/r1searcher__bm25.jsonl.gz",
+   "bytes": 207760,
+   "rows": 600,
+   "sha256": "76f9516b19c6efa2f83f80c48e647607518e0af2e20af0ae8c0c8e0cc47a97e7"
+  },
+  {
+   "path": "outputs/agent_controls/r1searcher__e5_baseline.jsonl.gz",
+   "bytes": 205953,
+   "rows": 600,
+   "sha256": "17ba957cae0d61daeed582481f229ff127e20a90a1d6f7ae85eeddad5e8582ca"
+  },
+  {
+   "path": "outputs/agent_controls/r1searcher__e5_direct.jsonl.gz",
+   "bytes": 203115,
+   "rows": 600,
+   "sha256": "d3b74df4aeed9a46ce9dd9ffef5c49247188606b4b8114474e38d228b3f6d51f"
+  },
+  {
+   "path": "outputs/agent_controls/research__bm25.jsonl.gz",
+   "bytes": 215157,
+   "rows": 600,
+   "sha256": "f71b652ca15fc1e00d45087a37bcc1ed065c93f7861d2f3279ea5d4532ea95c5"
+  },
+  {
+   "path": "outputs/agent_controls/research__e5_baseline.jsonl.gz",
+   "bytes": 211691,
+   "rows": 600,
+   "sha256": "28cb25e51b3412bd363bb00922ddec58ce3b893e22b9dd5cae800cd25ecd84bf"
+  },
+  {
+   "path": "outputs/agent_controls/research__e5_direct.jsonl.gz",
+   "bytes": 200746,
+   "rows": 600,
+   "sha256": "14b656ca47a1a4a64c77b674233307779912ce92627629c682d534c931f78dc9"
+  },
+  {
+   "path": "outputs/agent_controls/stepsearch__bm25.jsonl.gz",
+   "bytes": 159067,
+   "rows": 600,
+   "sha256": "b1e482c874382d0a4fe484de640eb776054c20f82875f20e0d64346ccdfbd365"
+  },
+  {
+   "path": "outputs/agent_controls/stepsearch__e5_baseline.jsonl.gz",
+   "bytes": 161079,
+   "rows": 600,
+   "sha256": "f72179355883f60f1e9f6fa7e9b9e4d3756425fa7e5991e63f119b41f34afb9b"
+  },
+  {
+   "path": "outputs/agent_controls/stepsearch__e5_direct.jsonl.gz",
+   "bytes": 156466,
+   "rows": 600,
+   "sha256": "b956a1c0cc32c239cc19ceb0f6857534be7c4d4cb2bb45a509a6eb029f41e108"
+  },
+  {
+   "path": "outputs/latency/_per_question_qwen.csv",
+   "bytes": 205783,
+   "rows": 1200,
+   "sha256": "1315404c72d023834992a6dc0a00cc71dcf8699614c819de5e8325bea0bd6ee9"
+  },
+  {
+   "path": "outputs/latency/_per_question_searchr1.csv",
+   "bytes": 32921,
+   "rows": 200,
+   "sha256": "5cf6eaf97f0bf722ff6465ab2116140cb2bf7e30abfdad11e868db35cd3c9770"
+  },
+  {
+   "path": "outputs/latency/latency_per_question.csv",
+   "bytes": 238597,
+   "rows": 1400,
+   "sha256": "be64b533b46552142670479642c27c5a76dbf318e5e3de858456d3b5a3158682"
+  },
+  {
+   "path": "outputs/latency/latency_summary.csv",
+   "bytes": 1468,
+   "rows": 7,
+   "sha256": "244e91744636b5042ffcc7f07e3d9a68cb203abb9cc0b3a703921b919f26c2d4"
+  }
+ ]
+}

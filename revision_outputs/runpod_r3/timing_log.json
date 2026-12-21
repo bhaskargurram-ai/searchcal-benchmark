@@ -1,0 +1,360 @@
+[
+ {
+  "script": "01_qpp_retrieval_scores",
+  "job": "exact e5 search, main + fresh",
+  "start_utc": "2026-12-20T23:53:59.996489+00:00",
+  "end_utc": "2026-12-20T23:54:59.605802+00:00",
+  "wall_s": 59.58,
+  "gpu_hours": 0.0165,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 6000,
+  "amortised_ms_per_question": 9.93,
+  "query_encoding_ms_per_question": 1.329,
+  "corpus_vectors": 21015324,
+  "scan_s": 51.6,
+  "chunk": 1000000
+ },
+ {
+  "script": "01_qpp_retrieval_scores",
+  "job": "e3 gold-in-top-k lookup",
+  "start_utc": "2026-12-20T23:55:00.743704+00:00",
+  "end_utc": "2026-12-20T23:55:34.519173+00:00",
+  "wall_s": 33.74,
+  "gpu_hours": 0.0094,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 56000,
+  "amortised_ms_per_question": 0.6,
+  "e5_row_offset": 0,
+  "distinct_passages_looked_up": 133547
+ },
+ {
+  "script": "02_disjoint_self_consistency",
+  "job": "qwen: 16 samples + greedy, 3000 questions",
+  "start_utc": "2026-12-20T23:55:44.281751+00:00",
+  "end_utc": "2026-12-21T00:01:48.167945+00:00",
+  "wall_s": 363.86,
+  "gpu_hours": 0.1011,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 3000,
+  "amortised_ms_per_question": 121.29,
+  "reader": "qwen2.5-7b-it",
+  "samples_per_question": 16,
+  "seed": 20261220
+ },
+ {
+  "script": "02_disjoint_self_consistency",
+  "job": "llama: 16 samples + greedy, 3000 questions",
+  "start_utc": "2026-12-21T00:01:52.829808+00:00",
+  "end_utc": "2026-12-21T00:05:46.702277+00:00",
+  "wall_s": 233.85,
+  "gpu_hours": 0.065,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 3000,
+  "amortised_ms_per_question": 77.95,
+  "reader": "llama3.1-8b-it",
+  "samples_per_question": 16,
+  "seed": 20261220
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "research e5_baseline",
+  "start_utc": "2026-12-21T00:07:41.758123+00:00",
+  "end_utc": "2026-12-21T00:10:53.833656+00:00",
+  "wall_s": 192.05,
+  "gpu_hours": 0.0533,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 320.09,
+  "agent": "research-7b",
+  "arm": "e5_baseline",
+  "mean_calls": 2.9,
+  "acc_cover": 0.465
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "research e5_direct",
+  "start_utc": "2026-12-21T00:10:53.834585+00:00",
+  "end_utc": "2026-12-21T00:13:42.487924+00:00",
+  "wall_s": 168.63,
+  "gpu_hours": 0.0468,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 281.05,
+  "agent": "research-7b",
+  "arm": "e5_direct",
+  "mean_calls": 2.3466666666666667,
+  "acc_cover": 0.4666666666666667
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "research bm25",
+  "start_utc": "2026-12-21T00:13:43.736518+00:00",
+  "end_utc": "2026-12-21T00:17:30.142355+00:00",
+  "wall_s": 226.37,
+  "gpu_hours": 0.0629,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 377.28,
+  "agent": "research-7b",
+  "arm": "bm25",
+  "mean_calls": 4.031666666666666,
+  "acc_cover": 0.3883333333333333
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "r1searcher e5_baseline",
+  "start_utc": "2026-12-21T00:19:16.381082+00:00",
+  "end_utc": "2026-12-21T00:22:05.197330+00:00",
+  "wall_s": 168.77,
+  "gpu_hours": 0.0469,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 281.28,
+  "agent": "r1searcher-7b",
+  "arm": "e5_baseline",
+  "mean_calls": 2.1666666666666665,
+  "acc_cover": 0.4216666666666667
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "r1searcher e5_direct",
+  "start_utc": "2026-12-21T00:22:05.198020+00:00",
+  "end_utc": "2026-12-21T00:24:51.189386+00:00",
+  "wall_s": 165.97,
+  "gpu_hours": 0.0461,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 276.61,
+  "agent": "r1searcher-7b",
+  "arm": "e5_direct",
+  "mean_calls": 2.0933333333333333,
+  "acc_cover": 0.43333333333333335
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "r1searcher bm25",
+  "start_utc": "2026-12-21T00:24:52.493086+00:00",
+  "end_utc": "2026-12-21T00:27:50.457044+00:00",
+  "wall_s": 177.92,
+  "gpu_hours": 0.0494,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 296.53,
+  "agent": "r1searcher-7b",
+  "arm": "bm25",
+  "mean_calls": 2.283333333333333,
+  "acc_cover": 0.4216666666666667
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "stepsearch e5_baseline",
+  "start_utc": "2026-12-21T00:30:38.893220+00:00",
+  "end_utc": "2026-12-21T00:32:16.330797+00:00",
+  "wall_s": 97.42,
+  "gpu_hours": 0.0271,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 162.36,
+  "agent": "stepsearch-7b",
+  "arm": "e5_baseline",
+  "mean_calls": 2.1083333333333334,
+  "acc_cover": 0.4033333333333333
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "stepsearch e5_direct",
+  "start_utc": "2026-12-21T00:32:16.331947+00:00",
+  "end_utc": "2026-12-21T00:33:51.132551+00:00",
+  "wall_s": 94.78,
+  "gpu_hours": 0.0263,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 157.97,
+  "agent": "stepsearch-7b",
+  "arm": "e5_direct",
+  "mean_calls": 2.0083333333333333,
+  "acc_cover": 0.41833333333333333
+ },
+ {
+  "script": "03_native_retriever_and_direct_prompt",
+  "job": "stepsearch bm25",
+  "start_utc": "2026-12-21T00:33:52.364388+00:00",
+  "end_utc": "2026-12-21T00:35:24.425675+00:00",
+  "wall_s": 92.02,
+  "gpu_hours": 0.0256,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 600,
+  "amortised_ms_per_question": 153.36,
+  "agent": "stepsearch-7b",
+  "arm": "bm25",
+  "mean_calls": 2.131666666666667,
+  "acc_cover": 0.37
+ },
+ {
+  "script": "04_latency_benchmark",
+  "job": "qwen: closed_book, always_retrieve, gate_mean_logprob, gate_learned_necessity, ircot, flare@0.5",
+  "start_utc": "2026-12-21T00:36:19.356608+00:00",
+  "end_utc": "2026-12-21T00:49:51.403185+00:00",
+  "wall_s": 812.02,
+  "gpu_hours": 0.2256,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 1200,
+  "amortised_ms_per_question": 676.69,
+  "per_question_ms": {
+   "mean": 663.110942953887,
+   "median": 203.79385631531477,
+   "p90": 1960.4003296699375,
+   "max": 7311.233693733811,
+   "n": 1200
+  },
+  "policies": [
+   "closed_book",
+   "always_retrieve",
+   "gate_mean_logprob",
+   "gate_learned_necessity",
+   "ircot",
+   "flare@0.5"
+  ]
+ },
+ {
+  "script": "04_latency_benchmark",
+  "job": "searchr1: searchr1",
+  "start_utc": "2026-12-21T00:52:43.330426+00:00",
+  "end_utc": "2026-12-21T00:59:26.052379+00:00",
+  "wall_s": 402.7,
+  "gpu_hours": 0.1119,
+  "gpu": {
+   "gpus": [
+    {
+     "name": "NVIDIA A100-SXM4-80GB",
+     "memory": "81920 MiB"
+    }
+   ],
+   "driver": "595.112.07"
+  },
+  "n_questions": 200,
+  "amortised_ms_per_question": 2013.5,
+  "per_question_ms": {
+   "mean": 1980.6576262507588,
+   "median": 1940.325180068612,
+   "p90": 3147.6011618506163,
+   "max": 4024.757261853665,
+   "n": 200
+  },
+  "policies": [
+   "searchr1"
+  ]
+ }
+]

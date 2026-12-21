@@ -101,6 +101,15 @@ samples with texts; agent direct-answer and BM25 controls; per-question latency)
 `package_outputs.sh` and a CPU dry run (`SC_MOCK=1`). `python revision_scripts/r3_build_runpod_kit.py .` fills its
 `data/`, copies `src/wts` in and writes `searchcal_runpod_gpu_kit.zip` (not tracked). See `runpod_gpu_kit/RUNPOD_README.md`.
 
+### Round 3 GPU results (RunPod, 1 x A100-SXM4-80GB, 0.91 GPU-hours logged)
+
+`revision_outputs/runpod_r3/` holds the unpacked `runpod_gpu_outputs.zip` (kit r3-1, built from commit 4863314; every
+file matches `runpod_manifest.json`, which was rebuilt off-pod from the pod's final backup). 
+`python revision_scripts/r3_gpu_ingest.py revision_outputs .repro_work/runs .repro_work/gpu/raw_g6_heldout/heldout`
+writes `revision_outputs/tables/r3g_*` and `revision_outputs/r3_gpu_summary.json`:
+provenance checks, retrieval-score (QPP) gates, gold-in-top-k for the retriever runs, disjoint self-consistency,
+whole-word-rebuilt K/A/U labels with HR(theta) and OSR/USR/RH, agent direct-answer and BM25 controls, latency, compute.
+
 ## Correctness audit: LLM judge and two blind human annotators
 
 The 440 audited rows (S1: 180 harmful flips; S2: 200 string-match disagreements; S3: 60 gold-removed answers) were

@@ -1,0 +1,11 @@
+reader,labels,share_K,share_A,share_U
+Qwen2.5-7B-Instruct,archived (cover),0.17833333333333334,0.05,0.7716666666666666
+Qwen2.5-7B-Instruct,"set A, cover",0.18233333333333332,0.046,0.7716666666666666
+Qwen2.5-7B-Instruct,"set A, whole-word",0.17533333333333334,0.04766666666666667,0.777
+Qwen2.5-7B-Instruct,kappa set A cover vs set A whole-word,0.9772470716222746,,
+Qwen2.5-7B-Instruct,kappa archived vs set A cover,0.8620557006458438,,
+Llama-3.1-8B-Instruct,archived (cover),0.20433333333333334,0.10533333333333333,0.6903333333333334
+Llama-3.1-8B-Instruct,"set A, cover",0.206,0.09666666666666666,0.6973333333333334
+Llama-3.1-8B-Instruct,"set A, whole-word",0.19766666666666666,0.09433333333333334,0.708
+Llama-3.1-8B-Instruct,kappa set A cover vs set A whole-word,0.9678679509100185,,
+Llama-3.1-8B-Instruct,kappa archived vs set A cover,0.8012863492299489,,

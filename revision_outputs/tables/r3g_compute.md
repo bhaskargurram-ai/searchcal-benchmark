@@ -1,0 +1,18 @@
+| script                                | job                                                                                             |    wall_s |   gpu_hours | gpu                   |   n_questions |
+|:--------------------------------------|:------------------------------------------------------------------------------------------------|----------:|------------:|:----------------------|--------------:|
+| 01_qpp_retrieval_scores               | exact e5 search, main + fresh                                                                   |   59.5800 |      0.0165 | NVIDIA A100-SXM4-80GB |     6000.0000 |
+| 01_qpp_retrieval_scores               | e3 gold-in-top-k lookup                                                                         |   33.7400 |      0.0094 | NVIDIA A100-SXM4-80GB |    56000.0000 |
+| 02_disjoint_self_consistency          | qwen: 16 samples + greedy, 3000 questions                                                       |  363.8600 |      0.1011 | NVIDIA A100-SXM4-80GB |     3000.0000 |
+| 02_disjoint_self_consistency          | llama: 16 samples + greedy, 3000 questions                                                      |  233.8500 |      0.0650 | NVIDIA A100-SXM4-80GB |     3000.0000 |
+| 03_native_retriever_and_direct_prompt | research e5_baseline                                                                            |  192.0500 |      0.0533 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | research e5_direct                                                                              |  168.6300 |      0.0468 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | research bm25                                                                                   |  226.3700 |      0.0629 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | r1searcher e5_baseline                                                                          |  168.7700 |      0.0469 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | r1searcher e5_direct                                                                            |  165.9700 |      0.0461 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | r1searcher bm25                                                                                 |  177.9200 |      0.0494 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | stepsearch e5_baseline                                                                          |   97.4200 |      0.0271 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | stepsearch e5_direct                                                                            |   94.7800 |      0.0263 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 03_native_retriever_and_direct_prompt | stepsearch bm25                                                                                 |   92.0200 |      0.0256 | NVIDIA A100-SXM4-80GB |      600.0000 |
+| 04_latency_benchmark                  | qwen: closed_book, always_retrieve, gate_mean_logprob, gate_learned_necessity, ircot, flare@0.5 |  812.0200 |      0.2256 | NVIDIA A100-SXM4-80GB |     1200.0000 |
+| 04_latency_benchmark                  | searchr1: searchr1                                                                              |  402.7000 |      0.1119 | NVIDIA A100-SXM4-80GB |      200.0000 |
+| all                                   | total                                                                                           | 3289.6800 |      0.9139 | NVIDIA A100-SXM4-80GB |      nan      |
