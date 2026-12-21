@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (20 December 2026)
+## v1.0.2-ipm (21 December 2026)
 
 - Manuscript revision 5 (`manuscript/SEARCHCAL_manuscript_IPM_v5.docx`, and a tracked-changes copy against
   revision 4), built by `revision_scripts/build_manuscript_v5.py`: new Section 6.9 (GPU follow-up) with Tables 17
