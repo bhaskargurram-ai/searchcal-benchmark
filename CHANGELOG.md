@@ -8,6 +8,11 @@
   and disjoint self-consistency in 6.2; threshold stability in 6.3; question-level retriever response in 6.7;
   abstract, 2.4, 5.5, 7.1, 7.4, Limitations, Conclusion and data availability updated; Zhou and Croft (2007) added.
 - IP&M Round 3 GPU results (`revision_outputs/runpod_r3/`, `revision_outputs/tables/r3g_*`).
+- Manuscript v5 cleanup: Zenodo DOI 10.5281/zenodo.25456469 and date (20 December 2026); reporting checklist
+  renumbered Table 20; training stacks of Search-R1, ReSearch and StepSearch stated (Sections 5.5 and 8); automated
+  judge described without a product name and a shorter AI-use declaration; all tables fitted to the page width;
+  Figures 2, 3, 6 and 8 replaced by the refreshed 300-dpi images, with captions matched to them; bold run-in label
+  of the first open problem in 7.4 fixed.
 
 ## v1.0.1-ipm (20 December 2026)
 

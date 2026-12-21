@@ -2,7 +2,9 @@
 
 Paths are those of the build machine: v4 is read from manuscript/, the unpacked copy goes to /tmp/v5/un, and the
 run-merging helper comes from the docx tooling used there. Every number in the new text comes from
-revision_outputs/r3_gpu_summary.json, r3_cpu_summary.json and revision_outputs/tables/r3g_*.
+revision_outputs/r3_gpu_summary.json, r3_cpu_summary.json and revision_outputs/tables/r3g_*. Figures 2, 3, 6 and 8
+are replaced by revision_outputs/figures/r2_refreshed/*.png; every table is set to the page width.
+"""
 import re, sys, html, os
 
 DOC = "/tmp/v5/un/word/document.xml"
@@ -44,13 +46,17 @@ def del_run(text, rpr=""):
             f'<w:delText xml:space="preserve">{esc(text)}</w:delText></w:r></w:del>')
 
 
-def replace(old, new):
-    """Tracked replacement of `old` (must sit inside one <w:t>) by `new`."""
+def replace(old, new, at=None):
+    """Tracked replacement of `old` (must sit inside one <w:t>) by `new`; `at` pins a non-unique match."""
     global x
     eo = esc(old)
-    n = x.count(eo)
-    assert n == 1, (n, old[:80])
-    p = x.find(eo)
+    if at is None:
+        n = x.count(eo)
+        assert n == 1, (n, old[:80])
+        p = x.find(eo)
+    else:
+        assert x[at:at + len(eo)] == eo
+        p = at
     rs = max(x.rfind("<w:r>", 0, p), x.rfind("<w:r ", 0, p))
     re_ = x.find("</w:r>", p) + len("</w:r>")
     r = x[rs:re_]
@@ -69,6 +75,13 @@ def replace(old, new):
     if post:
         out += f'<w:r>{rpr}<w:t xml:space="preserve">{post}</w:t></w:r>'
     x = x[:rs] + out + x[re_:]
+
+
+def run_after(label):
+    i = x.find(esc(label)); assert i > 0 and x.count(esc(label)) == 1, label
+    pe = x.find("</w:p>", i)
+    ts = re.findall(r'<w:t[^>]*>([^<]*)</w:t>', x[i:pe])
+    return html.unescape(ts[1] if ts[0] == "" or len(ts) > 1 else ts[0])
 
 
 def para_end_after(text):
@@ -123,6 +136,49 @@ def insert_after(anchor_text, xml_block):
     x = x[:p] + xml_block + x[p:]
 
 
+# ---------------------------------------------------------------- final cleanup (v4 text)
+replace("Table 17 lists ten items", "Table 20 lists ten items")
+replace("checklist items of Table 17", "checklist items of Table 20")
+cap = x.find(esc("Reporting checklist for studies of search decisions."))
+lab = x.rfind(esc("Table 17. "), 0, cap)
+assert lab > 0 and cap - lab < 400
+replace("Table 17. ", "Table 20. ", at=lab)
+replace("18 December 2026", "20 December 2026")
+replace("an automated annotator (Claude Opus 5.5, which also assisted",
+        "an automated language-model judge (which also assisted")
+replace("a single LLM annotator (Claude Opus 5.5) that is not independent",
+        "a single automated language-model judge that is not independent")
+replace(run_after("Declaration of generative AI and AI-assisted technologies in the writing pro"),
+        " During the preparation of this work, the author used generative AI and AI-assisted tools for language "
+        "editing, formatting assistance, and auxiliary literature-screening and scripting support. After using these "
+        "tools, the author reviewed, verified, and edited all content as needed and takes full responsibility for the "
+        "content of the published article.")
+replace("Only Search-R1 was trained against the retriever and corpus used here; the others were trained with other "
+        "stacks, and we did not run the native-retriever check.",
+        "Search-R1 and ReSearch were trained against E5-base-v2 and Wikipedia-2018 (StepSearch trained on a smaller "
+        "MuSiQue-derived corpus and evaluated on Wikipedia-2018); the remaining checkpoints were trained with other "
+        "stacks. We did not run the native-retriever check for those; Section 6.9 instead re-runs three agents with "
+        "BM25 and with an explicit permission to answer without searching.")
+# captions of the refreshed figures
+replace(run_after("Figure 2. "),
+        "Accuracy against mean search calls for (a) the Qwen2.5-7B-Instruct reader and (b) the Llama-3.1-8B-Instruct "
+        "reader. Gates are shown at their selected thresholds; the band is the range of a random gate over ten seeds at "
+        "each call rate. Agents are plotted at their own operating points and are not the same weights as the reader.")
+replace(run_after("Figure 3. "),
+        "Decision signals rank necessity but not gain. (a) AUROC for necessity n(x) and for positive gain g⁺(x) by "
+        "signal and reader. (b, c) Reliability of the raw necessity scores of verbal confidence, mean log-probability "
+        "and the learned necessity gate for the Qwen and Llama readers, with their expected calibration error.")
+replace(run_after("Figure 6. "),
+        "Over-search rate, under-search rate and realised harm. (a, b) Reader-based methods with the Qwen2.5-7B-Instruct "
+        "reader and sample-based reader labels; (c, d) released RL agents and Self-RAG, each with labels from its own "
+        "closed-book behaviour.")
+replace(run_after("Figure 8. "),
+        "Abstention when evidence is missing. (a) Share of unanswerable and of answerable questions on which each "
+        "policy abstains, without (open) and with (filled) the abstention instruction; the dotted line marks no "
+        "discrimination. (b) With the instruction, the share of each system's answered questions that are "
+        "unanswerable, with its coverage; the dotted line marks the unanswerable share of the test set. Without the "
+        "instruction no policy abstains; with it, the RL agents abstain least.")
+
 # ---------------------------------------------------------------- Abstract
 replace("but none exceeds always-retrieve (+0.1 to −5.0 points).",
         "but none exceeds always-retrieve (+0.1 to −5.0 points), and adding post-retrieval query-performance "
@@ -140,9 +196,7 @@ replace("with real latency measurements, which we do not have.",
         "with real latency measurements; ours are limited to seven policies timed on one GPU.")
 
 # ---------------------------------------------------------------- 5.5
-replace("and we did not run the native-retriever check.",
-        "and we did not run the native-retriever check; Section 6.9 instead re-runs three agents with BM25 and with "
-        "an explicit permission to answer without searching.")
+
 
 # ---------------------------------------------------------------- Table 5
 replace("Holds for these checkpoints and this retriever; native-retriever check not run",
@@ -263,7 +317,8 @@ B.append(new_par(
     "these readers, the room left for any gate that decides after the first search is therefore small."))
 B.append(new_par(
     "Agent controls. Two objections to the over-search finding of Section 6.5 are that the agents were never told they "
-    "may answer without searching and that the shared retriever is not the one they were trained with. We re-ran "
+    "may answer without searching and that the shared retrieval stack differs from the one most of them were "
+    "trained with. We re-ran "
     "ReSearch, R1-Searcher and StepSearch on the 600 questions with the released prompt, with the same prompt plus an "
     "explicit permission to answer directly when confident, and with BM25 in place of E5 (Table 18)."))
 B.append(new_par(
@@ -351,7 +406,9 @@ replace("Even gates trained on the gain reach an AUROC of only 0.69.",
 # ---------------------------------------------------------------- 8
 replace("Agents other than Search-R1 were not run with their native retrievers; a native-retriever comparison is "
         "scripted but was not run, so claims are restricted to these seven checkpoints under a shared retriever.",
-        "Agents other than Search-R1 were not run with their native retrievers. Three were re-run with BM25 as an "
+        "Search-R1 and ReSearch were trained against E5-base-v2 and Wikipedia-2018 (StepSearch trained on a smaller "
+        "MuSiQue-derived corpus and evaluated on Wikipedia-2018); the remaining checkpoints were trained with other "
+        "stacks and were not run with their native retrievers. Three agents were re-run with BM25 as an "
         "alternative retriever and with a direct-answer instruction (Section 6.9), which left their over-search "
         "unchanged, but claims remain restricted to these seven checkpoints under a shared retriever.")
 replace("but two independent eight-sample labellings agree only with κ 0.74–0.82.",
@@ -380,8 +437,8 @@ replace("entails non-trivial inference compute;",
 replace("and the CPU revision bundle are available at",
         "the CPU revision analyses and the outputs of the GPU follow-up are available at")
 replace("(branch ipm-cpu-revision, commit f07fadc)",
-        "(release v1.0.1-ipm, archived on Zenodo [DOI to be inserted]; the GPU follow-up of Section 6.9 is in commit "
-        "61beb0b)")
+        "(release v1.0.1-ipm, archived on Zenodo, https://doi.org/10.5281/zenodo.25456469; the GPU follow-up of "
+        "Section 6.9 is in commit 61beb0b)")
 
 # ---------------------------------------------------------------- References: Zhou and Croft (2007)
 anchor = "Kulkarni, A., Callan, J., 2015."
@@ -396,6 +453,49 @@ ref = ("Zhou, Y., Croft, W. B., 2007. Query performance prediction in web search
        "30th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval, "
        "pp. 543–550. https://doi.org/10.1145/1277741.1277835")
 x = x[:ps] + f"<w:p>{ppr_ins}{ins_run(ref)}</w:p>" + x[ps:]
+
+x = re.sub(r'<w:tblInd w:w="\d+" w:type="dxa"/>', '<w:tblInd w:w="0" w:type="dxa"/>', x)
+
+
+def fix_grid(m):
+    t = m.group(0)
+    rows = re.findall(r"<w:tr[ >].*?</w:tr>", t, re.S)
+    full = [r for r in rows if "<w:gridSpan" not in r]
+    ws = max(([int(v) for v in re.findall(r'<w:tcW w:w="(\d+)" w:type="dxa"/>', r)] for r in full), key=len)
+    ng = len(re.findall(r"<w:gridCol ", t))
+    assert len(ws) == ng, (len(ws), ng)
+    grid = "<w:tblGrid>" + "".join(f'<w:gridCol w:w="{w}"/>' for w in ws) + "</w:tblGrid>"
+    return re.sub(r"<w:tblGrid>.*?</w:tblGrid>", grid, t, count=1, flags=re.S)
+
+
+x = re.sub(r"<w:tbl>.*?</w:tbl>", fix_grid, x, flags=re.S)
+
+# 7.4: v4 set the whole first paragraph in bold; keep only its run-in label bold
+lab = "Estimating gain rather than confidence. "
+i = x.find(esc(lab)); ps = x.rfind("<w:p ", 0, i); pe = x.find("</w:p>", i)
+p = x[ps:pe]
+head = '<w:r><w:rPr><w:b/></w:rPr><w:t xml:space="preserve">' + esc(lab)
+assert p.count(head) == 1
+p = p.replace(head, head + '</w:t></w:r><w:r><w:t xml:space="preserve">', 1)
+k = p.find(esc(lab)) + len(esc(lab))
+p = p[:k] + p[k:].replace("<w:rPr><w:b/></w:rPr>", "")
+x = x[:ps] + p + x[pe:]
+REPO = "/home/claude/searchcal-benchmark/revision_outputs/figures/r2_refreshed/"
+from PIL import Image
+for n, f in [(2, "fig2_accuracy_vs_calls"), (3, "fig3_signal_discrimination_calibration"),
+             (6, "fig6_over_under_search_and_harm"), (8, "fig8_abstention")]:
+    shutil.copyfile(REPO + f + ".png", f"/tmp/v5/un/word/media/image{n}.png")
+    w, h = Image.open(REPO + f + ".png").size
+    rels = open("/tmp/v5/un/word/_rels/document.xml.rels").read()
+    rid = re.search(r'Id="(rId\d+)"[^>]*Target="media/image%d.png"' % n, rels).group(1)
+    m = [mm for mm in re.finditer(r"<w:drawing>.*?</w:drawing>", x, re.S) if f'r:embed="{rid}"' in mm.group(0)]
+    assert len(m) == 1
+    d = m[0].group(0)
+    cx = int(re.search(r'<wp:extent cx="(\d+)"', d).group(1))
+    cy = round(cx * h / w)
+    d2 = re.sub(r'(<wp:extent cx="\d+" cy=")\d+"', rf'\g<1>{cy}"', d)
+    d2 = re.sub(r'(<a:ext cx="\d+" cy=")\d+"', rf'\g<1>{cy}"', d2)
+    x = x[:m[0].start()] + d2 + x[m[0].end():]
 
 if CLEAN:  # drop paragraph/row insertion marks
     x = re.sub(r'<w:ins w:id="\d+" ' + re.escape(AUTH) + '/>', '', x)
