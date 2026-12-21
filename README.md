@@ -12,8 +12,10 @@ under one retriever, corpus and cost accounting, and the literature map that pla
 * `revision_scripts/` + `revision_outputs/`: the CPU chain that recomputes every number, table and check.
 * `survey/`: review protocol, search and screening records and tools, the 179-paper coded corpus,
   and a LaTeX version of the paper (`survey/paper/`).
-* `manuscript/SEARCHCAL_manuscript_IPM_v4.docx`: the submitted manuscript (revision 4);
-  `manuscript/IPM_Cover_Letter_and_Highlights.docx`: cover letter and highlights.
+* `manuscript/SEARCHCAL_manuscript_IPM_v5.docx`: the current manuscript (revision 5, with the GPU follow-up of
+  Section 6.9 and Tables 17-19); `manuscript/SEARCHCAL_manuscript_IPM_v5_tracked_changes.docx`: the same with every
+  change from revision 4 as a tracked change; `manuscript/SEARCHCAL_manuscript_IPM_v4.docx`: revision 4, to which the
+  revision manifests refer; `manuscript/IPM_Cover_Letter_and_Highlights.docx`: cover letter and highlights.
 * `archive/`: model-generated screening output, kept for provenance only (see `archive/README.md`).
 
 ## Reproduce the paper's numbers

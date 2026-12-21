@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased (20 December 2026)
+
+- Manuscript revision 5 (`manuscript/SEARCHCAL_manuscript_IPM_v5.docx`, and a tracked-changes copy against
+  revision 4), built by `revision_scripts/build_manuscript_v5.py`: new Section 6.9 (GPU follow-up) with Tables 17
+  (retrieval-score gates), 18 (agent controls) and 19 (latency); two rows added to Table 5; within-dataset gain AUROC
+  and disjoint self-consistency in 6.2; threshold stability in 6.3; question-level retriever response in 6.7;
+  abstract, 2.4, 5.5, 7.1, 7.4, Limitations, Conclusion and data availability updated; Zhou and Croft (2007) added.
+- IP&M Round 3 GPU results (`revision_outputs/runpod_r3/`, `revision_outputs/tables/r3g_*`).
+
 ## v1.0.1-ipm (20 December 2026)
 
 Archival re-release of v1.0.0-ipm for Zenodo DOI minting: the content is unchanged.
