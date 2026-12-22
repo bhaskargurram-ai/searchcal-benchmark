@@ -5,6 +5,9 @@
 - TACL revision, Round 4: CPU experiments (`revision_scripts/r4_cpu_tacl.py`, tables `r4_*`), results document
   `revision_outputs/TACL_R4_RESULTS.md`, GPU kit r4 (jobs 05-09 in `runpod_gpu_kit/`, data in `runpod_gpu_kit/data/r4/`),
   ingestion script `revision_scripts/r4_gpu_ingest.py`, blind annotation sheet for 200 judged questions.
+- TACL Round 4 GPU results (`revision_outputs/runpod_r4/`, tables `r4g_*`): repeated retrieval answers, exact-index
+  gain labels and Table 4, judge validation and judged subsample, agents with no call allowed, FLARE / DRAGIN-lite
+  sweep with a selection-rule check (`revision_scripts/r4_sweep_followup.py`); results document updated.
 
 ## v1.0.2-ipm (21 December 2026)
 

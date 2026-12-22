@@ -114,6 +114,9 @@ sweep, and optionally R1-Searcher on its own stack) are jobs 05-09 of `runpod_gp
 `revision_scripts/r4_build_kit_data.py` and `r4_build_runpod_kit.py`); `revision_scripts/r4_gpu_ingest.py` turns the
 returned `runpod_gpu_outputs_r4.zip` into `revision_outputs/tables/r4g_*`. `revision_outputs/r4_human200_annotation_sheet.xlsx`
 is an optional blind sheet for a second human pass on 200 of the 600 judged questions.
+The GPU jobs 05-08 have run (one A100, 7.5 GPU-hours logged; job 09 not run): their outputs are in
+`revision_outputs/runpod_r4/` (every file matches `runpod_manifest.json`), read by `r4_gpu_ingest.py` and
+`r4_sweep_followup.py` into `revision_outputs/tables/r4g_*` and `revision_outputs/r4_gpu_summary.json`.
 
 ### Round 3 GPU results (RunPod, 1 x A100-SXM4-80GB, 0.91 GPU-hours logged)
 
